@@ -1,11 +1,17 @@
 {
- "generated_at": "2026-12-14 17:34 SGT",
+ "generated_at": "2026-12-14 17:41 SGT",
  "categories": [
   {
    "slug": "teaching-no-qualification-needed",
    "name": "Teaching - No Qualification Needed",
    "count": 34,
    "new": 34
+  },
+  {
+   "slug": "books",
+   "name": "Books",
+   "count": 0,
+   "new": 0
   },
   {
    "slug": "data-analytics",
@@ -88,6 +94,10 @@
   "mycareersfuture 'humanities sciences': 4 found, 2 kept",
   "jobstreet failed for 'humanities sciences': HTTPError: 403 Client Error: Forbidden for url: https://sg.jobstreet.com/api/jobsearch/v5/search?siteKey=SG-Main&keywords=humanities+sciences&where=Singapore&pag",
   "careers_gov 'humanities sciences': 0 found, 0 kept",
-  "indeed failed for 'humanities sciences': HTTPError: 403 Client Error: Forbidden for url: https://sg.indeed.com/jobs?q=humanities+sciences&l=Singapore&start=0"
+  "indeed failed for 'humanities sciences': HTTPError: 403 Client Error: Forbidden for url: https://sg.indeed.com/jobs?q=humanities+sciences&l=Singapore&start=0",
+  "mycareersfuture 'literary agent': 0 found, 0 kept",
+  "jobstreet failed for 'literary agent': HTTPError: 403 Client Error: Forbidden for url: https://sg.jobstreet.com/api/jobsearch/v5/search?siteKey=SG-Main&keywords=literary+agent&where=Singapore&page=1&p",
+  "careers_gov 'literary agent': 0 found, 0 kept",
+  "indeed failed for 'literary agent': HTTPError: 403 Client Error: Forbidden for url: https://sg.indeed.com/jobs?q=literary+agent&l=Singapore&start=0"
  ]
 }
