@@ -1,0 +1,65 @@
+{
+ "generated_at": "2026-12-14 16:08 SGT",
+ "categories": [
+  {
+   "slug": "data-analytics",
+   "name": "Data Analytics",
+   "count": 0,
+   "new": 0
+  },
+  {
+   "slug": "research",
+   "name": "Research",
+   "count": 0,
+   "new": 0
+  },
+  {
+   "slug": "teaching-education",
+   "name": "Teaching / Education",
+   "count": 0,
+   "new": 0
+  }
+ ],
+ "log": [
+  "mycareersfuture failed for 'lecturer sociology': NameError: name 'SOURCESkw' is not defined",
+  "jobstreet failed for 'lecturer sociology': NameError: name 'SOURCESkw' is not defined",
+  "careers_gov failed for 'lecturer sociology': NameError: name 'SOURCESkw' is not defined",
+  "indeed failed for 'lecturer sociology': NameError: name 'SOURCESkw' is not defined",
+  "mycareersfuture failed for 'lecturer social sciences': NameError: name 'SOURCESkw' is not defined",
+  "jobstreet failed for 'lecturer social sciences': NameError: name 'SOURCESkw' is not defined",
+  "careers_gov failed for 'lecturer social sciences': NameError: name 'SOURCESkw' is not defined",
+  "indeed failed for 'lecturer social sciences': NameError: name 'SOURCESkw' is not defined",
+  "mycareersfuture failed for 'humanities teacher': NameError: name 'SOURCESkw' is not defined",
+  "jobstreet failed for 'humanities teacher': NameError: name 'SOURCESkw' is not defined",
+  "careers_gov failed for 'humanities teacher': NameError: name 'SOURCESkw' is not defined",
+  "indeed failed for 'humanities teacher': NameError: name 'SOURCESkw' is not defined",
+  "mycareersfuture failed for 'general paper teacher': NameError: name 'SOURCESkw' is not defined",
+  "jobstreet failed for 'general paper teacher': NameError: name 'SOURCESkw' is not defined",
+  "careers_gov failed for 'general paper teacher': NameError: name 'SOURCESkw' is not defined",
+  "indeed failed for 'general paper teacher': NameError: name 'SOURCESkw' is not defined",
+  "mycareersfuture failed for 'corporate trainer': NameError: name 'SOURCESkw' is not defined",
+  "jobstreet failed for 'corporate trainer': NameError: name 'SOURCESkw' is not defined",
+  "careers_gov failed for 'corporate trainer': NameError: name 'SOURCESkw' is not defined",
+  "indeed failed for 'corporate trainer': NameError: name 'SOURCESkw' is not defined",
+  "mycareersfuture failed for 'data analyst': NameError: name 'SOURCESkw' is not defined",
+  "jobstreet failed for 'data analyst': NameError: name 'SOURCESkw' is not defined",
+  "careers_gov failed for 'data analyst': NameError: name 'SOURCESkw' is not defined",
+  "indeed failed for 'data analyst': NameError: name 'SOURCESkw' is not defined",
+  "mycareersfuture failed for 'survey data analyst': NameError: name 'SOURCESkw' is not defined",
+  "jobstreet failed for 'survey data analyst': NameError: name 'SOURCESkw' is not defined",
+  "careers_gov failed for 'survey data analyst': NameError: name 'SOURCESkw' is not defined",
+  "indeed failed for 'survey data analyst': NameError: name 'SOURCESkw' is not defined",
+  "mycareersfuture failed for 'research assistant': NameError: name 'SOURCESkw' is not defined",
+  "jobstreet failed for 'research assistant': NameError: name 'SOURCESkw' is not defined",
+  "careers_gov failed for 'research assistant': NameError: name 'SOURCESkw' is not defined",
+  "indeed failed for 'research assistant': NameError: name 'SOURCESkw' is not defined",
+  "mycareersfuture failed for 'research analyst': NameError: name 'SOURCESkw' is not defined",
+  "jobstreet failed for 'research analyst': NameError: name 'SOURCESkw' is not defined",
+  "careers_gov failed for 'research analyst': NameError: name 'SOURCESkw' is not defined",
+  "indeed failed for 'research analyst': NameError: name 'SOURCESkw' is not defined",
+  "mycareersfuture failed for 'senior research executive': NameError: name 'SOURCESkw' is not defined",
+  "jobstreet failed for 'senior research executive': NameError: name 'SOURCESkw' is not defined",
+  "careers_gov failed for 'senior research executive': NameError: name 'SOURCESkw' is not defined",
+  "indeed failed for 'senior research executive': NameError: name 'SOURCESkw' is not defined"
+ ]
+}
