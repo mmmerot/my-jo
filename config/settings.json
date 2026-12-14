@@ -1,0 +1,18 @@
+{
+  "location": "Singapore",
+  "min_basic_salary": 5000,
+  "salary_match": "max",
+  "include_unknown_salary": true,
+  "exclude_postgrad_required": true,
+  "require_keywords": [],
+  "exclude_keywords": ["part-time", "freelance", "commission only", "internship"],
+  "max_pages_per_keyword": 3,
+  "request_delay_seconds": 2,
+  "keep_days": 45,
+  "sources": {
+    "mycareersfuture": {"enabled": true},
+    "jobstreet": {"enabled": true},
+    "careers_gov": {"enabled": true, "endpoint": ""},
+    "indeed": {"enabled": true}
+  }
+}
