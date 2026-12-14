@@ -1,6 +1,12 @@
 {
- "generated_at": "2026-12-14 16:41 SGT",
+ "generated_at": "2026-12-14 16:47 SGT",
  "categories": [
+  {
+   "slug": "teaching-no-qualification-needed",
+   "name": "Teaching - No Qualification Needed",
+   "count": 5,
+   "new": 5
+  },
   {
    "slug": "data-analytics",
    "name": "Data Analytics",
@@ -14,10 +20,10 @@
    "new": 79
   },
   {
-   "slug": "teaching-education",
-   "name": "Teaching / Education",
-   "count": 5,
-   "new": 5
+   "slug": "teaching-qualification-required",
+   "name": "Teaching - Qualification Required",
+   "count": 0,
+   "new": 0
   },
   {
    "slug": "theatre",
