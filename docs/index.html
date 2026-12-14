@@ -27,7 +27,9 @@
   .addform { display:grid; grid-template-columns:repeat(auto-fit,minmax(190px,1fr)); gap:10px; align-items:end; }
   .msg { font-size:13px; margin-top:10px; min-height:18px; } .msg.ok { color:var(--new); } .msg.bad { color:var(--err); }
   .kwgroup { font-size:13px; margin-bottom:6px; } .kwgroup b { display:inline-block; min-width:170px; }
-  .chip { display:inline-block; border:1px solid var(--line); border-radius:12px; padding:2px 8px; margin:2px; font-size:12px; }
+  .chip { display:inline-flex; align-items:center; gap:4px; border:1px solid var(--line); border-radius:12px; padding:2px 4px 2px 8px; margin:2px; font-size:12px; color:var(--text); }
+  .chip .x { border:none; background:none; color:var(--muted); cursor:pointer; font-size:13px; line-height:1; padding:2px 5px; border-radius:8px; }
+  .chip .x:hover { color:#fff; background:var(--err); }
   .hint { font-size:12px; color:var(--muted); margin:6px 0 0; }
   .filters { display:grid; grid-template-columns:repeat(auto-fit,minmax(170px,1fr)); gap:10px; background:var(--card);
     border:1px solid var(--line); border-radius:10px; padding:12px; margin-bottom:12px; }
@@ -77,11 +79,13 @@
     <label>Folder<select id="delFolder"><option value="">Choose a folder…</option></select></label>
     <button type="button" class="btn danger" id="delBtn">Delete folder</button>
   </div>
-  <p class="hint">Deletes the folder, its saved listings and all its keywords, so it won't come back at 7am. You can add the keywords again later.</p>
+  <p class="hint">Deletes the folder, its saved listings and all its keywords. The two teaching folders can be deleted separately. Teaching keywords are only deleted when both teaching folders are gone.</p>
   <div class="msg" id="delMsg" aria-live="polite"></div>
 
   <h3>Current keywords</h3>
+  <p class="hint" style="margin-top:0">Click ✕ on a keyword to delete only that keyword. Its folder and current listings stay.</p>
   <div id="kwList" class="pill">Loading…</div>
+  <div class="msg" id="kwMsg" aria-live="polite"></div>
 
   <details class="conn" id="connBox">
     <summary>GitHub connection settings</summary>
@@ -169,9 +173,15 @@
   /* ------------------------------------------------ Keyword list and folders */
   let categories = {}, keywords = list0();
   const TEACHING = "teaching-education";
-  function folderLabel(slug) {
+  const TEACHING_SUBFOLDERS = list0();
+  TEACHING_SUBFOLDERS.push({ slug: "teaching-no-qualification-needed", name: "Teaching - No Qualification Needed" });
+  TEACHING_SUBFOLDERS.push({ slug: "teaching-qualification-required", name: "Teaching - Qualification Required" });
+
+  function hiddenTeaching() { return ((categories[TEACHING] || {}).hidden_folders) || list0(); }
+  function visibleTeaching() { return TEACHING_SUBFOLDERS.filter(f => !hiddenTeaching().includes(f.slug)); }
+  function categoryLabel(slug) {
     const name = (categories[slug] || {}).name || slug;
-    return slug === TEACHING ? name + " (both teaching folders)" : name;
+    return slug === TEACHING ? "Teaching (sorted into the teaching folders)" : name;
   }
 
   async function loadConfig() {
@@ -193,22 +203,29 @@
     const slugs = Object.keys(categories);
     const sel = $("newFolder"), keep = sel.value;
     sel.innerHTML = '<option value="">Auto-sort (recommended)</option>' +
-      slugs.map(slug => `<option value="${esc(slug)}">${esc(categories[slug].name || slug)}</option>`).join("") +
+      slugs.map(slug => `<option value="${esc(slug)}">${esc(categoryLabel(slug))}</option>`).join("") +
       '<option value="__new__">+ New folder…</option>';
     if (Array.from(sel.options).some(o => o.value === keep)) sel.value = keep;
 
-    const del = $("delFolder"), keepDel = del.value;
-    del.innerHTML = '<option value="">Choose a folder…</option>' + slugs.map(slug => {
+    const options = list0();
+    slugs.forEach(slug => {
       const n = keywords.filter(k => k.category === slug).length;
-      return `<option value="${esc(slug)}">${esc(folderLabel(slug))} · ${n} keyword${n === 1 ? "" : "s"}</option>`;
-    }).join("");
+      if (slug === TEACHING) {
+        visibleTeaching().forEach(f => options.push({ value: f.slug, label: `${f.name} · shares ${n} teaching keyword${n === 1 ? "" : "s"}` }));
+      } else {
+        options.push({ value: slug, label: `${categoryLabel(slug)} · ${n} keyword${n === 1 ? "" : "s"}` });
+      }
+    });
+    const del = $("delFolder"), keepDel = del.value;
+    del.innerHTML = '<option value="">Choose a folder…</option>' +
+      options.map(o => `<option value="${esc(o.value)}">${esc(o.label)}</option>`).join("");
     if (Array.from(del.options).some(o => o.value === keepDel)) del.value = keepDel;
 
     const groups = {};
     keywords.forEach(k => { const c = k.category || "auto"; (groups[c] = groups[c] || list0()).push(k.keyword); });
     $("kwList").innerHTML = Object.keys(groups).length ? Object.keys(groups).map(slug =>
-      `<div class="kwgroup"><b>📁 ${esc((categories[slug] || {}).name || slug)}</b>` +
-      groups[slug].map(k => `<span class="chip">${esc(k)}</span>`).join("") + `</div>`
+      `<div class="kwgroup"><b>📁 ${esc(categoryLabel(slug))}</b>` +
+      groups[slug].map(k => `<span class="chip">${esc(k)}<button type="button" class="x" data-kw="${esc(k)}" aria-label="Delete keyword ${esc(k)}" title="Delete keyword">✕</button></span>`).join("") + `</div>`
     ).join("") : "No keywords yet.";
   }
 
@@ -269,20 +286,59 @@
     const slug = $("delFolder").value;
     if (!slug) { setMsg("delMsg", "Please choose a folder to delete.", false); return; }
     if (!gh.token) { $("connBox").open = true; setMsg("delMsg", "Add your GitHub access token in connection settings first.", false); return; }
-    const name = folderLabel(slug), n = keywords.filter(k => k.category === slug).length;
-    if (!confirm(`Delete "${name}" and its ${n} keyword(s)? This can't be undone.`)) return;
+
+    const sub = TEACHING_SUBFOLDERS.find(f => f.slug === slug);
+    const teachingKw = keywords.filter(k => k.category === TEACHING).length;
+    const lastTeaching = sub && visibleTeaching().length === 1;
+    let name, question;
+    if (sub && !lastTeaching) {
+      name = sub.name;
+      question = `Delete "${name}"? The teaching keywords are kept because the other teaching folder still uses them.`;
+    } else if (sub) {
+      name = sub.name;
+      question = `Delete "${name}"? This is the last teaching folder, so its ${teachingKw} teaching keyword(s) will also be deleted.`;
+    } else {
+      name = categoryLabel(slug);
+      const n = keywords.filter(k => k.category === slug).length;
+      question = `Delete "${name}" and its ${n} keyword(s)? This can't be undone.`;
+    }
+    if (!confirm(question)) return;
 
     $("delBtn").disabled = true; setMsg("delMsg", "Sending…", true);
     const res = await dispatch("remove-folder.yml", { folder: slug });
     if (res.ok) {
       setMsg("delMsg", `Deleting "${name}". Refresh this page (Ctrl+F5) in about 1–2 minutes.`, true);
-      delete categories[slug];
-      keywords = keywords.filter(k => k.category !== slug);
+      if (sub && !lastTeaching) {
+        categories[TEACHING].hidden_folders = hiddenTeaching().concat(slug);
+      } else {
+        const cat = sub ? TEACHING : slug;
+        delete categories[cat];
+        keywords = keywords.filter(k => k.category !== cat);
+      }
       renderConfig();
     } else {
       setMsg("delMsg", res.message, false);
     }
     $("delBtn").disabled = false;
+  });
+
+  $("kwList").addEventListener("click", async e => {
+    const btn = e.target.closest("button.x");
+    if (!btn) return;
+    const kw = btn.dataset.kw || "";
+    if (!gh.token) { $("connBox").open = true; setMsg("kwMsg", "Add your GitHub access token in connection settings first.", false); return; }
+    if (!confirm(`Delete the keyword "${kw}"? Only the keyword is deleted. It won't be searched from the next run onwards.`)) return;
+
+    btn.disabled = true; setMsg("kwMsg", "Sending…", true);
+    const res = await dispatch("remove-keyword.yml", { keyword: kw });
+    if (res.ok) {
+      setMsg("kwMsg", `Deleting "${kw}". Refresh this page (Ctrl+F5) in about 1–2 minutes.`, true);
+      keywords = keywords.filter(k => (k.keyword || "").toLowerCase() !== kw.toLowerCase());
+      renderConfig();
+    } else {
+      setMsg("kwMsg", res.message, false);
+      btn.disabled = false;
+    }
   });
 
   $("togglePanel").addEventListener("click", () => {
