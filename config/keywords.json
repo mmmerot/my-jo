@@ -42,5 +42,9 @@
   {
     "keyword": "no teaching qualifications",
     "category": "teaching-education"
+  },
+  {
+    "keyword": "tutor",
+    "category": "teaching-education"
   }
 ]
