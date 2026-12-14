@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>5k in the bag</title></title>
+<title>5k in da bag</title>
 <style>
   :root { --bg:#f6f7f9; --card:#fff; --text:#1f2933; --muted:#616e7c; --line:#e4e7eb; --accent:#2563eb; --new:#16a34a; --err:#dc2626; }
   @media (prefers-color-scheme: dark) { :root { --bg:#111418; --card:#1b1f24; --text:#e6e8eb; --muted:#9aa5b1; --line:#2c323a; --accent:#60a5fa; --new:#4ade80; --err:#f87171; } }
@@ -14,6 +14,7 @@
   header h1 { margin:0; font-size:20px; } header p { margin:4px 0 0; color:var(--muted); font-size:13px; }
   .btn { padding:8px 14px; border-radius:8px; border:1px solid var(--accent); background:var(--accent); color:#fff; cursor:pointer; font-size:13px; }
   .btn.ghost { background:none; color:var(--accent); }
+  .btn.danger { background:var(--err); border-color:var(--err); }
   .btn:disabled { opacity:.6; cursor:wait; }
   .wrap { display:grid; grid-template-columns:230px 1fr; gap:16px; padding:16px 20px; }
   @media (max-width:760px) { .wrap { grid-template-columns:1fr; } }
@@ -53,7 +54,7 @@
 <body>
 <header>
   <div>
-    <h1>>5k in the bag</h1>
+    <h1>5k in da bag</h1>
     <p id="updated">Loading…</p>
   </div>
   <button type="button" class="btn ghost" id="togglePanel" aria-expanded="false" aria-controls="panel">⚙ Manage keywords &amp; folders</button>
@@ -70,6 +71,14 @@
   </form>
   <p class="hint">Auto-sort puts the keyword into the best-matching folder, or creates a new folder if nothing fits.</p>
   <div class="msg" id="addMsg" aria-live="polite"></div>
+
+  <h3>Delete a folder</h3>
+  <div class="addform">
+    <label>Folder<select id="delFolder"><option value="">Choose a folder…</option></select></label>
+    <button type="button" class="btn danger" id="delBtn">Delete folder</button>
+  </div>
+  <p class="hint">Deletes the folder, its saved listings and all its keywords, so it won't come back at 7am. You can add the keywords again later.</p>
+  <div class="msg" id="delMsg" aria-live="polite"></div>
 
   <h3>Current keywords</h3>
   <div id="kwList" class="pill">Loading…</div>
@@ -159,6 +168,12 @@
 
   /* ------------------------------------------------ Keyword list and folders */
   let categories = {}, keywords = list0();
+  const TEACHING = "teaching-education";
+  function folderLabel(slug) {
+    const name = (categories[slug] || {}).name || slug;
+    return slug === TEACHING ? name + " (both teaching folders)" : name;
+  }
+
   async function loadConfig() {
     if (!gh.owner || !gh.repo) { $("kwList").textContent = "Set your GitHub username and repository in connection settings."; return; }
     const base = `https://raw.githubusercontent.com/${gh.owner}/${gh.repo}/${gh.branch}/config/`;
@@ -171,18 +186,52 @@
       $("kwList").textContent = "Could not load keywords. Check the username, repository and branch in connection settings.";
       return;
     }
+    renderConfig();
+  }
+
+  function renderConfig() {
+    const slugs = Object.keys(categories);
     const sel = $("newFolder"), keep = sel.value;
     sel.innerHTML = '<option value="">Auto-sort (recommended)</option>' +
-      Object.entries(categories).map(e => `<option value="${esc(e.at(0))}">${esc(e.at(1).name || e.at(0))}</option>`).join("") +
+      slugs.map(slug => `<option value="${esc(slug)}">${esc(categories[slug].name || slug)}</option>`).join("") +
       '<option value="__new__">+ New folder…</option>';
     if (Array.from(sel.options).some(o => o.value === keep)) sel.value = keep;
 
+    const del = $("delFolder"), keepDel = del.value;
+    del.innerHTML = '<option value="">Choose a folder…</option>' + slugs.map(slug => {
+      const n = keywords.filter(k => k.category === slug).length;
+      return `<option value="${esc(slug)}">${esc(folderLabel(slug))} · ${n} keyword${n === 1 ? "" : "s"}</option>`;
+    }).join("");
+    if (Array.from(del.options).some(o => o.value === keepDel)) del.value = keepDel;
+
     const groups = {};
-    keywords.forEach(k => { (groups[k.category || "auto"] = groups[k.category || "auto"] || list0()).push(k.keyword); });
-    $("kwList").innerHTML = Object.keys(groups).length ? Object.entries(groups).map(e => {
-      const name = (categories[e.at(0)] || {}).name || e.at(0);
-      return `<div class="kwgroup"><b>📁 ${esc(name)}</b>${e.at(1).map(k => `<span class="chip">${esc(k)}</span>`).join("")}</div>`;
-    }).join("") : "No keywords yet.";
+    keywords.forEach(k => { const c = k.category || "auto"; (groups[c] = groups[c] || list0()).push(k.keyword); });
+    $("kwList").innerHTML = Object.keys(groups).length ? Object.keys(groups).map(slug =>
+      `<div class="kwgroup"><b>📁 ${esc((categories[slug] || {}).name || slug)}</b>` +
+      groups[slug].map(k => `<span class="chip">${esc(k)}</span>`).join("") + `</div>`
+    ).join("") : "No keywords yet.";
+  }
+
+  async function dispatch(workflow, inputs) {
+    const url = `https://api.github.com/repos/${gh.owner}/${gh.repo}/actions/workflows/${workflow}/dispatches`;
+    try {
+      const r = await fetch(url, {
+        method: "POST",
+        headers: { "Accept": "application/vnd.github+json", "Authorization": "Bearer " + gh.token,
+                   "X-GitHub-Api-Version": "2022-11-28", "Content-Type": "application/json" },
+        body: JSON.stringify({ ref: gh.branch, inputs })
+      });
+      if (r.status === 204) return { ok: true };
+      const reasons = {
+        401: "The token is invalid or expired. Create a new one and save it in connection settings.",
+        403: "The token doesn't have permission. Make sure it has Actions: Read and write for this repository.",
+        404: `GitHub couldn't find the repository or the file .github/workflows/${workflow}. Check that the file exists and the connection settings are right.`,
+        422: "GitHub rejected the request. Check the branch name in connection settings."
+      };
+      return { ok: false, message: reasons[r.status] || `Something went wrong (error ${r.status}).` };
+    } catch {
+      return { ok: false, message: "Couldn't reach GitHub. Check your internet connection and try again." };
+    }
   }
 
   $("newFolder").addEventListener("change", () => {
@@ -199,41 +248,41 @@
     if ($("newFolder").value === "__new__" && folder.length < 2) { setMsg("addMsg", "Please enter a name for the new folder.", false); return; }
     if (folder && !/^[\w &/'+.,-]+$/.test(folder)) { setMsg("addMsg", "Folder names can only use letters, numbers and spaces.", false); return; }
     if (keywords.some(k => (k.keyword || "").toLowerCase() === kw.toLowerCase())) { setMsg("addMsg", `"${kw}" is already in your keywords.`, false); return; }
-    if (!gh.token) {
-      $("connBox").open = true;
-      setMsg("addMsg", "Add your GitHub access token in connection settings first.", false); return;
-    }
+    if (!gh.token) { $("connBox").open = true; setMsg("addMsg", "Add your GitHub access token in connection settings first.", false); return; }
 
     $("addBtn").disabled = true; setMsg("addMsg", "Sending…", true);
-    try {
-      const url = `https://api.github.com/repos/${gh.owner}/${gh.repo}/actions/workflows/add-keyword.yml/dispatches`;
-      const r = await fetch(url, {
-        method: "POST",
-        headers: { "Accept": "application/vnd.github+json", "Authorization": "Bearer " + gh.token,
-                   "X-GitHub-Api-Version": "2022-11-28", "Content-Type": "application/json" },
-        body: JSON.stringify({ ref: gh.branch, inputs: { keyword: kw, category: folder, run_now: $("runNow").checked ? "true" : "false" } })
-      });
-      if (r.status === 204) {
-        setMsg("addMsg", $("runNow").checked
-          ? `Added "${kw}". Searching now. Refresh this page (Ctrl+F5) in about 5–10 minutes.`
-          : `Added "${kw}". It will be searched at 7am tomorrow.`, true);
-        keywords.push({ keyword: kw, category: folder || "auto" });
-        $("newKw").value = ""; $("newFolderName").value = "";
-        setTimeout(loadConfig, 90000);
-      } else {
-        const reasons = {
-          401: "The token is invalid or expired. Create a new one and save it in connection settings.",
-          403: "The token doesn't have permission. Make sure it has Actions: Read and write for this repository.",
-          404: "GitHub couldn't find the repository or the 'Add keyword' workflow. Check the connection settings and that the token has access to this repository.",
-          422: "GitHub rejected the request. Check the branch name in connection settings."
-        };
-        setMsg("addMsg", reasons[r.status] || `Something went wrong (error ${r.status}).`, false);
-      }
-    } catch {
-      setMsg("addMsg", "Couldn't reach GitHub. Check your internet connection and try again.", false);
-    } finally {
-      $("addBtn").disabled = false;
+    const res = await dispatch("add-keyword.yml", { keyword: kw, category: folder, run_now: $("runNow").checked ? "true" : "false" });
+    if (res.ok) {
+      setMsg("addMsg", $("runNow").checked
+        ? `Added "${kw}". Searching now. Refresh this page (Ctrl+F5) in about 5–10 minutes.`
+        : `Added "${kw}". It will be searched at 7am tomorrow.`, true);
+      keywords.push({ keyword: kw, category: folder || "auto" });
+      $("newKw").value = ""; $("newFolderName").value = "";
+      setTimeout(loadConfig, 90000);
+    } else {
+      setMsg("addMsg", res.message, false);
     }
+    $("addBtn").disabled = false;
+  });
+
+  $("delBtn").addEventListener("click", async () => {
+    const slug = $("delFolder").value;
+    if (!slug) { setMsg("delMsg", "Please choose a folder to delete.", false); return; }
+    if (!gh.token) { $("connBox").open = true; setMsg("delMsg", "Add your GitHub access token in connection settings first.", false); return; }
+    const name = folderLabel(slug), n = keywords.filter(k => k.category === slug).length;
+    if (!confirm(`Delete "${name}" and its ${n} keyword(s)? This can't be undone.`)) return;
+
+    $("delBtn").disabled = true; setMsg("delMsg", "Sending…", true);
+    const res = await dispatch("remove-folder.yml", { folder: slug });
+    if (res.ok) {
+      setMsg("delMsg", `Deleting "${name}". Refresh this page (Ctrl+F5) in about 1–2 minutes.`, true);
+      delete categories[slug];
+      keywords = keywords.filter(k => k.category !== slug);
+      renderConfig();
+    } else {
+      setMsg("delMsg", res.message, false);
+    }
+    $("delBtn").disabled = false;
   });
 
   $("togglePanel").addEventListener("click", () => {
