@@ -25,3 +25,4 @@ jobs:
           git add docs config
           git diff --cached --quiet || git commit -m "Daily update $(TZ=Asia/Singapore date +'%Y-%m-%d')"
           git push
+
