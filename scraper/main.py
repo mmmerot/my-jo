@@ -10,7 +10,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from categorize import load_categories, resolve_category, save_categories  # noqa: E402
-from filters import passes  # noqa: E402
+from filters import passes, SOFTENERS  # noqa: E402
 from sources import SOURCES  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -19,6 +19,21 @@ SEEN_FILE = DOCS / "data" / "seen.json"
 SGT = timezone(timedelta(hours=8))
 CSV_FIELDS = ["status_new", "title", "company", "source", "salary_text", "salary_min", "salary_max",
               "employment_type", "posted_date", "closing_date", "first_seen", "matched_keywords", "url"]
+
+# Teaching jobs are split into two folders based on whether they need a teaching qualification.
+TEACHING_FOLDER = "teaching-education"
+NO_QUAL_FOLDER = "teaching-no-qualification-needed"
+QUAL_FOLDER = "teaching-qualification-required"
+EXTRA_FOLDER_NAMES = {
+    NO_QUAL_FOLDER: "Teaching - No Qualification Needed",
+    QUAL_FOLDER: "Teaching - Qualification Required",
+}
+TEACHING_QUAL = re.compile(
+    r"\b(nie|pgde|post-?graduate diploma in education|diploma in education|dip\.? ?ed|"
+    r"teaching (qualification|certificate|certification|licen[cs]e|diploma)|"
+    r"(moe|ecda)(?:-| )(registered|certified|trained|qualified)|registered teacher|qualified teacher|"
+    r"trained teacher|bachelor of education|b\.? ?ed|aclp|acta|celta|tesol|tefl|"
+    r"wsq (trainer|adult educator)|certified (trainer|adult educator))\b", re.I)
 
 
 def load_json(path, default):
@@ -42,6 +57,30 @@ def dedupe_key(job):
     return norm(job.get("title")) + "|" + norm(job.get("company"))
 
 
+def needs_teaching_qualification(job):
+    """True if a sentence mentions a teaching qualification WITHOUT words like 'preferred'."""
+    text = (job.get("title") or "") + ". " + (job.get("description") or "")
+    for sentence in re.split(r"(?<=[.;\n])\s+|\n", text):
+        if TEACHING_QUAL.search(sentence) and not SOFTENERS.search(sentence):
+            return True
+    return False
+
+
+def folders_for(slug):
+    """Website folders that a keyword category appears as."""
+    if slug == TEACHING_FOLDER:
+        return (NO_QUAL_FOLDER, QUAL_FOLDER)
+    return (slug,)
+
+
+def target_folder(slug, job):
+    if slug != TEACHING_FOLDER:
+        return slug
+    if needs_teaching_qualification(job):
+        return QUAL_FOLDER
+    return NO_QUAL_FOLDER
+
+
 def collect(settings, keywords, categories):
     log = []
     by_cat = {}
@@ -50,7 +89,8 @@ def collect(settings, keywords, categories):
         slug, created = resolve_category(kw, entry.get("category"), categories)
         if created:
             log.append(f"New folder created: {slug} (from keyword '{kw}')")
-        bucket = by_cat.setdefault(slug, {})
+        for folder in folders_for(slug):
+            by_cat.setdefault(folder, {})  # show the folder even when it has no listings
         for name, cfg in settings.get("sources", {}).items():
             if not cfg.get("enabled") or name not in SOURCES:
                 continue
@@ -68,6 +108,7 @@ def collect(settings, keywords, categories):
                 ok, _ = passes(job, settings)
                 if not ok:
                     continue
+                bucket = by_cat.setdefault(target_folder(slug, job), {})
                 key = dedupe_key(job)
                 if key in bucket:
                     existing = bucket.get(key)
@@ -83,6 +124,12 @@ def collect(settings, keywords, categories):
             log.append(f"{name} '{kw}': {len(found)} found, {kept} kept")
             time.sleep(settings.get("request_delay_seconds", 2))
     return by_cat, log
+
+
+def folder_name(slug, categories):
+    if slug in EXTRA_FOLDER_NAMES:
+        return EXTRA_FOLDER_NAMES.get(slug)
+    return categories.get(slug, {}).get("name", slug)
 
 
 def write_outputs(by_cat, categories, log):
@@ -116,10 +163,13 @@ def write_outputs(by_cat, categories, log):
                 w.writerow(row)
         index.get("categories").append({
             "slug": slug,
-            "name": categories.get(slug, {}).get("name", slug),
+            "name": folder_name(slug, categories),
             "count": len(rows),
             "new": sum(1 for j in rows if j.get("is_new")),
         })
+
+    # Put "No Qualification Needed" first so it opens by default.
+    index.get("categories").sort(key=lambda c: c.get("slug") != NO_QUAL_FOLDER)
 
     seen = {k: v for k, v in seen.items() if v >= cutoff}
     write_json(SEEN_FILE, seen)
