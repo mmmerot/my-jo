@@ -1,1 +1,107 @@
-[]
+[
+ {
+  "id": "mcf-7ff5769f2e64e028120dd04f83ad9896",
+  "source": "MyCareersFuture",
+  "title": "Teacher (Humanities), High School",
+  "company": "STAMFORD AMERICAN INTERNATIONAL SCHOOL PTE. LTD.",
+  "location": "Singapore 1 WOODLEIGH LANE  357684",
+  "salary_min": 8000,
+  "salary_max": 14000,
+  "salary_text": "$8,000 - $14,000 / month",
+  "employment_type": "Contract, Full Time",
+  "posted_date": "2026-12-07",
+  "closing_date": "",
+  "url": "https://www.mycareersfuture.gov.sg/job/education-training/teacher-high-school-stamford-american-international-school-7ff5769f2e64e028120dd04f83ad9896",
+  "description": "",
+  "matched_keywords": [
+   "humanities teacher"
+  ],
+  "first_seen": "2026-12-14",
+  "is_new": true,
+  "category": "teaching-education"
+ },
+ {
+  "id": "mcf-ca3aeecf595fe1758e9af0640b0d80ad",
+  "source": "MyCareersFuture",
+  "title": "Senior Lecturer",
+  "company": "SINGAPORE UNIVERSITY OF SOCIAL SCIENCES",
+  "location": "Singapore 463 CLEMENTI ROAD SINGAPORE UNIVERSITY OF SOCIAL SCIENCES 599494",
+  "salary_min": 10300,
+  "salary_max": 17000,
+  "salary_text": "$10,300 - $17,000 / month",
+  "employment_type": "Contract",
+  "posted_date": "2026-12-01",
+  "closing_date": "",
+  "url": "https://www.mycareersfuture.gov.sg/job/others/senior-lecturer-singapore-university-social-sciences-ca3aeecf595fe1758e9af0640b0d80ad",
+  "description": "",
+  "matched_keywords": [
+   "lecturer social sciences"
+  ],
+  "first_seen": "2026-12-14",
+  "is_new": true,
+  "category": "teaching-education"
+ },
+ {
+  "id": "mcf-77254e04b421c02b6bfeb06c4fced00e",
+  "source": "MyCareersFuture",
+  "title": "Corporate Trainer - Data Science and AI",
+  "company": "XALTIUS PTE. LTD.",
+  "location": "Singapore 33 UBI AVENUE 3 VERTEX 408868",
+  "salary_min": 4500,
+  "salary_max": 8000,
+  "salary_text": "$4,500 - $8,000 / month",
+  "employment_type": "Full Time",
+  "posted_date": "2026-12-01",
+  "closing_date": "",
+  "url": "https://www.mycareersfuture.gov.sg/job/education-training/corporate-trainer-data-science-ai-xaltius-77254e04b421c02b6bfeb06c4fced00e",
+  "description": "",
+  "matched_keywords": [
+   "corporate trainer"
+  ],
+  "first_seen": "2026-12-14",
+  "is_new": true,
+  "category": "teaching-education"
+ },
+ {
+  "id": "mcf-259002b4850289fb5d186d29fa049a50",
+  "source": "MyCareersFuture",
+  "title": "Corporate Trainer (Soft Skills)",
+  "company": "BEACON CONSULTING PTE LTD",
+  "location": "Singapore 171 CHIN SWEE ROAD CES CENTRE 169877",
+  "salary_min": 3500,
+  "salary_max": 5000,
+  "salary_text": "$3,500 - $5,000 / month",
+  "employment_type": "Permanent",
+  "posted_date": "2026-11-19",
+  "closing_date": "",
+  "url": "https://www.mycareersfuture.gov.sg/job/consulting/corporate-trainer-beacon-consulting-259002b4850289fb5d186d29fa049a50",
+  "description": "",
+  "matched_keywords": [
+   "corporate trainer"
+  ],
+  "first_seen": "2026-12-14",
+  "is_new": true,
+  "category": "teaching-education"
+ },
+ {
+  "id": "mcf-fcb21ee7298c7a725f31a9f2fb7063f2",
+  "source": "MyCareersFuture",
+  "title": "Teacher of Humanities (Geography & History)",
+  "company": "THE PERSE SCHOOL (SINGAPORE) PTE. LTD.",
+  "location": "Singapore 58 CHESTNUT DRIVE  679301",
+  "salary_min": 5500,
+  "salary_max": 8000,
+  "salary_text": "$5,500 - $8,000 / month",
+  "employment_type": "Permanent, Full Time",
+  "posted_date": "2026-11-16",
+  "closing_date": "",
+  "url": "https://www.mycareersfuture.gov.sg/job/education-training/teacher-humanities-perse-school-fcb21ee7298c7a725f31a9f2fb7063f2",
+  "description": "",
+  "matched_keywords": [
+   "humanities teacher"
+  ],
+  "first_seen": "2026-12-14",
+  "is_new": true,
+  "category": "teaching-education"
+ }
+]
