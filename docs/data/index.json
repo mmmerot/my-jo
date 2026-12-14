@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-14 16:50 SGT",
+ "generated_at": "2026-12-14 17:07 SGT",
  "categories": [
   {
    "slug": "teaching-no-qualification-needed",
    "name": "Teaching - No Qualification Needed",
-   "count": 35,
-   "new": 35
+   "count": 34,
+   "new": 34
   },
   {
    "slug": "data-analytics",
@@ -71,7 +71,7 @@
   "jobstreet failed for 'no teaching qualifications': HTTPError: 403 Client Error: Forbidden for url: https://sg.jobstreet.com/api/jobsearch/v5/search?siteKey=SG-Main&keywords=no+teaching+qualifications&where=Singap",
   "careers_gov 'no teaching qualifications': 0 found, 0 kept",
   "indeed failed for 'no teaching qualifications': HTTPError: 403 Client Error: Forbidden for url: https://sg.indeed.com/jobs?q=no+teaching+qualifications&l=Singapore&start=0",
-  "mycareersfuture 'tutor': 150 found, 30 kept",
+  "mycareersfuture 'tutor': 150 found, 29 kept",
   "jobstreet failed for 'tutor': HTTPError: 403 Client Error: Forbidden for url: https://sg.jobstreet.com/api/jobsearch/v5/search?siteKey=SG-Main&keywords=tutor&where=Singapore&page=1&pageSize=3",
   "careers_gov 'tutor': 0 found, 0 kept",
   "indeed failed for 'tutor': HTTPError: 403 Client Error: Forbidden for url: https://sg.indeed.com/jobs?q=tutor&l=Singapore&start=0"
