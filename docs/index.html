@@ -4,25 +4,35 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>HIRE ME PLEASE!!</title>
+<title>SG Job Tracker</title>
 <style>
-  :root { --bg:#f6f7f9; --card:#fff; --text:#1f2933; --muted:#616e7c; --line:#e4e7eb; --accent:#2563eb; --new:#16a34a; }
-  @media (prefers-color-scheme: dark) { :root { --bg:#111418; --card:#1b1f24; --text:#e6e8eb; --muted:#9aa5b1; --line:#2c323a; --accent:#60a5fa; --new:#4ade80; } }
+  :root { --bg:#f6f7f9; --card:#fff; --text:#1f2933; --muted:#616e7c; --line:#e4e7eb; --accent:#2563eb; --new:#16a34a; --err:#dc2626; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#111418; --card:#1b1f24; --text:#e6e8eb; --muted:#9aa5b1; --line:#2c323a; --accent:#60a5fa; --new:#4ade80; --err:#f87171; } }
   * { box-sizing:border-box; }
   body { margin:0; font-family:Segoe UI, Arial, sans-serif; background:var(--bg); color:var(--text); }
-  header { padding:16px 20px; border-bottom:1px solid var(--line); background:var(--card); }
+  header { padding:16px 20px; border-bottom:1px solid var(--line); background:var(--card); display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap; }
   header h1 { margin:0; font-size:20px; } header p { margin:4px 0 0; color:var(--muted); font-size:13px; }
+  .btn { padding:8px 14px; border-radius:8px; border:1px solid var(--accent); background:var(--accent); color:#fff; cursor:pointer; font-size:13px; }
+  .btn.ghost { background:none; color:var(--accent); }
+  .btn:disabled { opacity:.6; cursor:wait; }
   .wrap { display:grid; grid-template-columns:230px 1fr; gap:16px; padding:16px 20px; }
   @media (max-width:760px) { .wrap { grid-template-columns:1fr; } }
   nav button { display:flex; justify-content:space-between; width:100%; padding:9px 10px; margin-bottom:4px; border:1px solid var(--line);
     background:var(--card); color:var(--text); border-radius:8px; cursor:pointer; text-align:left; font-size:14px; }
   nav button.active { border-color:var(--accent); outline:2px solid var(--accent); }
   .pill { font-size:12px; color:var(--muted); } .pill b { color:var(--new); }
+  .panel { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:14px; margin:16px 20px 0; }
+  .panel h2 { margin:0 0 10px; font-size:16px; } .panel h3 { margin:14px 0 6px; font-size:14px; }
+  .addform { display:grid; grid-template-columns:repeat(auto-fit,minmax(190px,1fr)); gap:10px; align-items:end; }
+  .msg { font-size:13px; margin-top:10px; min-height:18px; } .msg.ok { color:var(--new); } .msg.bad { color:var(--err); }
+  .kwgroup { font-size:13px; margin-bottom:6px; } .kwgroup b { display:inline-block; min-width:170px; }
+  .chip { display:inline-block; border:1px solid var(--line); border-radius:12px; padding:2px 8px; margin:2px; font-size:12px; }
+  .hint { font-size:12px; color:var(--muted); margin:6px 0 0; }
   .filters { display:grid; grid-template-columns:repeat(auto-fit,minmax(170px,1fr)); gap:10px; background:var(--card);
     border:1px solid var(--line); border-radius:10px; padding:12px; margin-bottom:12px; }
   label { font-size:12px; color:var(--muted); display:flex; flex-direction:column; gap:4px; }
   label.check { flex-direction:row; align-items:center; gap:6px; color:var(--text); font-size:13px; }
-  input, select { padding:7px 8px; border:1px solid var(--line); border-radius:6px; background:var(--bg); color:var(--text); font-size:13px; }
+  input, select { padding:7px 8px; border:1px solid var(--line); border-radius:6px; background:var(--bg); color:var(--text); font-size:13px; min-width:0; }
   .bar { display:flex; justify-content:space-between; align-items:center; margin:6px 0 10px; font-size:13px; color:var(--muted); gap:8px; flex-wrap:wrap; }
   .bar a, .bar button { color:var(--accent); background:none; border:none; cursor:pointer; font-size:13px; padding:0; }
   .job { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:12px 14px; margin-bottom:10px; }
@@ -34,14 +44,52 @@
   .row { display:flex; justify-content:space-between; align-items:center; gap:10px; margin-top:8px; flex-wrap:wrap; }
   .empty { padding:30px; text-align:center; color:var(--muted); }
   details.log { font-size:12px; color:var(--muted); margin-top:16px; }
+  details.conn { margin-top:14px; font-size:13px; }
+  details.conn summary { cursor:pointer; color:var(--accent); }
   :focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+  .hidden { display:none !important; }
 </style>
 </head>
 <body>
 <header>
-  <h1>HIRE ME PLEASE!!</h1>
-  <p id="updated">Loading…</p>
+  <div>
+    <h1>SG Job Tracker</h1>
+    <p id="updated">Loading…</p>
+  </div>
+  <button type="button" class="btn ghost" id="togglePanel" aria-expanded="false" aria-controls="panel">⚙ Manage keywords &amp; folders</button>
 </header>
+
+<section class="panel hidden" id="panel" aria-label="Manage keywords and folders">
+  <h2>Add a keyword</h2>
+  <form id="addForm" class="addform" novalidate>
+    <label>Job keyword<input id="newKw" maxlength="60" placeholder="e.g. policy analyst" autocomplete="off"></label>
+    <label>Folder<select id="newFolder"><option value="">Auto-sort (recommended)</option></select></label>
+    <label id="newFolderNameWrap" class="hidden">New folder name<input id="newFolderName" maxlength="40" placeholder="e.g. Public Policy"></label>
+    <label class="check"><input id="runNow" type="checkbox" checked> Search now (otherwise waits for 7am)</label>
+    <button type="submit" class="btn" id="addBtn">Add keyword</button>
+  </form>
+  <p class="hint">Auto-sort puts the keyword into the best-matching folder, or creates a new folder if nothing fits.</p>
+  <div class="msg" id="addMsg" aria-live="polite"></div>
+
+  <h3>Current keywords</h3>
+  <div id="kwList" class="pill">Loading…</div>
+
+  <details class="conn" id="connBox">
+    <summary>GitHub connection settings</summary>
+    <div class="addform" style="margin-top:10px">
+      <label>GitHub username<input id="ghOwner" autocomplete="off"></label>
+      <label>Repository name<input id="ghRepo" autocomplete="off"></label>
+      <label>Branch<input id="ghBranch" autocomplete="off" placeholder="main"></label>
+      <label>Access token<input id="ghToken" type="password" autocomplete="off" placeholder="github_pat_…"></label>
+      <button type="button" class="btn" id="saveConn">Save</button>
+      <button type="button" class="btn ghost" id="forgetConn">Forget token</button>
+    </div>
+    <p class="hint">The token is saved in this browser only. It is never added to the website or the repository. Only use this on your own device.</p>
+    <p class="hint">No token? <a id="manualLink" href="#" target="_blank" rel="noopener">Add the keyword on GitHub instead</a>.</p>
+    <div class="msg" id="connMsg" aria-live="polite"></div>
+  </details>
+</section>
+
 <div class="wrap">
   <nav id="folders" aria-label="Job folders"></nav>
   <main>
@@ -66,27 +114,150 @@
 <script>
 (() => {
   const $ = id => document.getElementById(id);
-  const STATUS_KEY = "sgjob-status", FILTER_KEY = "sgjob-filters";
+  const STATUS_KEY = "sgjob-status", FILTER_KEY = "sgjob-filters", GH_KEY = "sgjob-github";
   const status = JSON.parse(localStorage.getItem(STATUS_KEY) || "{}");
-  let index = null, current = null, jobs = [];
-  const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+  let index = null, jobs = list0();
+  const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c] || c);
   const words = s => s.split(",").map(w => w.trim().toLowerCase()).filter(Boolean);
   const filterIds = ["q","inc","exc","minsal","src","etype","stat","sort","onlynew","hidenosal","hiderej"];
+  function list0() { return new Array(0); }
 
+  /* ------------------------------------------------ GitHub connection */
+  function detectRepo() {
+    const host = location.hostname, parts = location.pathname.split("/").filter(Boolean);
+    if (host.endsWith(".github.io")) {
+      const owner = host.slice(0, host.indexOf("."));
+      return { owner, repo: parts.length ? parts.at(0) : owner + ".github.io" };
+    }
+    return { owner: "", repo: "" };
+  }
+  const detected = detectRepo();
+  let gh = Object.assign({ owner: detected.owner, repo: detected.repo, branch: "main", token: "" },
+                         JSON.parse(localStorage.getItem(GH_KEY) || "{}"));
+
+  function showConn() {
+    $("ghOwner").value = gh.owner; $("ghRepo").value = gh.repo;
+    $("ghBranch").value = gh.branch; $("ghToken").value = gh.token ? "••••••••" : "";
+    $("manualLink").href = gh.owner && gh.repo
+      ? `https://github.com/${gh.owner}/${gh.repo}/actions/workflows/add-keyword.yml` : "https://github.com";
+  }
+  function setMsg(id, text, ok) { const m = $(id); m.textContent = text; m.className = "msg " + (ok ? "ok" : "bad"); }
+
+  $("saveConn").addEventListener("click", () => {
+    const tok = $("ghToken").value.trim();
+    gh.owner = $("ghOwner").value.trim(); gh.repo = $("ghRepo").value.trim();
+    gh.branch = $("ghBranch").value.trim() || "main";
+    if (tok && !tok.startsWith("•")) gh.token = tok;
+    if (!gh.owner || !gh.repo) { setMsg("connMsg", "Please fill in your GitHub username and repository name.", false); return; }
+    localStorage.setItem(GH_KEY, JSON.stringify(gh));
+    showConn(); setMsg("connMsg", "Saved.", true); loadConfig();
+  });
+  $("forgetConn").addEventListener("click", () => {
+    gh.token = ""; localStorage.setItem(GH_KEY, JSON.stringify(gh)); showConn();
+    setMsg("connMsg", "Token removed from this browser.", true);
+  });
+
+  /* ------------------------------------------------ Keyword list and folders */
+  let categories = {}, keywords = list0();
+  async function loadConfig() {
+    if (!gh.owner || !gh.repo) { $("kwList").textContent = "Set your GitHub username and repository in connection settings."; return; }
+    const base = `https://raw.githubusercontent.com/${gh.owner}/${gh.repo}/${gh.branch}/config/`;
+    try {
+      const r1 = await fetch(base + "categories.json?t=" + Date.now(), { cache: "no-store" });
+      const r2 = await fetch(base + "keywords.json?t=" + Date.now(), { cache: "no-store" });
+      if (!r1.ok || !r2.ok) throw new Error("not found");
+      categories = await r1.json(); keywords = await r2.json();
+    } catch {
+      $("kwList").textContent = "Could not load keywords. Check the username, repository and branch in connection settings.";
+      return;
+    }
+    const sel = $("newFolder"), keep = sel.value;
+    sel.innerHTML = '<option value="">Auto-sort (recommended)</option>' +
+      Object.entries(categories).map(e => `<option value="${esc(e.at(0))}">${esc(e.at(1).name || e.at(0))}</option>`).join("") +
+      '<option value="__new__">+ New folder…</option>';
+    if (Array.from(sel.options).some(o => o.value === keep)) sel.value = keep;
+
+    const groups = {};
+    keywords.forEach(k => { (groups[k.category || "auto"] = groups[k.category || "auto"] || list0()).push(k.keyword); });
+    $("kwList").innerHTML = Object.keys(groups).length ? Object.entries(groups).map(e => {
+      const name = (categories[e.at(0)] || {}).name || e.at(0);
+      return `<div class="kwgroup"><b>📁 ${esc(name)}</b>${e.at(1).map(k => `<span class="chip">${esc(k)}</span>`).join("")}</div>`;
+    }).join("") : "No keywords yet.";
+  }
+
+  $("newFolder").addEventListener("change", () => {
+    $("newFolderNameWrap").classList.toggle("hidden", $("newFolder").value !== "__new__");
+  });
+
+  $("addForm").addEventListener("submit", async e => {
+    e.preventDefault();
+    const kw = $("newKw").value.trim().replace(/\s+/g, " ");
+    let folder = $("newFolder").value;
+    if (folder === "__new__") folder = $("newFolderName").value.trim().replace(/\s+/g, " ");
+    if (kw.length < 2) { setMsg("addMsg", "Please enter a keyword (at least 2 characters).", false); return; }
+    if (!/^[\w &/'+.,-]+$/.test(kw)) { setMsg("addMsg", "Please use letters, numbers and spaces only.", false); return; }
+    if ($("newFolder").value === "__new__" && folder.length < 2) { setMsg("addMsg", "Please enter a name for the new folder.", false); return; }
+    if (folder && !/^[\w &/'+.,-]+$/.test(folder)) { setMsg("addMsg", "Folder names can only use letters, numbers and spaces.", false); return; }
+    if (keywords.some(k => (k.keyword || "").toLowerCase() === kw.toLowerCase())) { setMsg("addMsg", `"${kw}" is already in your keywords.`, false); return; }
+    if (!gh.token) {
+      $("connBox").open = true;
+      setMsg("addMsg", "Add your GitHub access token in connection settings first.", false); return;
+    }
+
+    $("addBtn").disabled = true; setMsg("addMsg", "Sending…", true);
+    try {
+      const url = `https://api.github.com/repos/${gh.owner}/${gh.repo}/actions/workflows/add-keyword.yml/dispatches`;
+      const r = await fetch(url, {
+        method: "POST",
+        headers: { "Accept": "application/vnd.github+json", "Authorization": "Bearer " + gh.token,
+                   "X-GitHub-Api-Version": "2022-11-28", "Content-Type": "application/json" },
+        body: JSON.stringify({ ref: gh.branch, inputs: { keyword: kw, category: folder, run_now: $("runNow").checked ? "true" : "false" } })
+      });
+      if (r.status === 204) {
+        setMsg("addMsg", $("runNow").checked
+          ? `Added "${kw}". Searching now. Refresh this page (Ctrl+F5) in about 5–10 minutes.`
+          : `Added "${kw}". It will be searched at 7am tomorrow.`, true);
+        keywords.push({ keyword: kw, category: folder || "auto" });
+        $("newKw").value = ""; $("newFolderName").value = "";
+        setTimeout(loadConfig, 90000);
+      } else {
+        const reasons = {
+          401: "The token is invalid or expired. Create a new one and save it in connection settings.",
+          403: "The token doesn't have permission. Make sure it has Actions: Read and write for this repository.",
+          404: "GitHub couldn't find the repository or the 'Add keyword' workflow. Check the connection settings and that the token has access to this repository.",
+          422: "GitHub rejected the request. Check the branch name in connection settings."
+        };
+        setMsg("addMsg", reasons[r.status] || `Something went wrong (error ${r.status}).`, false);
+      }
+    } catch {
+      setMsg("addMsg", "Couldn't reach GitHub. Check your internet connection and try again.", false);
+    } finally {
+      $("addBtn").disabled = false;
+    }
+  });
+
+  $("togglePanel").addEventListener("click", () => {
+    const open = $("panel").classList.toggle("hidden") === false;
+    $("togglePanel").setAttribute("aria-expanded", String(open));
+    if (open) loadConfig();
+  });
+
+  /* ------------------------------------------------ Job listings */
   function saveFilters() {
     const f = {}; filterIds.forEach(id => f[id] = $(id).type === "checkbox" ? $(id).checked : $(id).value);
     localStorage.setItem(FILTER_KEY, JSON.stringify(f));
   }
   function loadFilters() {
     const f = JSON.parse(localStorage.getItem(FILTER_KEY) || "{}");
-    filterIds.forEach(id => { if (id in f && id !== "src" && id !== "etype") $(id).type === "checkbox" ? $(id).checked = f[id] : $(id).value = f[id]; });
+    filterIds.forEach(id => { if (id in f && id !== "src" && id !== "etype") { if ($(id).type === "checkbox") $(id).checked = f[id]; else $(id).value = f[id]; } });
   }
 
   async function init() {
-    try { index = await (await fetch("data/index.json", {cache:"no-store"})).json(); }
+    showConn();
+    try { index = await (await fetch("data/index.json", { cache: "no-store" })).json(); }
     catch { $("updated").textContent = "No data yet. Run the 'Daily job search' workflow on GitHub once."; return; }
     $("updated").textContent = "Last updated: " + index.generated_at + " · refreshes daily at 7am";
-    $("log").textContent = (index.log || []).join("\n");
+    $("log").textContent = (index.log || list0()).join("\n");
     const nav = $("folders");
     index.categories.forEach(c => {
       const b = document.createElement("button"); b.type = "button"; b.dataset.slug = c.slug;
@@ -95,24 +266,24 @@
       nav.appendChild(b);
     });
     loadFilters();
-    if (index.categories.length) openFolder(location.hash.slice(1) || index.categories[0].slug);
+    if (index.categories.length) openFolder(location.hash.slice(1) || index.categories.at(0).slug);
   }
 
   async function openFolder(slug) {
-    if (!index.categories.some(c => c.slug === slug)) slug = index.categories[0].slug;
-    current = slug; location.hash = slug;
+    if (!index.categories.some(c => c.slug === slug)) slug = index.categories.at(0).slug;
+    location.hash = slug;
     document.querySelectorAll("nav button").forEach(b => b.classList.toggle("active", b.dataset.slug === slug));
     $("csv").href = `jobs/${slug}/jobs.csv`;
-    try { jobs = await (await fetch(`jobs/${slug}/jobs.json`, {cache:"no-store"})).json(); } catch { jobs = []; }
-    fillSelect("src", jobs.flatMap(j => j.source.split(", ")));
+    try { jobs = await (await fetch(`jobs/${slug}/jobs.json`, { cache: "no-store" })).json(); } catch { jobs = list0(); }
+    fillSelect("src", jobs.flatMap(j => (j.source || "").split(", ")));
     fillSelect("etype", jobs.flatMap(j => (j.employment_type || "").split(", ")));
     render();
   }
 
   function fillSelect(id, values) {
     const sel = $(id), keep = sel.value;
-    sel.innerHTML = '<option value="">All</option>' + [...new Set(values.filter(Boolean))].sort().map(v => `<option>${esc(v)}</option>`).join("");
-    if ([...sel.options].some(o => o.value === keep)) sel.value = keep;
+    sel.innerHTML = '<option value="">All</option>' + Array.from(new Set(values.filter(Boolean))).sort().map(v => `<option>${esc(v)}</option>`).join("");
+    if (Array.from(sel.options).some(o => o.value === keep)) sel.value = keep;
   }
 
   function render() {
@@ -120,7 +291,7 @@
     const q = $("q").value.trim().toLowerCase(), inc = words($("inc").value), exc = words($("exc").value);
     let minsal = parseFloat($("minsal").value); minsal = isFinite(minsal) && minsal > 0 ? Math.min(minsal, 1e6) : 0;
     const src = $("src").value, et = $("etype").value, st = $("stat").value;
-    let list = jobs.filter(j => {
+    const list = jobs.filter(j => {
       const blob = `${j.title} ${j.company} ${j.description} ${j.employment_type}`.toLowerCase();
       const sal = j.salary_max ?? j.salary_min, mine = status[j.id] || "";
       if (q && !blob.includes(q)) return false;
@@ -128,7 +299,7 @@
       if (exc.some(w => blob.includes(w))) return false;
       if (minsal && sal != null && sal < minsal) return false;
       if ($("hidenosal").checked && sal == null) return false;
-      if (src && !j.source.includes(src)) return false;
+      if (src && !(j.source || "").includes(src)) return false;
       if (et && !(j.employment_type || "").includes(et)) return false;
       if (st === "none" ? mine : st && mine !== st) return false;
       if ($("hiderej").checked && mine === "Rejected" && st !== "Rejected") return false;
@@ -136,9 +307,9 @@
       return true;
     });
     const s = $("sort").value;
-    if (s === "closing") list.sort((a,b) => (a.closing_date || "9999").localeCompare(b.closing_date || "9999"));
-    else if (s === "salary") list.sort((a,b) => (b.salary_max ?? b.salary_min ?? -1) - (a.salary_max ?? a.salary_min ?? -1));
-    else list.sort((a,b) => (b.is_new - a.is_new) || (b.posted_date || b.first_seen).localeCompare(a.posted_date || a.first_seen));
+    if (s === "closing") list.sort((a, b) => (a.closing_date || "9999").localeCompare(b.closing_date || "9999"));
+    else if (s === "salary") list.sort((a, b) => (b.salary_max ?? b.salary_min ?? -1) - (a.salary_max ?? a.salary_min ?? -1));
+    else list.sort((a, b) => (b.is_new - a.is_new) || (b.posted_date || b.first_seen || "").localeCompare(a.posted_date || a.first_seen || ""));
 
     $("count").textContent = `${list.length} of ${jobs.length} listings shown`;
     $("list").innerHTML = list.length ? list.map(j => `
@@ -148,9 +319,9 @@
           <span>🗂 ${esc(j.employment_type || "—")}</span><span>🔎 ${esc(j.source)}</span>
           <span>📅 Posted ${esc(j.posted_date || j.first_seen)}</span>${j.closing_date ? `<span>⏳ Closes ${esc(j.closing_date)}</span>` : ""}</div>
         <p class="desc">${esc((j.description || "").slice(0, 260))}${(j.description || "").length > 260 ? "…" : ""}</p>
-        <div class="row"><span class="pill">Matched: ${esc(j.matched_keywords.join(", "))}</span>
+        <div class="row"><span class="pill">Matched: ${esc((j.matched_keywords || list0()).join(", "))}</span>
           <label class="check">My status <select data-id="${esc(j.id)}" class="status">
-            ${["","Interested","Applied","Rejected"].map(o => `<option value="${o}" ${status[j.id] === o ? "selected" : ""}>${o || "—"}</option>`).join("")}
+            ${"|Interested|Applied|Rejected".split("|").map(o => `<option value="${o}" ${status[j.id] === o ? "selected" : ""}>${o || "—"}</option>`).join("")}
           </select></label></div>
       </article>`).join("") : '<div class="empty">No listings match these filters.</div>';
   }
@@ -158,13 +329,14 @@
   $("list").addEventListener("change", e => {
     if (!e.target.classList.contains("status")) return;
     const id = e.target.dataset.id;
-    e.target.value ? status[id] = e.target.value : delete status[id];
+    if (e.target.value) status[id] = e.target.value; else delete status[id];
     localStorage.setItem(STATUS_KEY, JSON.stringify(status));
     render();
   });
-  filterIds.forEach(id => $(id).addEventListener(["q","inc","exc","minsal"].includes(id) ? "input" : "change", render));
+  const typingIds = "q inc exc minsal".split(" ");
+  filterIds.forEach(id => $(id).addEventListener(typingIds.includes(id) ? "input" : "change", render));
   $("reset").addEventListener("click", () => {
-    filterIds.forEach(id => $(id).type === "checkbox" ? $(id).checked = id === "hiderej" : $(id).value = id === "sort" ? "new" : "");
+    filterIds.forEach(id => { if ($(id).type === "checkbox") $(id).checked = id === "hiderej"; else $(id).value = id === "sort" ? "new" : ""; });
     render();
   });
   init();
