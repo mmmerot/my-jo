@@ -1,0 +1,43 @@
+name: Add keyword
+
+on:
+  workflow_dispatch:
+    inputs:
+      keyword:
+        description: "Job keyword to search (e.g. policy analyst)"
+        required: true
+      category:
+        description: "Folder name (optional). Leave blank to auto-sort; a new folder is created if nothing fits."
+        required: false
+        default: ""
+      run_now:
+        description: "Search immediately instead of waiting for 7am?"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+jobs:
+  add:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python scripts/add_keyword.py "$KEYWORD" "$CATEGORY"
+        env:
+          KEYWORD: ${{ github.event.inputs.keyword }}
+          CATEGORY: ${{ github.event.inputs.category }}
+      - if: ${{ github.event.inputs.run_now == 'true' }}
+        run: python scraper/main.py
+      - env:
+          KEYWORD: ${{ github.event.inputs.keyword }}
+        run: |
+          git config user.name "job-tracker-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add docs config
+          git diff --cached --quiet || git commit -m "Add keyword: $KEYWORD"
+          git push
