@@ -19,7 +19,7 @@ HEADERS = {
 TIMEOUT = 30
 
 
-def _clean(text) -> str:
+def _clean(text):
     if not text:
         return ""
     text = BeautifulSoup(html.unescape(str(text)), "html.parser").get_text(" ")
@@ -27,8 +27,8 @@ def _clean(text) -> str:
 
 
 # ---------------------------------------------------------------- MyCareersFuture
-def mycareersfuture(keyword: str, settings: dict, cfg: dict) -> list
-jobs = []
+def mycareersfuture(keyword, settings, cfg):
+    jobs = []
     for page in range(settings.get("max_pages_per_keyword", 3)):
         url = f"https://api.mycareersfuture.gov.sg/v2/search?limit=50&page={page}"
         body = {"search": keyword, "sortBy": ["new_posting_date"]}
@@ -42,23 +42,27 @@ jobs = []
         for j in results:
             sal = j.get("salary") or {}
             sal_type = ((sal.get("type") or {}).get("salaryType") or "Monthly").lower()
-            lo, hi = sal.get("minimum"), sal.get("maximum")
+            lo = sal.get("minimum")
+            hi = sal.get("maximum")
             if lo is not None and "annual" in sal_type:
-                lo, hi = lo / 12, (hi or lo) / 12
+                lo = lo / 12
+                hi = (hi or lo * 12) / 12
             meta = j.get("metadata") or {}
-            addr = (j.get("address") or {})
+            addr = j.get("address") or {}
+            types = j.get("employmentTypes") or []
             jobs.append({
-                "id": f"mcf-{j.get('uuid')}",
+                "id": "mcf-" + str(j.get("uuid")),
                 "source": "MyCareersFuture",
                 "title": j.get("title", ""),
                 "company": (j.get("postedCompany") or {}).get("name", ""),
                 "location": "Singapore " + " ".join(str(v) for v in addr.values() if isinstance(v, str)),
-                "salary_min": lo, "salary_max": hi,
-                "salary_text": f"${lo:,.0f} – ${hi:,.0f} / month" if lo and hi else "",
-                "employment_type": ", ".join(e.get("employmentType", "") for e in j.get("employmentTypes", [])),
+                "salary_min": lo,
+                "salary_max": hi,
+                "salary_text": f"${lo:,.0f} - ${hi:,.0f} / month" if lo and hi else "",
+                "employment_type": ", ".join(t.get("employmentType", "") for t in types),
                 "posted_date": (meta.get("newPostingDate") or "")[:10],
                 "closing_date": (meta.get("expiryDate") or "")[:10],
-                "url": meta.get("jobDetailsUrl") or f"https://www.mycareersfuture.gov.sg/job/{j.get('uuid')}",
+                "url": meta.get("jobDetailsUrl") or "https://www.mycareersfuture.gov.sg/job/" + str(j.get("uuid")),
                 "description": _clean(j.get("description")),
             })
         if len(results) < 50:
@@ -68,8 +72,8 @@ jobs = []
 
 
 # ---------------------------------------------------------------- Jobstreet
-def jobstreet(keyword: str, settings: dict, cfg: dict) -> list
-jobs = []
+def jobstreet(keyword, settings, cfg):
+    jobs = []
     for page in range(1, settings.get("max_pages_per_keyword", 3) + 1):
         r = requests.get("https://sg.jobstreet.com/api/jobsearch/v5/search",
                          params={"siteKey": "SG-Main", "keywords": keyword, "where": "Singapore",
@@ -80,19 +84,23 @@ jobs = []
         for j in data:
             sal_text = j.get("salaryLabel") or (j.get("salary") or "")
             lo, hi = parse_salary_text(sal_text)
-            locs = j.get("locations") or [{}]
-            desc = " ".join([j.get("teaser", "")] + list(j.get("bulletPoints") or []))
+            locs = j.get("locations") or []
+            location = locs.pop(0).get("label", "Singapore") if locs else "Singapore"
+            bullets = list(j.get("bulletPoints") or [])
+            desc = " ".join([j.get("teaser", "")] + bullets)
             jobs.append({
-                "id": f"js-{j.get('id')}",
+                "id": "js-" + str(j.get("id")),
                 "source": "Jobstreet",
                 "title": j.get("title", ""),
                 "company": j.get("companyName") or (j.get("advertiser") or {}).get("description", ""),
-                "location": locs[0].get("label", "Singapore") if locs else "Singapore",
-                "salary_min": lo, "salary_max": hi, "salary_text": sal_text,
+                "location": location,
+                "salary_min": lo,
+                "salary_max": hi,
+                "salary_text": sal_text,
                 "employment_type": ", ".join(j.get("workTypes") or []),
                 "posted_date": (j.get("listingDate") or "")[:10],
                 "closing_date": "",
-                "url": f"https://sg.jobstreet.com/job/{j.get('id')}",
+                "url": "https://sg.jobstreet.com/job/" + str(j.get("id")),
                 "description": _clean(desc),
             })
         if len(data) < 30:
@@ -102,8 +110,8 @@ jobs = []
 
 
 # ---------------------------------------------------------------- Careers@Gov
-def careers_gov(keyword: str, settings: dict, cfg: dict) -> list
-"""Set "endpoint" in config/settings.json to the JSON search URL the site uses.
+def careers_gov(keyword, settings, cfg):
+    """Set "endpoint" in config/settings.json to the JSON search URL the site uses.
     Use {keyword} as the placeholder."""
     endpoint = cfg.get("endpoint", "").strip()
     if not endpoint:
@@ -113,21 +121,29 @@ def careers_gov(keyword: str, settings: dict, cfg: dict) -> list
                      headers=HEADERS, timeout=TIMEOUT)
     r.raise_for_status()
     payload = r.json()
-    items = payload if isinstance(payload, list) else (
-        payload.get("results") or payload.get("data") or payload.get("hits") or payload.get("jobs") or [])
+    if isinstance(payload, list):
+        items = payload
+    else:
+        items = (payload.get("results") or payload.get("data") or payload.get("hits")
+                 or payload.get("jobs") or [])
     jobs = []
     for j in items:
-        get = lambda *keys: next((j[k] for k in keys if j.get(k)), "")
+        def get(*keys):
+            for k in keys:
+                if j.get(k):
+                    return j.get(k)
+            return ""
         sal_text = str(get("salary", "salaryRange", "salary_text"))
         lo, hi = parse_salary_text(sal_text)
-        jid = get("id", "jobId", "uuid", "objectID")
         jobs.append({
-            "id": f"cg-{jid}",
+            "id": "cg-" + str(get("id", "jobId", "uuid", "objectID")),
             "source": "Careers@Gov",
             "title": get("title", "jobTitle", "name"),
             "company": get("agency", "agencyName", "organisation", "company"),
             "location": "Singapore",
-            "salary_min": lo, "salary_max": hi, "salary_text": sal_text,
+            "salary_min": lo,
+            "salary_max": hi,
+            "salary_text": sal_text,
             "employment_type": str(get("employmentType", "jobType")),
             "posted_date": str(get("postedDate", "publishedDate", "createdAt"))[:10],
             "closing_date": str(get("closingDate", "closeDate", "expiryDate"))[:10],
@@ -138,33 +154,36 @@ def careers_gov(keyword: str, settings: dict, cfg: dict) -> list
 
 
 # ---------------------------------------------------------------- Indeed
-def indeed(keyword: str, settings: dict, cfg: dict) -> list
-"""Best effort Indeed often blocks requests from GitHub servers (HTTP 403)."""
+def indeed(keyword, settings, cfg):
+    """Best effort. Indeed often blocks requests from GitHub servers (HTTP 403)."""
     jobs = []
+    pattern = r'window\.mosaic\.providerData\.?\W*mosaic-provider-jobcards\W*=\s*(\{.*?\});'
     for page in range(settings.get("max_pages_per_keyword", 3)):
         r = requests.get("https://sg.indeed.com/jobs",
                          params={"q": keyword, "l": "Singapore", "start": page * 10},
                          headers=HEADERS, timeout=TIMEOUT)
         r.raise_for_status()
-        m = re.search(r'window\.mosaic\.providerData\["mosaic-provider-jobcards"\]\s*=\s*(\{.*?\});', r.text, re.S)
+        m = re.search(pattern, r.text, re.S)
         if not m:
             raise RuntimeError("job data not found on page (likely blocked or layout changed)")
-        results = (json.loads(m.group(1)).get("metaData", {}).get("mosaicProviderJobCardsModel", {})
-                   .get("results", []))
+        model = json.loads(m.group(1)).get("metaData", {}).get("mosaicProviderJobCardsModel", {})
+        results = model.get("results", [])
         for j in results:
             sal_text = (j.get("salarySnippet") or {}).get("text", "")
             lo, hi = parse_salary_text(sal_text)
             jobs.append({
-                "id": f"in-{j.get('jobkey')}",
+                "id": "in-" + str(j.get("jobkey")),
                 "source": "Indeed",
                 "title": j.get("displayTitle") or j.get("title", ""),
                 "company": j.get("company", ""),
                 "location": j.get("formattedLocation", "Singapore"),
-                "salary_min": lo, "salary_max": hi, "salary_text": sal_text,
+                "salary_min": lo,
+                "salary_max": hi,
+                "salary_text": sal_text,
                 "employment_type": ", ".join(j.get("jobTypes") or []),
                 "posted_date": "",
                 "closing_date": "",
-                "url": f"https://sg.indeed.com/viewjob?jk={j.get('jobkey')}",
+                "url": "https://sg.indeed.com/viewjob?jk=" + str(j.get("jobkey")),
                 "description": _clean(j.get("snippet")),
             })
         if len(results) < 10:
