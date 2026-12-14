@@ -1,1 +1,44 @@
-[]
+[
+ {
+  "id": "mcf-eefbd5194dc401713cc763a667fcacd9",
+  "source": "MyCareersFuture",
+  "title": "Research Engineer/Senior Research Engineer (Computer Science / Data Science / Information Science / Digital Humanities)",
+  "company": "NANYANG TECHNOLOGICAL UNIVERSITY",
+  "location": "Singapore 50 NANYANG AVENUE NANYANG TECHNOLOGICAL UNIVERSITY 639798",
+  "salary_min": 6000,
+  "salary_max": 12000,
+  "salary_text": "$6,000 - $12,000 / month",
+  "employment_type": "Contract, Full Time",
+  "posted_date": "2026-12-14",
+  "closing_date": "",
+  "url": "https://www.mycareersfuture.gov.sg/job/sciences/research-engineersenior-research-engineer-nanyang-technological-university-eefbd5194dc401713cc763a667fcacd9",
+  "description": "",
+  "matched_keywords": [
+   "humanities sciences"
+  ],
+  "first_seen": "2026-12-14",
+  "is_new": true,
+  "category": "sociology"
+ },
+ {
+  "id": "mcf-82858877115d5834234b74937ed51d71",
+  "source": "MyCareersFuture",
+  "title": "Associate Professor (Humanities, Arts and Social Sciences)",
+  "company": "SINGAPORE UNIVERSITY OF TECHNOLOGY AND DESIGN",
+  "location": "Singapore 8 SOMAPAH ROAD SINGAPORE UNIVERSITY OF TECHNOLOGY AND DESIGN 487372",
+  "salary_min": 12000,
+  "salary_max": 16000,
+  "salary_text": "$12,000 - $16,000 / month",
+  "employment_type": "Contract",
+  "posted_date": "2026-12-08",
+  "closing_date": "",
+  "url": "https://www.mycareersfuture.gov.sg/job/education-training/associate-professor-singapore-university-technology-design-82858877115d5834234b74937ed51d71",
+  "description": "",
+  "matched_keywords": [
+   "humanities sciences"
+  ],
+  "first_seen": "2026-12-14",
+  "is_new": true,
+  "category": "sociology"
+ }
+]

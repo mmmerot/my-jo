@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14 17:30 SGT",
+ "generated_at": "2026-12-14 17:34 SGT",
  "categories": [
   {
    "slug": "teaching-no-qualification-needed",
@@ -22,8 +22,8 @@
   {
    "slug": "sociology",
    "name": "Sociology",
-   "count": 0,
-   "new": 0
+   "count": 2,
+   "new": 2
   },
   {
    "slug": "teaching-qualification-required",
@@ -84,6 +84,10 @@
   "mycareersfuture 'sociology': 0 found, 0 kept",
   "jobstreet failed for 'sociology': HTTPError: 403 Client Error: Forbidden for url: https://sg.jobstreet.com/api/jobsearch/v5/search?siteKey=SG-Main&keywords=sociology&where=Singapore&page=1&pageSi",
   "careers_gov 'sociology': 0 found, 0 kept",
-  "indeed failed for 'sociology': HTTPError: 403 Client Error: Forbidden for url: https://sg.indeed.com/jobs?q=sociology&l=Singapore&start=0"
+  "indeed failed for 'sociology': HTTPError: 403 Client Error: Forbidden for url: https://sg.indeed.com/jobs?q=sociology&l=Singapore&start=0",
+  "mycareersfuture 'humanities sciences': 4 found, 2 kept",
+  "jobstreet failed for 'humanities sciences': HTTPError: 403 Client Error: Forbidden for url: https://sg.jobstreet.com/api/jobsearch/v5/search?siteKey=SG-Main&keywords=humanities+sciences&where=Singapore&pag",
+  "careers_gov 'humanities sciences': 0 found, 0 kept",
+  "indeed failed for 'humanities sciences': HTTPError: 403 Client Error: Forbidden for url: https://sg.indeed.com/jobs?q=humanities+sciences&l=Singapore&start=0"
  ]
 }
