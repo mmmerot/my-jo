@@ -1,0 +1,14 @@
+{
+  "teaching-education": {
+    "name": "Teaching / Education",
+    "terms": ["teacher", "lecturer", "tutor", "trainer", "educator", "instructor", "teaching", "education", "curriculum", "learning and development"]
+  },
+  "data-analytics": {
+    "name": "Data Analytics",
+    "terms": ["data analyst", "data", "analytics", "business intelligence", "bi analyst", "statistic"]
+  },
+  "research": {
+    "name": "Research",
+    "terms": ["research assistant", "research associate", "research executive", "research analyst", "research officer", "researcher", "survey"]
+  }
+}
