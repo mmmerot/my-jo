@@ -27,7 +27,8 @@ def _clean(text) -> str:
 
 
 # ---------------------------------------------------------------- MyCareersFuture
-def mycareersfuture(keyword: str, settings: dict, cfg: dict) -> listjobs = []
+def mycareersfuture(keyword: str, settings: dict, cfg: dict) -> list
+jobs = []
     for page in range(settings.get("max_pages_per_keyword", 3)):
         url = f"https://api.mycareersfuture.gov.sg/v2/search?limit=50&page={page}"
         body = {"search": keyword, "sortBy": ["new_posting_date"]}
@@ -67,7 +68,8 @@ def mycareersfuture(keyword: str, settings: dict, cfg: dict) -> listjobs = []
 
 
 # ---------------------------------------------------------------- Jobstreet
-def jobstreet(keyword: str, settings: dict, cfg: dict) -> listjobs = []
+def jobstreet(keyword: str, settings: dict, cfg: dict) -> list
+jobs = []
     for page in range(1, settings.get("max_pages_per_keyword", 3) + 1):
         r = requests.get("https://sg.jobstreet.com/api/jobsearch/v5/search",
                          params={"siteKey": "SG-Main", "keywords": keyword, "where": "Singapore",
@@ -100,7 +102,8 @@ def jobstreet(keyword: str, settings: dict, cfg: dict) -> listjobs = []
 
 
 # ---------------------------------------------------------------- Careers@Gov
-def careers_gov(keyword: str, settings: dict, cfg: dict) -> list"""Set "endpoint" in config/settings.json to the JSON search URL the site uses.
+def careers_gov(keyword: str, settings: dict, cfg: dict) -> list
+"""Set "endpoint" in config/settings.json to the JSON search URL the site uses.
     Use {keyword} as the placeholder."""
     endpoint = cfg.get("endpoint", "").strip()
     if not endpoint:
@@ -135,7 +138,8 @@ def careers_gov(keyword: str, settings: dict, cfg: dict) -> list"""Set "endpoint
 
 
 # ---------------------------------------------------------------- Indeed
-def indeed(keyword: str, settings: dict, cfg: dict) -> list"""Best effort. Indeed often blocks requests from GitHub servers (HTTP 403)."""
+def indeed(keyword: str, settings: dict, cfg: dict) -> list
+"""Best effort Indeed often blocks requests from GitHub servers (HTTP 403)."""
     jobs = []
     for page in range(settings.get("max_pages_per_keyword", 3)):
         r = requests.get("https://sg.indeed.com/jobs",
