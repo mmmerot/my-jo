@@ -17,12 +17,20 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -r requirements.txt
-      - run: python scraper/main.py
-      - name: Save results
+      - name: Search and save results (retries if another run saved first)
         run: |
           git config user.name "job-tracker-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add docs config
-          git diff --cached --quiet || git commit -m "Daily update $(TZ=Asia/Singapore date +'%Y-%m-%d')"
-          git push
-
+          for attempt in 1 2 3 4 5; do
+            git fetch origin main
+            git reset --hard origin/main
+            python scraper/main.py
+            git add -A docs config
+            git diff --cached --quiet && exit 0
+            git commit -m "Daily update $(TZ=Asia/Singapore date +'%Y-%m-%d')"
+            git push origin HEAD:main && exit 0
+            echo "Another run saved first. Retrying with the latest version (attempt $attempt)..."
+            sleep $((attempt * 20))
+          done
+          echo "Could not save after 5 attempts."
+          exit 1
