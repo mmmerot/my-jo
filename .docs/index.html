@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>SG Job Tracker</title>
+<style>
+  :root { --bg:#f6f7f9; --card:#fff; --text:#1f2933; --muted:#616e7c; --line:#e4e7eb; --accent:#2563eb; --new:#16a34a; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#111418; --card:#1b1f24; --text:#e6e8eb; --muted:#9aa5b1; --line:#2c323a; --accent:#60a5fa; --new:#4ade80; } }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:Segoe UI, Arial, sans-serif; background:var(--bg); color:var(--text); }
+  header { padding:16px 20px; border-bottom:1px solid var(--line); background:var(--card); }
+  header h1 { margin:0; font-size:20px; } header p { margin:4px 0 0; color:var(--muted); font-size:13px; }
+  .wrap { display:grid; grid-template-columns:230px 1fr; gap:16px; padding:16px 20px; }
+  @media (max-width:760px) { .wrap { grid-template-columns:1fr; } }
+  nav button { display:flex; justify-content:space-between; width:100%; padding:9px 10px; margin-bottom:4px; border:1px solid var(--line);
+    background:var(--card); color:var(--text); border-radius:8px; cursor:pointer; text-align:left; font-size:14px; }
+  nav button.active { border-color:var(--accent); outline:2px solid var(--accent); }
+  .pill { font-size:12px; color:var(--muted); } .pill b { color:var(--new); }
+  .filters { display:grid; grid-template-columns:repeat(auto-fit,minmax(170px,1fr)); gap:10px; background:var(--card);
+    border:1px solid var(--line); border-radius:10px; padding:12px; margin-bottom:12px; }
+  label { font-size:12px; color:var(--muted); display:flex; flex-direction:column; gap:4px; }
+  label.check { flex-direction:row; align-items:center; gap:6px; color:var(--text); font-size:13px; }
+  input, select { padding:7px 8px; border:1px solid var(--line); border-radius:6px; background:var(--bg); color:var(--text); font-size:13px; }
+  .bar { display:flex; justify-content:space-between; align-items:center; margin:6px 0 10px; font-size:13px; color:var(--muted); gap:8px; flex-wrap:wrap; }
+  .bar a, .bar button { color:var(--accent); background:none; border:none; cursor:pointer; font-size:13px; padding:0; }
+  .job { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:12px 14px; margin-bottom:10px; }
+  .job h3 { margin:0 0 4px; font-size:16px; } .job h3 a { color:var(--accent); text-decoration:none; }
+  .meta { font-size:13px; color:var(--muted); display:flex; flex-wrap:wrap; gap:4px 14px; }
+  .tag { display:inline-block; font-size:11px; font-weight:600; padding:2px 7px; border-radius:10px; margin-left:6px; vertical-align:middle; }
+  .tag.new { background:var(--new); color:#fff; } .tag.nosal { border:1px solid var(--muted); color:var(--muted); }
+  .desc { font-size:13px; margin:8px 0 0; color:var(--text); }
+  .row { display:flex; justify-content:space-between; align-items:center; gap:10px; margin-top:8px; flex-wrap:wrap; }
+  .empty { padding:30px; text-align:center; color:var(--muted); }
+  details.log { font-size:12px; color:var(--muted); margin-top:16px; }
+  :focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>SG Job Tracker</h1>
+  <p id="updated">Loading…</p>
+</header>
+<div class="wrap">
+  <nav id="folders" aria-label="Job folders"></nav>
+  <main>
+    <div class="filters">
+      <label>Search title / company / description<input id="q" placeholder="e.g. sociology"></label>
+      <label>Must include (comma-separated)<input id="inc" placeholder="e.g. degree, research"></label>
+      <label>Exclude (comma-separated)<input id="exc" placeholder="e.g. contract, weekend"></label>
+      <label>Min. monthly salary (S$)<input id="minsal" type="number" min="0" step="100" placeholder="5000"></label>
+      <label>Source<select id="src"><option value="">All</option></select></label>
+      <label>Employment type<select id="etype"><option value="">All</option></select></label>
+      <label>My status<select id="stat"><option value="">All</option><option>Interested</option><option>Applied</option><option>Rejected</option><option value="none">Not marked</option></select></label>
+      <label>Sort by<select id="sort"><option value="new">Newest first</option><option value="closing">Closing soonest</option><option value="salary">Highest salary</option></select></label>
+      <label class="check"><input id="onlynew" type="checkbox"> New today only</label>
+      <label class="check"><input id="hidenosal" type="checkbox"> Hide salary not shown</label>
+      <label class="check"><input id="hiderej" type="checkbox" checked> Hide rejected</label>
+    </div>
+    <div class="bar"><span id="count" aria-live="polite"></span><span><a id="csv" href="#">Download this folder (CSV)</a> · <button type="button" id="reset">Reset filters</button></span></div>
+    <div id="list"></div>
+    <details class="log"><summary>Last run log</summary><pre id="log"></pre></details>
+  </main>
+</div>
+<script>
+(() => {
+  const $ = id => document.getElementById(id);
+  const STATUS_KEY = "sgjob-status", FILTER_KEY = "sgjob-filters";
+  const status = JSON.parse(localStorage.getItem(STATUS_KEY) || "{}");
+  let index = null, current = null, jobs = [];
+  const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+  const words = s => s.split(",").map(w => w.trim().toLowerCase()).filter(Boolean);
+  const filterIds = ["q","inc","exc","minsal","src","etype","stat","sort","onlynew","hidenosal","hiderej"];
+
+  function saveFilters() {
+    const f = {}; filterIds.forEach(id => f[id] = $(id).type === "checkbox" ? $(id).checked : $(id).value);
+    localStorage.setItem(FILTER_KEY, JSON.stringify(f));
+  }
+  function loadFilters() {
+    const f = JSON.parse(localStorage.getItem(FILTER_KEY) || "{}");
+    filterIds.forEach(id => { if (id in f && id !== "src" && id !== "etype") $(id).type === "checkbox" ? $(id).checked = f[id] : $(id).value = f[id]; });
+  }
+
+  async function init() {
+    try { index = await (await fetch("data/index.json", {cache:"no-store"})).json(); }
+    catch { $("updated").textContent = "No data yet. Run the 'Daily job search' workflow on GitHub once."; return; }
+    $("updated").textContent = "Last updated: " + index.generated_at + " · refreshes daily at 7am";
+    $("log").textContent = (index.log || []).join("\n");
+    const nav = $("folders");
+    index.categories.forEach(c => {
+      const b = document.createElement("button"); b.type = "button"; b.dataset.slug = c.slug;
+      b.innerHTML = `<span>📁 ${esc(c.name)}</span><span class="pill">${c.count}${c.new ? ` · <b>${c.new} new</b>` : ""}</span>`;
+      b.addEventListener("click", () => openFolder(c.slug));
+      nav.appendChild(b);
+    });
+    loadFilters();
+    if (index.categories.length) openFolder(location.hash.slice(1) || index.categories[0].slug);
+  }
+
+  async function openFolder(slug) {
+    if (!index.categories.some(c => c.slug === slug)) slug = index.categories[0].slug;
+    current = slug; location.hash = slug;
+    document.querySelectorAll("nav button").forEach(b => b.classList.toggle("active", b.dataset.slug === slug));
+    $("csv").href = `jobs/${slug}/jobs.csv`;
+    try { jobs = await (await fetch(`jobs/${slug}/jobs.json`, {cache:"no-store"})).json(); } catch { jobs = []; }
+    fillSelect("src", jobs.flatMap(j => j.source.split(", ")));
+    fillSelect("etype", jobs.flatMap(j => (j.employment_type || "").split(", ")));
+    render();
+  }
+
+  function fillSelect(id, values) {
+    const sel = $(id), keep = sel.value;
+    sel.innerHTML = '<option value="">All</option>' + [...new Set(values.filter(Boolean))].sort().map(v => `<option>${esc(v)}</option>`).join("");
+    if ([...sel.options].some(o => o.value === keep)) sel.value = keep;
+  }
+
+  function render() {
+    saveFilters();
+    const q = $("q").value.trim().toLowerCase(), inc = words($("inc").value), exc = words($("exc").value);
+    let minsal = parseFloat($("minsal").value); minsal = isFinite(minsal) && minsal > 0 ? Math.min(minsal, 1e6) : 0;
+    const src = $("src").value, et = $("etype").value, st = $("stat").value;
+    let list = jobs.filter(j => {
+      const blob = `${j.title} ${j.company} ${j.description} ${j.employment_type}`.toLowerCase();
+      const sal = j.salary_max ?? j.salary_min, mine = status[j.id] || "";
+      if (q && !blob.includes(q)) return false;
+      if (inc.some(w => !blob.includes(w))) return false;
+      if (exc.some(w => blob.includes(w))) return false;
+      if (minsal && sal != null && sal < minsal) return false;
+      if ($("hidenosal").checked && sal == null) return false;
+      if (src && !j.source.includes(src)) return false;
+      if (et && !(j.employment_type || "").includes(et)) return false;
+      if (st === "none" ? mine : st && mine !== st) return false;
+      if ($("hiderej").checked && mine === "Rejected" && st !== "Rejected") return false;
+      if ($("onlynew").checked && !j.is_new) return false;
+      return true;
+    });
+    const s = $("sort").value;
+    if (s === "closing") list.sort((a,b) => (a.closing_date || "9999").localeCompare(b.closing_date || "9999"));
+    else if (s === "salary") list.sort((a,b) => (b.salary_max ?? b.salary_min ?? -1) - (a.salary_max ?? a.salary_min ?? -1));
+    else list.sort((a,b) => (b.is_new - a.is_new) || (b.posted_date || b.first_seen).localeCompare(a.posted_date || a.first_seen));
+
+    $("count").textContent = `${list.length} of ${jobs.length} listings shown`;
+    $("list").innerHTML = list.length ? list.map(j => `
+      <article class="job">
+        <h3><a href="${esc(j.url)}" target="_blank" rel="noopener">${esc(j.title)}</a>${j.is_new ? '<span class="tag new">NEW</span>' : ""}${(j.salary_min ?? j.salary_max) == null ? '<span class="tag nosal">Salary not shown</span>' : ""}</h3>
+        <div class="meta"><span>🏢 ${esc(j.company || "—")}</span><span>💵 ${esc(j.salary_text || "—")}</span>
+          <span>🗂 ${esc(j.employment_type || "—")}</span><span>🔎 ${esc(j.source)}</span>
+          <span>📅 Posted ${esc(j.posted_date || j.first_seen)}</span>${j.closing_date ? `<span>⏳ Closes ${esc(j.closing_date)}</span>` : ""}</div>
+        <p class="desc">${esc((j.description || "").slice(0, 260))}${(j.description || "").length > 260 ? "…" : ""}</p>
+        <div class="row"><span class="pill">Matched: ${esc(j.matched_keywords.join(", "))}</span>
+          <label class="check">My status <select data-id="${esc(j.id)}" class="status">
+            ${["","Interested","Applied","Rejected"].map(o => `<option value="${o}" ${status[j.id] === o ? "selected" : ""}>${o || "—"}</option>`).join("")}
+          </select></label></div>
+      </article>`).join("") : '<div class="empty">No listings match these filters.</div>';
+  }
+
+  $("list").addEventListener("change", e => {
+    if (!e.target.classList.contains("status")) return;
+    const id = e.target.dataset.id;
+    e.target.value ? status[id] = e.target.value : delete status[id];
+    localStorage.setItem(STATUS_KEY, JSON.stringify(status));
+    render();
+  });
+  filterIds.forEach(id => $(id).addEventListener(["q","inc","exc","minsal"].includes(id) ? "input" : "change", render));
+  $("reset").addEventListener("click", () => {
+    filterIds.forEach(id => $(id).type === "checkbox" ? $(id).checked = id === "hiderej" : $(id).value = id === "sort" ? "new" : "");
+    render();
+  });
+  init();
+})();
+</script>
+</body>
+</html>
