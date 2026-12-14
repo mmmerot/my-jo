@@ -18,14 +18,22 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: python scripts/remove_keyword.py "$KEYWORD"
+      - name: Delete keyword and save (retries if another run saved first)
         env:
-          KEYWORD: ${{ github.event.inputs.keyword }}
-      - env:
           KEYWORD: ${{ github.event.inputs.keyword }}
         run: |
           git config user.name "job-tracker-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add -A config
-          git diff --cached --quiet || git commit -m "Remove keyword: $KEYWORD"
-          git push
+          for attempt in 1 2 3 4 5; do
+            git fetch origin main
+            git reset --hard origin/main
+            python scripts/remove_keyword.py "$KEYWORD"
+            git add -A config
+            git diff --cached --quiet && exit 0
+            git commit -m "Remove keyword: $KEYWORD"
+            git push origin HEAD:main && exit 0
+            echo "Another run saved first. Retrying with the latest version (attempt $attempt)..."
+            sleep $((attempt * 20))
+          done
+          echo "Could not save after 5 attempts."
+          exit 1
