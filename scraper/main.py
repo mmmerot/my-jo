@@ -29,11 +29,15 @@ EXTRA_FOLDER_NAMES = {
     QUAL_FOLDER: "Teaching - Qualification Required",
 }
 TEACHING_QUAL = re.compile(
-    r"\b(nie|pgde|post-?graduate diploma in education|diploma in education|dip\.? ?ed|"
-    r"teaching (qualification|certificate|certification|licen[cs]e|diploma)|"
-    r"(moe|ecda)(?:-| )(registered|certified|trained|qualified)|registered teacher|qualified teacher|"
-    r"trained teacher|bachelor of education|b\.? ?ed|aclp|acta|celta|tesol|tefl|"
+    r"\b(pgde|pgce|ipgce|nie|post-?graduate (diploma|certificate) in education|diploma in education|"
+    r"dip\.? ?ed|bachelor of education|b\.? ?ed|qts|qualified teacher status|"
+    r"(international|recogni[sz]ed|recognised|accredited|valid|formal|relevant) teaching (qualification|certificate|certification|licen[cs]e|credential)s?|"
+    r"teaching (qualification|certificate|certification|licen[cs]e|credential|diploma)s?|"
+    r"(moe|ecda)(?:-| )(registered|certified|trained|qualified)|"
+    r"(registered|qualified|trained|certified|licensed) teacher|"
+    r"ib (certificate|certified|trained)|celta|delta|tesol|tefl|aclp|acta|"
     r"wsq (trainer|adult educator)|certified (trainer|adult educator))\b", re.I)
+TUTOR_TITLE = re.compile(r"\b(tutor|tutors|tuition)\b", re.I)
 
 
 def load_json(path, default):
@@ -57,8 +61,15 @@ def dedupe_key(job):
     return norm(job.get("title")) + "|" + norm(job.get("company"))
 
 
+def hidden_folders(categories):
+    """Teaching folders the user has deleted from the website."""
+    return set(categories.get(TEACHING_FOLDER, {}).get("hidden_folders", list()))
+
+
 def needs_teaching_qualification(job):
     """True if a sentence mentions a teaching qualification WITHOUT words like 'preferred'."""
+    if TUTOR_TITLE.search(job.get("title") or ""):
+        return False  # tutors always go to "No Qualification Needed"
     text = (job.get("title") or "") + ". " + (job.get("description") or "")
     for sentence in re.split(r"(?<=[.;\n])\s+|\n", text):
         if TEACHING_QUAL.search(sentence) and not SOFTENERS.search(sentence):
@@ -66,10 +77,10 @@ def needs_teaching_qualification(job):
     return False
 
 
-def folders_for(slug):
+def folders_for(slug, hidden):
     """Website folders that a keyword category appears as."""
     if slug == TEACHING_FOLDER:
-        return (NO_QUAL_FOLDER, QUAL_FOLDER)
+        return tuple(f for f in (NO_QUAL_FOLDER, QUAL_FOLDER) if f not in hidden)
     return (slug,)
 
 
@@ -84,12 +95,13 @@ def target_folder(slug, job):
 def collect(settings, keywords, categories):
     log = []
     by_cat = {}
+    hidden = hidden_folders(categories)
     for entry in keywords:
         kw = entry.get("keyword")
         slug, created = resolve_category(kw, entry.get("category"), categories)
         if created:
             log.append(f"New folder created: {slug} (from keyword '{kw}')")
-        for folder in folders_for(slug):
+        for folder in folders_for(slug, hidden):
             by_cat.setdefault(folder, {})  # show the folder even when it has no listings
         for name, cfg in settings.get("sources", {}).items():
             if not cfg.get("enabled") or name not in SOURCES:
@@ -108,7 +120,10 @@ def collect(settings, keywords, categories):
                 ok, _ = passes(job, settings)
                 if not ok:
                     continue
-                bucket = by_cat.setdefault(target_folder(slug, job), {})
+                folder = target_folder(slug, job)
+                if folder in hidden:
+                    continue  # this teaching folder was deleted
+                bucket = by_cat.setdefault(folder, {})
                 key = dedupe_key(job)
                 if key in bucket:
                     existing = bucket.get(key)
