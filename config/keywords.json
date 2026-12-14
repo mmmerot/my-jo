@@ -1,0 +1,12 @@
+[
+  {"keyword": "lecturer sociology", "category": "teaching-education"},
+  {"keyword": "lecturer social sciences", "category": "teaching-education"},
+  {"keyword": "humanities teacher", "category": "teaching-education"},
+  {"keyword": "general paper teacher", "category": "teaching-education"},
+  {"keyword": "corporate trainer", "category": "teaching-education"},
+  {"keyword": "data analyst", "category": "data-analytics"},
+  {"keyword": "survey data analyst", "category": "data-analytics"},
+  {"keyword": "research assistant", "category": "research"},
+  {"keyword": "research analyst", "category": "research"},
+  {"keyword": "senior research executive", "category": "research"}
+]
