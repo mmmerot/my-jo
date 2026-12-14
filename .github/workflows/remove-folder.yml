@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       folder:
-        description: "Folder ID to delete (e.g. research). Its keywords are deleted too."
+        description: "Folder ID to delete (e.g. research)"
         required: true
 
 permissions:
