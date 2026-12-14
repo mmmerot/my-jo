@@ -1,0 +1,31 @@
+name: Remove keyword
+
+on:
+  workflow_dispatch:
+    inputs:
+      keyword:
+        description: "Keyword to delete exactly as listed (e.g. data analyst)"
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  remove:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python scripts/remove_keyword.py "$KEYWORD"
+        env:
+          KEYWORD: ${{ github.event.inputs.keyword }}
+      - env:
+          KEYWORD: ${{ github.event.inputs.keyword }}
+        run: |
+          git config user.name "job-tracker-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A config
+          git diff --cached --quiet || git commit -m "Remove keyword: $KEYWORD"
+          git push
