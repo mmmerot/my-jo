@@ -1,0 +1,31 @@
+name: Remove folder
+
+on:
+  workflow_dispatch:
+    inputs:
+      folder:
+        description: "Folder ID to delete (e.g. research). Its keywords are deleted too."
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  remove:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python scripts/remove_folder.py "$FOLDER"
+        env:
+          FOLDER: ${{ github.event.inputs.folder }}
+      - env:
+          FOLDER: ${{ github.event.inputs.folder }}
+        run: |
+          git config user.name "job-tracker-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A docs config
+          git diff --cached --quiet || git commit -m "Remove folder: $FOLDER"
+          git push
