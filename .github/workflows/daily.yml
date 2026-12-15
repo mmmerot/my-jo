@@ -2,7 +2,7 @@ name: Daily job search
 
 on:
   schedule:
-    - cron: "0 23 * * *"   # 23:00 UTC = 7:00am Singapore time
+    - cron: "7 23 * * *"   # 23:00 UTC = 7:07am Singapore time
   workflow_dispatch:
 
 permissions:
