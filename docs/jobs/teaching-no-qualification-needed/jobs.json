@@ -1,5 +1,47 @@
 [
  {
+  "id": "mcf-bbffb8d372491152e73d43fa2d837550",
+  "source": "MyCareersFuture",
+  "title": "English Tutor",
+  "company": "BOWEN LEARNING INTERNATIONAL PTE. LTD.",
+  "location": "Singapore 8 EU TONG SEN STREET THE CENTRAL 059818",
+  "salary_min": 4000,
+  "salary_max": 7000,
+  "salary_text": "$4,000 - $7,000 / month",
+  "employment_type": "Full Time",
+  "posted_date": "2026-12-14",
+  "closing_date": "",
+  "url": "https://www.mycareersfuture.gov.sg/job/education-training/english-tutor-bowen-learning-international-bbffb8d372491152e73d43fa2d837550",
+  "description": "",
+  "matched_keywords": [
+   "tutor"
+  ],
+  "first_seen": "2026-12-15",
+  "is_new": true,
+  "category": "teaching-no-qualification-needed"
+ },
+ {
+  "id": "mcf-8696d6caca8c94ab947b13f5561963ff",
+  "source": "MyCareersFuture",
+  "title": "Tuition Teacher (Secondary)",
+  "company": "SEARCH AVENUE PRIVATE LIMITED",
+  "location": "Singapore ",
+  "salary_min": 4500,
+  "salary_max": 6000,
+  "salary_text": "$4,500 - $6,000 / month",
+  "employment_type": "Permanent, Full Time",
+  "posted_date": "2026-12-14",
+  "closing_date": "",
+  "url": "https://www.mycareersfuture.gov.sg/job/education-training/tuition-teacher-search-avenue-8696d6caca8c94ab947b13f5561963ff",
+  "description": "",
+  "matched_keywords": [
+   "tutor"
+  ],
+  "first_seen": "2026-12-15",
+  "is_new": true,
+  "category": "teaching-no-qualification-needed"
+ },
+ {
   "id": "mcf-bc4c8cde08ced98bb2024d0c27355fb0",
   "source": "MyCareersFuture",
   "title": "English Tutor - Phonics/ Primary",
@@ -17,7 +59,7 @@
    "tutor"
   ],
   "first_seen": "2026-12-14",
-  "is_new": true,
+  "is_new": false,
   "category": "teaching-no-qualification-needed"
  },
  {
@@ -38,7 +80,7 @@
    "tutor"
   ],
   "first_seen": "2026-12-14",
-  "is_new": true,
+  "is_new": false,
   "category": "teaching-no-qualification-needed"
  },
  {
@@ -59,7 +101,7 @@
    "tutor"
   ],
   "first_seen": "2026-12-14",
-  "is_new": true,
+  "is_new": false,
   "category": "teaching-no-qualification-needed"
  },
  {
@@ -80,7 +122,7 @@
    "tutor"
   ],
   "first_seen": "2026-12-14",
-  "is_new": true,
+  "is_new": false,
   "category": "teaching-no-qualification-needed"
  },
  {
@@ -101,7 +143,7 @@
    "tutor"
   ],
   "first_seen": "2026-12-14",
-  "is_new": true,
+  "is_new": false,
   "category": "teaching-no-qualification-needed"
  },
  {
@@ -122,7 +164,7 @@
    "tutor"
   ],
   "first_seen": "2026-12-14",
-  "is_new": true,
+  "is_new": false,
   "category": "teaching-no-qualification-needed"
  },
  {
@@ -143,7 +185,7 @@
    "tutor"
   ],
   "first_seen": "2026-12-14",
-  "is_new": true,
+  "is_new": false,
   "category": "teaching-no-qualification-needed"
  },
  {
@@ -164,7 +206,7 @@
    "tutor"
   ],
   "first_seen": "2026-12-14",
-  "is_new": true,
+  "is_new": false,
   "category": "teaching-no-qualification-needed"
  },
  {
@@ -185,7 +227,7 @@
    "tutor"
   ],
   "first_seen": "2026-12-14",
-  "is_new": true,
+  "is_new": false,
   "category": "teaching-no-qualification-needed"
  },
  {
@@ -206,7 +248,7 @@
    "tutor"
   ],
   "first_seen": "2026-12-14",
-  "is_new": true,
+  "is_new": false,
   "category": "teaching-no-qualification-needed"
  },
  {
@@ -227,7 +269,7 @@
    "humanities teacher"
   ],
   "first_seen": "2026-12-14",
-  "is_new": true,
+  "is_new": false,
   "category": "teaching-no-qualification-needed"
  },
  {
@@ -248,7 +290,7 @@
    "tutor"
   ],
   "first_seen": "2026-12-14",
-  "is_new": true,
+  "is_new": false,
   "category": "teaching-no-qualification-needed"
  },
  {
@@ -269,7 +311,7 @@
    "tutor"
   ],
   "first_seen": "2026-12-14",
-  "is_new": true,
+  "is_new": false,
   "category": "teaching-no-qualification-needed"
  },
  {
@@ -290,7 +332,7 @@
    "tutor"
   ],
   "first_seen": "2026-12-14",
-  "is_new": true,
+  "is_new": false,
   "category": "teaching-no-qualification-needed"
  },
  {
@@ -311,7 +353,7 @@
    "tutor"
   ],
   "first_seen": "2026-12-14",
-  "is_new": true,
+  "is_new": false,
   "category": "teaching-no-qualification-needed"
  },
  {
@@ -332,7 +374,7 @@
    "tutor"
   ],
   "first_seen": "2026-12-14",
-  "is_new": true,
+  "is_new": false,
   "category": "teaching-no-qualification-needed"
  },
  {
@@ -353,7 +395,7 @@
    "tutor"
   ],
   "first_seen": "2026-12-14",
-  "is_new": true,
+  "is_new": false,
   "category": "teaching-no-qualification-needed"
  },
  {
@@ -374,7 +416,7 @@
    "tutor"
   ],
   "first_seen": "2026-12-14",
-  "is_new": true,
+  "is_new": false,
   "category": "teaching-no-qualification-needed"
  },
  {
@@ -395,7 +437,7 @@
    "lecturer social sciences"
   ],
   "first_seen": "2026-12-14",
-  "is_new": true,
+  "is_new": false,
   "category": "teaching-no-qualification-needed"
  },
  {
@@ -416,7 +458,7 @@
    "corporate trainer"
   ],
   "first_seen": "2026-12-14",
-  "is_new": true,
+  "is_new": false,
   "category": "teaching-no-qualification-needed"
  },
  {
@@ -437,7 +479,7 @@
    "tutor"
   ],
   "first_seen": "2026-12-14",
-  "is_new": true,
+  "is_new": false,
   "category": "teaching-no-qualification-needed"
  },
  {
@@ -458,7 +500,7 @@
    "tutor"
   ],
   "first_seen": "2026-12-14",
-  "is_new": true,
+  "is_new": false,
   "category": "teaching-no-qualification-needed"
  },
  {
@@ -479,7 +521,7 @@
    "tutor"
   ],
   "first_seen": "2026-12-14",
-  "is_new": true,
+  "is_new": false,
   "category": "teaching-no-qualification-needed"
  },
  {
@@ -500,7 +542,7 @@
    "tutor"
   ],
   "first_seen": "2026-12-14",
-  "is_new": true,
+  "is_new": false,
   "category": "teaching-no-qualification-needed"
  },
  {
@@ -521,7 +563,7 @@
    "tutor"
   ],
   "first_seen": "2026-12-14",
-  "is_new": true,
+  "is_new": false,
   "category": "teaching-no-qualification-needed"
  },
  {
@@ -542,7 +584,7 @@
    "tutor"
   ],
   "first_seen": "2026-12-14",
-  "is_new": true,
+  "is_new": false,
   "category": "teaching-no-qualification-needed"
  },
  {
@@ -563,7 +605,7 @@
    "tutor"
   ],
   "first_seen": "2026-12-14",
-  "is_new": true,
+  "is_new": false,
   "category": "teaching-no-qualification-needed"
  },
  {
@@ -584,7 +626,7 @@
    "tutor"
   ],
   "first_seen": "2026-12-14",
-  "is_new": true,
+  "is_new": false,
   "category": "teaching-no-qualification-needed"
  },
  {
@@ -605,7 +647,7 @@
    "corporate trainer"
   ],
   "first_seen": "2026-12-14",
-  "is_new": true,
+  "is_new": false,
   "category": "teaching-no-qualification-needed"
  },
  {
@@ -626,7 +668,7 @@
    "tutor"
   ],
   "first_seen": "2026-12-14",
-  "is_new": true,
+  "is_new": false,
   "category": "teaching-no-qualification-needed"
  },
  {
@@ -647,49 +689,7 @@
    "tutor"
   ],
   "first_seen": "2026-12-14",
-  "is_new": true,
-  "category": "teaching-no-qualification-needed"
- },
- {
-  "id": "mcf-c27491336bc4eefdb04308ba5643ba72",
-  "source": "MyCareersFuture",
-  "title": "Full-Time IGCSE/Primary English Tutor",
-  "company": "QUINTESSENTIAL EDUCATION CENTRE LLP",
-  "location": "Singapore 545 ORCHARD ROAD FAR EAST SHOPPING CENTRE 238882",
-  "salary_min": 4500,
-  "salary_max": 8000,
-  "salary_text": "$4,500 - $8,000 / month",
-  "employment_type": "Permanent",
-  "posted_date": "2026-11-18",
-  "closing_date": "",
-  "url": "https://www.mycareersfuture.gov.sg/job/professional-services/full-time-igcseprimary-english-tutor-quintessential-education-centre-c27491336bc4eefdb04308ba5643ba72",
-  "description": "",
-  "matched_keywords": [
-   "tutor"
-  ],
-  "first_seen": "2026-12-14",
-  "is_new": true,
-  "category": "teaching-no-qualification-needed"
- },
- {
-  "id": "mcf-f1510d6ba84e8e9fba012bdba148b71e",
-  "source": "MyCareersFuture",
-  "title": "Mathematics Tutor (Primary/IGCSE/IB)",
-  "company": "QUINTESSENTIAL EDUCATION CENTRE LLP",
-  "location": "Singapore 545 ORCHARD ROAD FAR EAST SHOPPING CENTRE 238882",
-  "salary_min": 5000,
-  "salary_max": 7000,
-  "salary_text": "$5,000 - $7,000 / month",
-  "employment_type": "Full Time",
-  "posted_date": "2026-11-18",
-  "closing_date": "",
-  "url": "https://www.mycareersfuture.gov.sg/job/professional-services/mathematics-tutor-quintessential-education-centre-f1510d6ba84e8e9fba012bdba148b71e",
-  "description": "",
-  "matched_keywords": [
-   "tutor"
-  ],
-  "first_seen": "2026-12-14",
-  "is_new": true,
+  "is_new": false,
   "category": "teaching-no-qualification-needed"
  },
  {
@@ -710,7 +710,7 @@
    "humanities teacher"
   ],
   "first_seen": "2026-12-14",
-  "is_new": true,
+  "is_new": false,
   "category": "teaching-no-qualification-needed"
  }
 ]

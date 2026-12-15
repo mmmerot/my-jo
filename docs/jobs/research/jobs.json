@@ -1,5 +1,47 @@
 [
  {
+  "id": "mcf-e36108294f92930e32ae59714e2d6ce1",
+  "source": "MyCareersFuture",
+  "title": "Design Researcher - #1901",
+  "company": "JOBSTER PRIVATE LTD.",
+  "location": "Singapore ",
+  "salary_min": 4500,
+  "salary_max": 6000,
+  "salary_text": "$4,500 - $6,000 / month",
+  "employment_type": "Contract, Full Time",
+  "posted_date": "2026-12-14",
+  "closing_date": "",
+  "url": "https://www.mycareersfuture.gov.sg/job/design/design-researcher-1901-jobster-e36108294f92930e32ae59714e2d6ce1",
+  "description": "",
+  "matched_keywords": [
+   "research analyst"
+  ],
+  "first_seen": "2026-12-15",
+  "is_new": true,
+  "category": "research"
+ },
+ {
+  "id": "mcf-bd5a3bbe1f4d44c3834449fb291f6248",
+  "source": "MyCareersFuture",
+  "title": "🔬  Research Executive (Buona Vista)",
+  "company": "SEACARE MANPOWER SERVICES PTE LTD",
+  "location": "Singapore 52 CHIN SWEE ROAD SEACARE BUILDING 169875",
+  "salary_min": 4800,
+  "salary_max": 5000,
+  "salary_text": "$4,800 - $5,000 / month",
+  "employment_type": "Temporary, Contract",
+  "posted_date": "2026-12-14",
+  "closing_date": "",
+  "url": "https://www.mycareersfuture.gov.sg/job/admin/%F0%9F%94%AC-research-executive-seacare-manpower-services-bd5a3bbe1f4d44c3834449fb291f6248",
+  "description": "",
+  "matched_keywords": [
+   "research analyst"
+  ],
+  "first_seen": "2026-12-15",
+  "is_new": true,
+  "category": "research"
+ },
+ {
   "id": "mcf-d0a5a0aa1e4f406dc8ca160fc889d49a",
   "source": "MyCareersFuture",
   "title": "Research Assistant (Formal Methods for Safe and Secure Hardware)",
@@ -17,7 +59,7 @@
    "research assistant"
   ],
   "first_seen": "2026-12-14",
-  "is_new": true,
+  "is_new": false,
   "category": "research"
  },
  {
@@ -38,7 +80,7 @@
    "research assistant"
   ],
   "first_seen": "2026-12-14",
-  "is_new": true,
+  "is_new": false,
   "category": "research"
  },
  {
@@ -59,7 +101,7 @@
    "research assistant"
   ],
   "first_seen": "2026-12-14",
-  "is_new": true,
+  "is_new": false,
   "category": "research"
  },
  {
@@ -80,7 +122,7 @@
    "research assistant"
   ],
   "first_seen": "2026-12-14",
-  "is_new": true,
+  "is_new": false,
   "category": "research"
  },
  {
@@ -101,7 +143,7 @@
    "research assistant"
   ],
   "first_seen": "2026-12-14",
-  "is_new": true,
+  "is_new": false,
   "category": "research"
  },
  {
@@ -122,7 +164,7 @@
    "research assistant"
   ],
   "first_seen": "2026-12-14",
-  "is_new": true,
+  "is_new": false,
   "category": "research"
  },
  {
@@ -143,7 +185,7 @@
    "research assistant"
   ],
   "first_seen": "2026-12-14",
-  "is_new": true,
+  "is_new": false,
   "category": "research"
  },
  {
@@ -164,7 +206,7 @@
    "research assistant"
   ],
   "first_seen": "2026-12-14",
-  "is_new": true,
+  "is_new": false,
   "category": "research"
  },
  {
@@ -185,7 +227,7 @@
    "research assistant"
   ],
   "first_seen": "2026-12-14",
-  "is_new": true,
+  "is_new": false,
   "category": "research"
  },
  {
@@ -206,7 +248,7 @@
    "research assistant"
   ],
   "first_seen": "2026-12-14",
-  "is_new": true,
+  "is_new": false,
   "category": "research"
  },
  {
@@ -227,7 +269,7 @@
    "research assistant"
   ],
   "first_seen": "2026-12-14",
-  "is_new": true,
+  "is_new": false,
   "category": "research"
  },
  {
@@ -248,7 +290,7 @@
    "research assistant"
   ],
   "first_seen": "2026-12-14",
-  "is_new": true,
+  "is_new": false,
   "category": "research"
  },
  {
@@ -269,7 +311,7 @@
    "research analyst"
   ],
   "first_seen": "2026-12-14",
-  "is_new": true,
+  "is_new": false,
   "category": "research"
  },
  {
@@ -290,7 +332,7 @@
    "research analyst"
   ],
   "first_seen": "2026-12-14",
-  "is_new": true,
+  "is_new": false,
   "category": "research"
  },
  {
@@ -311,7 +353,7 @@
    "research assistant"
   ],
   "first_seen": "2026-12-14",
-  "is_new": true,
+  "is_new": false,
   "category": "research"
  },
  {
@@ -332,7 +374,7 @@
    "research assistant"
   ],
   "first_seen": "2026-12-14",
-  "is_new": true,
+  "is_new": false,
   "category": "research"
  },
  {
@@ -353,7 +395,7 @@
    "research assistant"
   ],
   "first_seen": "2026-12-14",
-  "is_new": true,
+  "is_new": false,
   "category": "research"
  },
  {
@@ -374,7 +416,7 @@
    "research assistant"
   ],
   "first_seen": "2026-12-14",
-  "is_new": true,
+  "is_new": false,
   "category": "research"
  },
  {
@@ -395,7 +437,7 @@
    "research analyst"
   ],
   "first_seen": "2026-12-14",
-  "is_new": true,
+  "is_new": false,
   "category": "research"
  },
  {
@@ -416,7 +458,7 @@
    "research analyst"
   ],
   "first_seen": "2026-12-14",
-  "is_new": true,
+  "is_new": false,
   "category": "research"
  },
  {
@@ -437,7 +479,7 @@
    "research assistant"
   ],
   "first_seen": "2026-12-14",
-  "is_new": true,
+  "is_new": false,
   "category": "research"
  },
  {
@@ -458,7 +500,7 @@
    "research assistant"
   ],
   "first_seen": "2026-12-14",
-  "is_new": true,
+  "is_new": false,
   "category": "research"
  },
  {
@@ -479,7 +521,7 @@
    "research assistant"
   ],
   "first_seen": "2026-12-14",
-  "is_new": true,
+  "is_new": false,
   "category": "research"
  },
  {
@@ -500,7 +542,7 @@
    "research assistant"
   ],
   "first_seen": "2026-12-14",
-  "is_new": true,
+  "is_new": false,
   "category": "research"
  },
  {
@@ -521,7 +563,7 @@
    "research assistant"
   ],
   "first_seen": "2026-12-14",
-  "is_new": true,
+  "is_new": false,
   "category": "research"
  },
  {
@@ -542,7 +584,7 @@
    "research assistant"
   ],
   "first_seen": "2026-12-14",
-  "is_new": true,
+  "is_new": false,
   "category": "research"
  },
  {
@@ -563,7 +605,7 @@
    "research assistant"
   ],
   "first_seen": "2026-12-14",
-  "is_new": true,
+  "is_new": false,
   "category": "research"
  },
  {
@@ -584,7 +626,7 @@
    "research assistant"
   ],
   "first_seen": "2026-12-14",
-  "is_new": true,
+  "is_new": false,
   "category": "research"
  },
  {
@@ -605,7 +647,7 @@
    "research assistant"
   ],
   "first_seen": "2026-12-14",
-  "is_new": true,
+  "is_new": false,
   "category": "research"
  },
  {
@@ -626,7 +668,7 @@
    "research assistant"
   ],
   "first_seen": "2026-12-14",
-  "is_new": true,
+  "is_new": false,
   "category": "research"
  },
  {
@@ -647,7 +689,7 @@
    "research assistant"
   ],
   "first_seen": "2026-12-14",
-  "is_new": true,
+  "is_new": false,
   "category": "research"
  },
  {
@@ -668,7 +710,7 @@
    "research assistant"
   ],
   "first_seen": "2026-12-14",
-  "is_new": true,
+  "is_new": false,
   "category": "research"
  },
  {
@@ -689,7 +731,7 @@
    "research assistant"
   ],
   "first_seen": "2026-12-14",
-  "is_new": true,
+  "is_new": false,
   "category": "research"
  },
  {
@@ -710,7 +752,7 @@
    "research assistant"
   ],
   "first_seen": "2026-12-14",
-  "is_new": true,
+  "is_new": false,
   "category": "research"
  },
  {
@@ -731,7 +773,7 @@
    "research analyst"
   ],
   "first_seen": "2026-12-14",
-  "is_new": true,
+  "is_new": false,
   "category": "research"
  },
  {
@@ -752,7 +794,7 @@
    "research analyst"
   ],
   "first_seen": "2026-12-14",
-  "is_new": true,
+  "is_new": false,
   "category": "research"
  },
  {
@@ -773,7 +815,7 @@
    "research analyst"
   ],
   "first_seen": "2026-12-14",
-  "is_new": true,
+  "is_new": false,
   "category": "research"
  },
  {
@@ -794,7 +836,7 @@
    "research analyst"
   ],
   "first_seen": "2026-12-14",
-  "is_new": true,
+  "is_new": false,
   "category": "research"
  },
  {
@@ -815,7 +857,7 @@
    "research assistant"
   ],
   "first_seen": "2026-12-14",
-  "is_new": true,
+  "is_new": false,
   "category": "research"
  },
  {
@@ -836,7 +878,7 @@
    "research assistant"
   ],
   "first_seen": "2026-12-14",
-  "is_new": true,
+  "is_new": false,
   "category": "research"
  },
  {
@@ -857,7 +899,7 @@
    "research assistant"
   ],
   "first_seen": "2026-12-14",
-  "is_new": true,
+  "is_new": false,
   "category": "research"
  },
  {
@@ -878,7 +920,7 @@
    "research assistant"
   ],
   "first_seen": "2026-12-14",
-  "is_new": true,
+  "is_new": false,
   "category": "research"
  },
  {
@@ -899,7 +941,7 @@
    "research assistant"
   ],
   "first_seen": "2026-12-14",
-  "is_new": true,
+  "is_new": false,
   "category": "research"
  },
  {
@@ -920,7 +962,7 @@
    "research assistant"
   ],
   "first_seen": "2026-12-14",
-  "is_new": true,
+  "is_new": false,
   "category": "research"
  },
  {
@@ -941,7 +983,7 @@
    "research analyst"
   ],
   "first_seen": "2026-12-14",
-  "is_new": true,
+  "is_new": false,
   "category": "research"
  },
  {
@@ -962,7 +1004,7 @@
    "research assistant"
   ],
   "first_seen": "2026-12-14",
-  "is_new": true,
+  "is_new": false,
   "category": "research"
  },
  {
@@ -983,7 +1025,7 @@
    "research assistant"
   ],
   "first_seen": "2026-12-14",
-  "is_new": true,
+  "is_new": false,
   "category": "research"
  },
  {
@@ -1004,7 +1046,7 @@
    "research assistant"
   ],
   "first_seen": "2026-12-14",
-  "is_new": true,
+  "is_new": false,
   "category": "research"
  },
  {
@@ -1025,7 +1067,7 @@
    "research analyst"
   ],
   "first_seen": "2026-12-14",
-  "is_new": true,
+  "is_new": false,
   "category": "research"
  },
  {
@@ -1046,91 +1088,7 @@
    "research analyst"
   ],
   "first_seen": "2026-12-14",
-  "is_new": true,
-  "category": "research"
- },
- {
-  "id": "mcf-a0fdbfc175120be60e7feb0ff17e9b66",
-  "source": "MyCareersFuture",
-  "title": "Research Assistant (NIE-TEUP)",
-  "company": "NANYANG TECHNOLOGICAL UNIVERSITY",
-  "location": "Singapore 50 NANYANG AVENUE NANYANG TECHNOLOGICAL UNIVERSITY 639798",
-  "salary_min": 3000,
-  "salary_max": 5300,
-  "salary_text": "$3,000 - $5,300 / month",
-  "employment_type": "Contract",
-  "posted_date": "2026-11-30",
-  "closing_date": "",
-  "url": "https://www.mycareersfuture.gov.sg/job/education-training/research-assistant-nanyang-technological-university-a0fdbfc175120be60e7feb0ff17e9b66",
-  "description": "",
-  "matched_keywords": [
-   "research assistant"
-  ],
-  "first_seen": "2026-12-14",
-  "is_new": true,
-  "category": "research"
- },
- {
-  "id": "mcf-2246763a280ea391711199ffa61d9a6c",
-  "source": "MyCareersFuture",
-  "title": "Research Assistant (Building a Local AI Personalized assistant for Hand Drawn Animation Artist with ComfyUI)",
-  "company": "NANYANG TECHNOLOGICAL UNIVERSITY",
-  "location": "Singapore 50 NANYANG AVENUE NANYANG TECHNOLOGICAL UNIVERSITY 639798",
-  "salary_min": 3300,
-  "salary_max": 6600,
-  "salary_text": "$3,300 - $6,600 / month",
-  "employment_type": "Contract, Full Time",
-  "posted_date": "2026-11-30",
-  "closing_date": "",
-  "url": "https://www.mycareersfuture.gov.sg/job/advertising/research-assistant-nanyang-technological-university-2246763a280ea391711199ffa61d9a6c",
-  "description": "",
-  "matched_keywords": [
-   "research assistant"
-  ],
-  "first_seen": "2026-12-14",
-  "is_new": true,
-  "category": "research"
- },
- {
-  "id": "mcf-746616e8d156443f6b9c33994a6bc05b",
-  "source": "MyCareersFuture",
-  "title": "Research Assistant (Kardar-Parisi-Zhang (KPZ) Physics in Quantum Systems)",
-  "company": "NATIONAL UNIVERSITY OF SINGAPORE",
-  "location": "Singapore 21 LOWER KENT RIDGE ROAD  119077",
-  "salary_min": 4500,
-  "salary_max": 9000,
-  "salary_text": "$4,500 - $9,000 / month",
-  "employment_type": "Contract",
-  "posted_date": "2026-11-30",
-  "closing_date": "",
-  "url": "https://www.mycareersfuture.gov.sg/job/sciences/research-assistant-physics-quantum-systems-national-university-singapore-746616e8d156443f6b9c33994a6bc05b",
-  "description": "",
-  "matched_keywords": [
-   "research assistant"
-  ],
-  "first_seen": "2026-12-14",
-  "is_new": true,
-  "category": "research"
- },
- {
-  "id": "mcf-82b959c326ed9768431f31aeea4a5550",
-  "source": "MyCareersFuture",
-  "title": "Research Assistant (Autonomous Systems and Control)",
-  "company": "NANYANG TECHNOLOGICAL UNIVERSITY",
-  "location": "Singapore 50 NANYANG AVENUE NANYANG TECHNOLOGICAL UNIVERSITY 639798",
-  "salary_min": 3300,
-  "salary_max": 6600,
-  "salary_text": "$3,300 - $6,600 / month",
-  "employment_type": "Contract, Full Time",
-  "posted_date": "2026-11-30",
-  "closing_date": "",
-  "url": "https://www.mycareersfuture.gov.sg/job/sciences/research-assistant-nanyang-technological-university-82b959c326ed9768431f31aeea4a5550",
-  "description": "",
-  "matched_keywords": [
-   "research assistant"
-  ],
-  "first_seen": "2026-12-14",
-  "is_new": true,
+  "is_new": false,
   "category": "research"
  },
  {
@@ -1151,7 +1109,7 @@
    "research analyst"
   ],
   "first_seen": "2026-12-14",
-  "is_new": true,
+  "is_new": false,
   "category": "research"
  },
  {
@@ -1172,7 +1130,7 @@
    "research analyst"
   ],
   "first_seen": "2026-12-14",
-  "is_new": true,
+  "is_new": false,
   "category": "research"
  },
  {
@@ -1193,7 +1151,7 @@
    "research analyst"
   ],
   "first_seen": "2026-12-14",
-  "is_new": true,
+  "is_new": false,
   "category": "research"
  },
  {
@@ -1214,7 +1172,7 @@
    "research analyst"
   ],
   "first_seen": "2026-12-14",
-  "is_new": true,
+  "is_new": false,
   "category": "research"
  },
  {
@@ -1235,7 +1193,7 @@
    "research assistant"
   ],
   "first_seen": "2026-12-14",
-  "is_new": true,
+  "is_new": false,
   "category": "research"
  },
  {
@@ -1256,7 +1214,7 @@
    "research analyst"
   ],
   "first_seen": "2026-12-14",
-  "is_new": true,
+  "is_new": false,
   "category": "research"
  },
  {
@@ -1277,7 +1235,7 @@
    "research assistant"
   ],
   "first_seen": "2026-12-14",
-  "is_new": true,
+  "is_new": false,
   "category": "research"
  },
  {
@@ -1298,7 +1256,7 @@
    "research assistant"
   ],
   "first_seen": "2026-12-14",
-  "is_new": true,
+  "is_new": false,
   "category": "research"
  },
  {
@@ -1319,7 +1277,7 @@
    "research assistant"
   ],
   "first_seen": "2026-12-14",
-  "is_new": true,
+  "is_new": false,
   "category": "research"
  },
  {
@@ -1340,7 +1298,7 @@
    "research assistant"
   ],
   "first_seen": "2026-12-14",
-  "is_new": true,
+  "is_new": false,
   "category": "research"
  },
  {
@@ -1361,7 +1319,7 @@
    "research assistant"
   ],
   "first_seen": "2026-12-14",
-  "is_new": true,
+  "is_new": false,
   "category": "research"
  },
  {
@@ -1382,7 +1340,7 @@
    "research analyst"
   ],
   "first_seen": "2026-12-14",
-  "is_new": true,
+  "is_new": false,
   "category": "research"
  },
  {
@@ -1403,7 +1361,7 @@
    "research assistant"
   ],
   "first_seen": "2026-12-14",
-  "is_new": true,
+  "is_new": false,
   "category": "research"
  },
  {
@@ -1425,7 +1383,7 @@
    "research analyst"
   ],
   "first_seen": "2026-12-14",
-  "is_new": true,
+  "is_new": false,
   "category": "research"
  },
  {
@@ -1446,7 +1404,7 @@
    "research assistant"
   ],
   "first_seen": "2026-12-14",
-  "is_new": true,
+  "is_new": false,
   "category": "research"
  },
  {
@@ -1467,7 +1425,7 @@
    "research assistant"
   ],
   "first_seen": "2026-12-14",
-  "is_new": true,
+  "is_new": false,
   "category": "research"
  },
  {
@@ -1488,7 +1446,7 @@
    "research assistant"
   ],
   "first_seen": "2026-12-14",
-  "is_new": true,
+  "is_new": false,
   "category": "research"
  },
  {
@@ -1509,7 +1467,7 @@
    "research assistant"
   ],
   "first_seen": "2026-12-14",
-  "is_new": true,
+  "is_new": false,
   "category": "research"
  },
  {
@@ -1530,7 +1488,7 @@
    "research analyst"
   ],
   "first_seen": "2026-12-14",
-  "is_new": true,
+  "is_new": false,
   "category": "research"
  },
  {
@@ -1552,7 +1510,7 @@
    "senior research executive"
   ],
   "first_seen": "2026-12-14",
-  "is_new": true,
+  "is_new": false,
   "category": "research"
  },
  {
@@ -1573,7 +1531,7 @@
    "research assistant"
   ],
   "first_seen": "2026-12-14",
-  "is_new": true,
+  "is_new": false,
   "category": "research"
  },
  {
@@ -1594,7 +1552,7 @@
    "research assistant"
   ],
   "first_seen": "2026-12-14",
-  "is_new": true,
+  "is_new": false,
   "category": "research"
  },
  {
@@ -1615,7 +1573,7 @@
    "research analyst"
   ],
   "first_seen": "2026-12-14",
-  "is_new": true,
+  "is_new": false,
   "category": "research"
  },
  {
@@ -1636,7 +1594,7 @@
    "research assistant"
   ],
   "first_seen": "2026-12-14",
-  "is_new": true,
+  "is_new": false,
   "category": "research"
  },
  {
@@ -1657,7 +1615,7 @@
    "research analyst"
   ],
   "first_seen": "2026-12-14",
-  "is_new": true,
+  "is_new": false,
   "category": "research"
  }
 ]
