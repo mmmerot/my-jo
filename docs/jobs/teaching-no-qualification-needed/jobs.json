@@ -1,5 +1,26 @@
 [
  {
+  "id": "mcf-1ebfea33433a3ee93b5bb9a4d29315de",
+  "source": "MyCareersFuture",
+  "title": "Academic Tutor",
+  "company": "ASPIRE HUB EDUCATION CENTRE @ KATONG PTE. LTD.",
+  "location": "Singapore 80 MARINE PARADE ROAD PARKWAY PARADE 449269",
+  "salary_min": 3300,
+  "salary_max": 5000,
+  "salary_text": "$3,300 - $5,000 / month",
+  "employment_type": "Full Time",
+  "posted_date": "2026-12-15",
+  "closing_date": "",
+  "url": "https://www.mycareersfuture.gov.sg/job/education-training/academic-tutor-aspire-hub-education-centre-katong-1ebfea33433a3ee93b5bb9a4d29315de",
+  "description": "",
+  "matched_keywords": [
+   "tutor"
+  ],
+  "first_seen": "2026-12-15",
+  "is_new": true,
+  "category": "teaching-no-qualification-needed"
+ },
+ {
   "id": "mcf-bbffb8d372491152e73d43fa2d837550",
   "source": "MyCareersFuture",
   "title": "English Tutor",
@@ -390,27 +411,6 @@
   "posted_date": "2026-12-03",
   "closing_date": "",
   "url": "https://www.mycareersfuture.gov.sg/job/education-training/igcseibdp-psychology-humanities-tutor-7-academy-e83a33d8c88e6d6d9bff2842d5e93d6b",
-  "description": "",
-  "matched_keywords": [
-   "tutor"
-  ],
-  "first_seen": "2026-12-14",
-  "is_new": false,
-  "category": "teaching-no-qualification-needed"
- },
- {
-  "id": "mcf-e49483d201f540c29cbe24aad6cc6f4e",
-  "source": "MyCareersFuture",
-  "title": "Academic Tutor",
-  "company": "ASPIRE HUB EDUCATION CENTRE @ KATONG PTE. LTD.",
-  "location": "Singapore 80 MARINE PARADE ROAD PARKWAY PARADE 449269",
-  "salary_min": 3300,
-  "salary_max": 5000,
-  "salary_text": "$3,300 - $5,000 / month",
-  "employment_type": "Full Time",
-  "posted_date": "2026-12-02",
-  "closing_date": "",
-  "url": "https://www.mycareersfuture.gov.sg/job/education-training/academic-tutor-aspire-hub-education-centre-katong-e49483d201f540c29cbe24aad6cc6f4e",
   "description": "",
   "matched_keywords": [
    "tutor"
