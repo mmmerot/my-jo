@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16 15:21 SGT",
+ "generated_at": "2026-12-16 15:23 SGT",
  "categories": [
   {
    "slug": "teaching-no-qualification-needed",
@@ -29,6 +29,12 @@
    "slug": "sociology",
    "name": "Sociology",
    "count": 2,
+   "new": 0
+  },
+  {
+   "slug": "stage-production",
+   "name": "Stage Production",
+   "count": 0,
    "new": 0
   },
   {
@@ -108,6 +114,10 @@
   "mycareersfuture 'theatre': 57 found, 23 kept",
   "jobstreet failed for 'theatre': HTTPError: 403 Client Error: Forbidden for url: https://sg.jobstreet.com/api/jobsearch/v5/search?siteKey=SG-Main&keywords=theatre&where=Singapore&page=1&pageSize",
   "careers_gov 'theatre': 0 found, 0 kept",
-  "indeed failed for 'theatre': HTTPError: 403 Client Error: Forbidden for url: https://sg.indeed.com/jobs?q=theatre&l=Singapore&start=0"
+  "indeed failed for 'theatre': HTTPError: 403 Client Error: Forbidden for url: https://sg.indeed.com/jobs?q=theatre&l=Singapore&start=0",
+  "mycareersfuture 'stage production': 1 found, 0 kept",
+  "jobstreet failed for 'stage production': HTTPError: 403 Client Error: Forbidden for url: https://sg.jobstreet.com/api/jobsearch/v5/search?siteKey=SG-Main&keywords=stage+production&where=Singapore&page=1",
+  "careers_gov 'stage production': 0 found, 0 kept",
+  "indeed failed for 'stage production': HTTPError: 403 Client Error: Forbidden for url: https://sg.indeed.com/jobs?q=stage+production&l=Singapore&start=0"
  ]
 }

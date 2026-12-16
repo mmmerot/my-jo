@@ -54,5 +54,11 @@
     "terms": [
       "theatre"
     ]
+  },
+  "stage-production": {
+    "name": "Stage Production",
+    "terms": [
+      "stage production"
+    ]
   }
 }
