@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-15 15:01 SGT",
+ "generated_at": "2026-12-16 15:06 SGT",
  "categories": [
   {
    "slug": "teaching-no-qualification-needed",
    "name": "Teaching - No Qualification Needed",
-   "count": 34,
-   "new": 3
+   "count": 35,
+   "new": 4
   },
   {
    "slug": "books",
@@ -22,7 +22,7 @@
   {
    "slug": "research",
    "name": "Research",
-   "count": 80,
+   "count": 83,
    "new": 5
   },
   {
@@ -43,7 +43,7 @@
   "jobstreet failed for 'lecturer sociology': HTTPError: 403 Client Error: Forbidden for url: https://sg.jobstreet.com/api/jobsearch/v5/search?siteKey=SG-Main&keywords=lecturer+sociology&where=Singapore&page",
   "careers_gov 'lecturer sociology': 0 found, 0 kept",
   "indeed failed for 'lecturer sociology': HTTPError: 403 Client Error: Forbidden for url: https://sg.indeed.com/jobs?q=lecturer+sociology&l=Singapore&start=0",
-  "mycareersfuture 'lecturer social sciences': 2 found, 1 kept",
+  "mycareersfuture 'lecturer social sciences': 1 found, 0 kept",
   "jobstreet failed for 'lecturer social sciences': HTTPError: 403 Client Error: Forbidden for url: https://sg.jobstreet.com/api/jobsearch/v5/search?siteKey=SG-Main&keywords=lecturer+social+sciences&where=Singapor",
   "careers_gov 'lecturer social sciences': 0 found, 0 kept",
   "indeed failed for 'lecturer social sciences': HTTPError: 403 Client Error: Forbidden for url: https://sg.indeed.com/jobs?q=lecturer+social+sciences&l=Singapore&start=0",
@@ -59,7 +59,7 @@
   "jobstreet failed for 'corporate trainer': HTTPError: 403 Client Error: Forbidden for url: https://sg.jobstreet.com/api/jobsearch/v5/search?siteKey=SG-Main&keywords=corporate+trainer&where=Singapore&page=",
   "careers_gov 'corporate trainer': 0 found, 0 kept",
   "indeed failed for 'corporate trainer': HTTPError: 403 Client Error: Forbidden for url: https://sg.indeed.com/jobs?q=corporate+trainer&l=Singapore&start=0",
-  "mycareersfuture 'data analyst': 81 found, 59 kept",
+  "mycareersfuture 'data analyst': 82 found, 59 kept",
   "jobstreet failed for 'data analyst': HTTPError: 403 Client Error: Forbidden for url: https://sg.jobstreet.com/api/jobsearch/v5/search?siteKey=SG-Main&keywords=data+analyst&where=Singapore&page=1&pag",
   "careers_gov 'data analyst': 0 found, 0 kept",
   "indeed failed for 'data analyst': HTTPError: 403 Client Error: Forbidden for url: https://sg.indeed.com/jobs?q=data+analyst&l=Singapore&start=0",
@@ -67,7 +67,7 @@
   "jobstreet failed for 'survey data analyst': HTTPError: 403 Client Error: Forbidden for url: https://sg.jobstreet.com/api/jobsearch/v5/search?siteKey=SG-Main&keywords=survey+data+analyst&where=Singapore&pag",
   "careers_gov 'survey data analyst': 0 found, 0 kept",
   "indeed failed for 'survey data analyst': HTTPError: 403 Client Error: Forbidden for url: https://sg.indeed.com/jobs?q=survey+data+analyst&l=Singapore&start=0",
-  "mycareersfuture 'research assistant': 77 found, 57 kept",
+  "mycareersfuture 'research assistant': 81 found, 60 kept",
   "jobstreet failed for 'research assistant': HTTPError: 403 Client Error: Forbidden for url: https://sg.jobstreet.com/api/jobsearch/v5/search?siteKey=SG-Main&keywords=research+assistant&where=Singapore&page",
   "careers_gov 'research assistant': 0 found, 0 kept",
   "indeed failed for 'research assistant': HTTPError: 403 Client Error: Forbidden for url: https://sg.indeed.com/jobs?q=research+assistant&l=Singapore&start=0",
@@ -83,7 +83,7 @@
   "jobstreet failed for 'no teaching qualifications': HTTPError: 403 Client Error: Forbidden for url: https://sg.jobstreet.com/api/jobsearch/v5/search?siteKey=SG-Main&keywords=no+teaching+qualifications&where=Singap",
   "careers_gov 'no teaching qualifications': 0 found, 0 kept",
   "indeed failed for 'no teaching qualifications': HTTPError: 403 Client Error: Forbidden for url: https://sg.indeed.com/jobs?q=no+teaching+qualifications&l=Singapore&start=0",
-  "mycareersfuture 'tutor': 150 found, 29 kept",
+  "mycareersfuture 'tutor': 150 found, 31 kept",
   "jobstreet failed for 'tutor': HTTPError: 403 Client Error: Forbidden for url: https://sg.jobstreet.com/api/jobsearch/v5/search?siteKey=SG-Main&keywords=tutor&where=Singapore&page=1&pageSize=3",
   "careers_gov 'tutor': 0 found, 0 kept",
   "indeed failed for 'tutor': HTTPError: 403 Client Error: Forbidden for url: https://sg.indeed.com/jobs?q=tutor&l=Singapore&start=0",

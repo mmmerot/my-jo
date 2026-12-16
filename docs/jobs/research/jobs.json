@@ -1,5 +1,110 @@
 [
  {
+  "id": "mcf-5d225e23d167ce298c3b8229b7389a29",
+  "source": "MyCareersFuture",
+  "title": "Research Assistant/Researcher (DEN)",
+  "company": "ETH SINGAPORE SEC LTD.",
+  "location": "Singapore 1 CREATE WAY  138602",
+  "salary_min": 4700,
+  "salary_max": 6325,
+  "salary_text": "$4,700 - $6,325 / month",
+  "employment_type": "Contract, Full Time",
+  "posted_date": "2026-12-16",
+  "closing_date": "",
+  "url": "https://www.mycareersfuture.gov.sg/job/sciences/research-assistantresearcher-eth-singapore-sec-5d225e23d167ce298c3b8229b7389a29",
+  "description": "",
+  "matched_keywords": [
+   "research assistant"
+  ],
+  "first_seen": "2026-12-16",
+  "is_new": true,
+  "category": "research"
+ },
+ {
+  "id": "mcf-6a80cf9c3feb1f41a55f1be294db1231",
+  "source": "MyCareersFuture",
+  "title": "Research Assistant (Heavy Duty Robot Hand R&D)",
+  "company": "NATIONAL UNIVERSITY OF SINGAPORE",
+  "location": "Singapore 21 LOWER KENT RIDGE ROAD  119077",
+  "salary_min": 4200,
+  "salary_max": 5500,
+  "salary_text": "$4,200 - $5,500 / month",
+  "employment_type": "Full Time",
+  "posted_date": "2026-12-16",
+  "closing_date": "",
+  "url": "https://www.mycareersfuture.gov.sg/job/engineering/research-assistant-national-university-singapore-6a80cf9c3feb1f41a55f1be294db1231",
+  "description": "",
+  "matched_keywords": [
+   "research assistant"
+  ],
+  "first_seen": "2026-12-16",
+  "is_new": true,
+  "category": "research"
+ },
+ {
+  "id": "mcf-c79885358440b2b566c5cbb5ea0db2d7",
+  "source": "MyCareersFuture",
+  "title": "Research Assistant (NIE-Dir Off)",
+  "company": "NANYANG TECHNOLOGICAL UNIVERSITY",
+  "location": "Singapore 50 NANYANG AVENUE NANYANG TECHNOLOGICAL UNIVERSITY 639798",
+  "salary_min": 3000,
+  "salary_max": 5300,
+  "salary_text": "$3,000 - $5,300 / month",
+  "employment_type": "Contract",
+  "posted_date": "2026-12-16",
+  "closing_date": "",
+  "url": "https://www.mycareersfuture.gov.sg/job/education-training/research-assistant-nanyang-technological-university-c79885358440b2b566c5cbb5ea0db2d7",
+  "description": "",
+  "matched_keywords": [
+   "research assistant"
+  ],
+  "first_seen": "2026-12-16",
+  "is_new": true,
+  "category": "research"
+ },
+ {
+  "id": "mcf-cff462cede30e710bd8056a1dbb38b4c",
+  "source": "MyCareersFuture",
+  "title": "Research Assistant (Exercise and Environmental Physiology)",
+  "company": "NANYANG TECHNOLOGICAL UNIVERSITY",
+  "location": "Singapore 50 NANYANG AVENUE NANYANG TECHNOLOGICAL UNIVERSITY 639798",
+  "salary_min": 3300,
+  "salary_max": 6600,
+  "salary_text": "$3,300 - $6,600 / month",
+  "employment_type": "Contract, Full Time",
+  "posted_date": "2026-12-15",
+  "closing_date": "",
+  "url": "https://www.mycareersfuture.gov.sg/job/sciences/research-assistant-nanyang-technological-university-cff462cede30e710bd8056a1dbb38b4c",
+  "description": "",
+  "matched_keywords": [
+   "research assistant"
+  ],
+  "first_seen": "2026-12-16",
+  "is_new": true,
+  "category": "research"
+ },
+ {
+  "id": "mcf-98933f23b606576f1ab11d5f56b13129",
+  "source": "MyCareersFuture",
+  "title": "Research Assistant (Experimental EUV Nanophotonics)",
+  "company": "NANYANG TECHNOLOGICAL UNIVERSITY",
+  "location": "Singapore 50 NANYANG AVENUE NANYANG TECHNOLOGICAL UNIVERSITY 639798",
+  "salary_min": 3300,
+  "salary_max": 6600,
+  "salary_text": "$3,300 - $6,600 / month",
+  "employment_type": "Contract, Full Time",
+  "posted_date": "2026-12-15",
+  "closing_date": "",
+  "url": "https://www.mycareersfuture.gov.sg/job/sciences/research-assistant-nanyang-technological-university-98933f23b606576f1ab11d5f56b13129",
+  "description": "",
+  "matched_keywords": [
+   "research assistant"
+  ],
+  "first_seen": "2026-12-16",
+  "is_new": true,
+  "category": "research"
+ },
+ {
   "id": "mcf-b1c0d56c9050222c05b71320fd2ad6a2",
   "source": "MyCareersFuture",
   "title": "Research Assistant (Environmental Engineering/ Civil Engineering/ Chemical Engineering)",
@@ -17,7 +122,7 @@
    "research assistant"
   ],
   "first_seen": "2026-12-15",
-  "is_new": true,
+  "is_new": false,
   "category": "research"
  },
  {
@@ -38,7 +143,7 @@
    "research assistant"
   ],
   "first_seen": "2026-12-15",
-  "is_new": true,
+  "is_new": false,
   "category": "research"
  },
  {
@@ -59,7 +164,7 @@
    "research assistant"
   ],
   "first_seen": "2026-12-15",
-  "is_new": true,
+  "is_new": false,
   "category": "research"
  },
  {
@@ -80,28 +185,7 @@
    "research analyst"
   ],
   "first_seen": "2026-12-15",
-  "is_new": true,
-  "category": "research"
- },
- {
-  "id": "mcf-e36108294f92930e32ae59714e2d6ce1",
-  "source": "MyCareersFuture",
-  "title": "Design Researcher - #1901",
-  "company": "JOBSTER PRIVATE LTD.",
-  "location": "Singapore ",
-  "salary_min": 4500,
-  "salary_max": 6000,
-  "salary_text": "$4,500 - $6,000 / month",
-  "employment_type": "Contract, Full Time",
-  "posted_date": "2026-12-14",
-  "closing_date": "",
-  "url": "https://www.mycareersfuture.gov.sg/job/design/design-researcher-1901-jobster-e36108294f92930e32ae59714e2d6ce1",
-  "description": "",
-  "matched_keywords": [
-   "research analyst"
-  ],
-  "first_seen": "2026-12-15",
-  "is_new": true,
+  "is_new": false,
   "category": "research"
  },
  {
@@ -164,6 +248,27 @@
    "research assistant"
   ],
   "first_seen": "2026-12-14",
+  "is_new": false,
+  "category": "research"
+ },
+ {
+  "id": "mcf-e36108294f92930e32ae59714e2d6ce1",
+  "source": "MyCareersFuture",
+  "title": "Design Researcher - #1901",
+  "company": "JOBSTER PRIVATE LTD.",
+  "location": "Singapore ",
+  "salary_min": 4500,
+  "salary_max": 6000,
+  "salary_text": "$4,500 - $6,000 / month",
+  "employment_type": "Contract, Full Time",
+  "posted_date": "2026-12-14",
+  "closing_date": "",
+  "url": "https://www.mycareersfuture.gov.sg/job/design/design-researcher-1901-jobster-e36108294f92930e32ae59714e2d6ce1",
+  "description": "",
+  "matched_keywords": [
+   "research analyst"
+  ],
+  "first_seen": "2026-12-15",
   "is_new": false,
   "category": "research"
  },
@@ -1062,48 +1167,6 @@
   "posted_date": "2026-12-01",
   "closing_date": "",
   "url": "https://www.mycareersfuture.gov.sg/job/sciences/research-assistantassociate-human-motion-tracking-%E2%80%93-embodied-ai-cnrscreate-ab11cd2abac67cc78769fc83ae23aa5d",
-  "description": "",
-  "matched_keywords": [
-   "research assistant"
-  ],
-  "first_seen": "2026-12-14",
-  "is_new": false,
-  "category": "research"
- },
- {
-  "id": "mcf-53d073ed3dbb96590109472a40d2fd44",
-  "source": "MyCareersFuture",
-  "title": "Research Assistant (Neuromorphic devices)",
-  "company": "NANYANG TECHNOLOGICAL UNIVERSITY",
-  "location": "Singapore 50 NANYANG AVENUE NANYANG TECHNOLOGICAL UNIVERSITY 639798",
-  "salary_min": 3300,
-  "salary_max": 6600,
-  "salary_text": "$3,300 - $6,600 / month",
-  "employment_type": "Contract, Full Time",
-  "posted_date": "2026-12-01",
-  "closing_date": "",
-  "url": "https://www.mycareersfuture.gov.sg/job/sciences/research-assistant-nanyang-technological-university-53d073ed3dbb96590109472a40d2fd44",
-  "description": "",
-  "matched_keywords": [
-   "research assistant"
-  ],
-  "first_seen": "2026-12-14",
-  "is_new": false,
-  "category": "research"
- },
- {
-  "id": "mcf-46a40614c46b60839fd657c233fbb523",
-  "source": "MyCareersFuture",
-  "title": "Research Assistant (Electronics Engineer)",
-  "company": "NATIONAL UNIVERSITY OF SINGAPORE",
-  "location": "Singapore 21 LOWER KENT RIDGE ROAD  119077",
-  "salary_min": 5000,
-  "salary_max": 10000,
-  "salary_text": "$5,000 - $10,000 / month",
-  "employment_type": "Full Time",
-  "posted_date": "2026-12-01",
-  "closing_date": "",
-  "url": "https://www.mycareersfuture.gov.sg/job/sciences/research-assistant-national-university-singapore-46a40614c46b60839fd657c233fbb523",
   "description": "",
   "matched_keywords": [
    "research assistant"

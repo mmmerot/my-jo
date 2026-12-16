@@ -1,5 +1,89 @@
 [
  {
+  "id": "mcf-2522ae8764bf29fb00b985ef4836ca13",
+  "source": "MyCareersFuture",
+  "title": "English Tutors (Enrichment centres)",
+  "company": "SEARCH AVENUE PRIVATE LIMITED",
+  "location": "Singapore ",
+  "salary_min": 3500,
+  "salary_max": 6000,
+  "salary_text": "$3,500 - $6,000 / month",
+  "employment_type": "Full Time",
+  "posted_date": "2026-12-16",
+  "closing_date": "",
+  "url": "https://www.mycareersfuture.gov.sg/job/education-training/english-tutors-search-avenue-2522ae8764bf29fb00b985ef4836ca13",
+  "description": "",
+  "matched_keywords": [
+   "tutor"
+  ],
+  "first_seen": "2026-12-16",
+  "is_new": true,
+  "category": "teaching-no-qualification-needed"
+ },
+ {
+  "id": "mcf-6ec972e8c42a2033b339df1daf03aa8a",
+  "source": "MyCareersFuture",
+  "title": "Mathematics Tutor (Primary/IGCSE/IB)",
+  "company": "QUINTESSENTIAL EDUCATION CENTRE LLP",
+  "location": "Singapore 545 ORCHARD ROAD FAR EAST SHOPPING CENTRE 238882",
+  "salary_min": 5000,
+  "salary_max": 7000,
+  "salary_text": "$5,000 - $7,000 / month",
+  "employment_type": "Full Time",
+  "posted_date": "2026-12-15",
+  "closing_date": "",
+  "url": "https://www.mycareersfuture.gov.sg/job/professional-services/mathematics-tutor-quintessential-education-centre-6ec972e8c42a2033b339df1daf03aa8a",
+  "description": "",
+  "matched_keywords": [
+   "tutor"
+  ],
+  "first_seen": "2026-12-16",
+  "is_new": true,
+  "category": "teaching-no-qualification-needed"
+ },
+ {
+  "id": "mcf-ccd9c94ed48fc1f9883017d68813e53f",
+  "source": "MyCareersFuture",
+  "title": "Full-Time IGCSE/Primary English Tutor",
+  "company": "QUINTESSENTIAL EDUCATION CENTRE LLP",
+  "location": "Singapore 545 ORCHARD ROAD FAR EAST SHOPPING CENTRE 238882",
+  "salary_min": 4500,
+  "salary_max": 8000,
+  "salary_text": "$4,500 - $8,000 / month",
+  "employment_type": "Permanent",
+  "posted_date": "2026-12-15",
+  "closing_date": "",
+  "url": "https://www.mycareersfuture.gov.sg/job/professional-services/full-time-igcseprimary-english-tutor-quintessential-education-centre-ccd9c94ed48fc1f9883017d68813e53f",
+  "description": "",
+  "matched_keywords": [
+   "tutor"
+  ],
+  "first_seen": "2026-12-16",
+  "is_new": true,
+  "category": "teaching-no-qualification-needed"
+ },
+ {
+  "id": "mcf-2fddcb81f5065710c6da10b91ad33a98",
+  "source": "MyCareersFuture",
+  "title": "Full Time Tuition Teacher (Primary or Secondary) – English, Maths or Science",
+  "company": "FIRST KONNECTION PTE. LTD.",
+  "location": "Singapore ",
+  "salary_min": 3500,
+  "salary_max": 6000,
+  "salary_text": "$3,500 - $6,000 / month",
+  "employment_type": "Full Time",
+  "posted_date": "2026-12-15",
+  "closing_date": "",
+  "url": "https://www.mycareersfuture.gov.sg/job/education-training/full-time-tuition-teacher-%E2%80%93-english-maths-science-first-konnection-2fddcb81f5065710c6da10b91ad33a98",
+  "description": "",
+  "matched_keywords": [
+   "tutor"
+  ],
+  "first_seen": "2026-12-16",
+  "is_new": true,
+  "category": "teaching-no-qualification-needed"
+ },
+ {
   "id": "mcf-1ebfea33433a3ee93b5bb9a4d29315de",
   "source": "MyCareersFuture",
   "title": "Academic Tutor",
@@ -17,7 +101,7 @@
    "tutor"
   ],
   "first_seen": "2026-12-15",
-  "is_new": true,
+  "is_new": false,
   "category": "teaching-no-qualification-needed"
  },
  {
@@ -38,7 +122,7 @@
    "tutor"
   ],
   "first_seen": "2026-12-15",
-  "is_new": true,
+  "is_new": false,
   "category": "teaching-no-qualification-needed"
  },
  {
@@ -59,7 +143,7 @@
    "tutor"
   ],
   "first_seen": "2026-12-15",
-  "is_new": true,
+  "is_new": false,
   "category": "teaching-no-qualification-needed"
  },
  {
@@ -420,27 +504,6 @@
   "category": "teaching-no-qualification-needed"
  },
  {
-  "id": "mcf-ca3aeecf595fe1758e9af0640b0d80ad",
-  "source": "MyCareersFuture",
-  "title": "Senior Lecturer",
-  "company": "SINGAPORE UNIVERSITY OF SOCIAL SCIENCES",
-  "location": "Singapore 463 CLEMENTI ROAD SINGAPORE UNIVERSITY OF SOCIAL SCIENCES 599494",
-  "salary_min": 10300,
-  "salary_max": 17000,
-  "salary_text": "$10,300 - $17,000 / month",
-  "employment_type": "Contract",
-  "posted_date": "2026-12-01",
-  "closing_date": "",
-  "url": "https://www.mycareersfuture.gov.sg/job/others/senior-lecturer-singapore-university-social-sciences-ca3aeecf595fe1758e9af0640b0d80ad",
-  "description": "",
-  "matched_keywords": [
-   "lecturer social sciences"
-  ],
-  "first_seen": "2026-12-14",
-  "is_new": false,
-  "category": "teaching-no-qualification-needed"
- },
- {
   "id": "mcf-77254e04b421c02b6bfeb06c4fced00e",
   "source": "MyCareersFuture",
   "title": "Corporate Trainer - Data Science and AI",
@@ -645,48 +708,6 @@
   "description": "",
   "matched_keywords": [
    "corporate trainer"
-  ],
-  "first_seen": "2026-12-14",
-  "is_new": false,
-  "category": "teaching-no-qualification-needed"
- },
- {
-  "id": "mcf-377e418c7e1692e844bb0ad9ece234de",
-  "source": "MyCareersFuture",
-  "title": "Full Time Private Tutor for Primary and Secondary Maths and Science",
-  "company": "ITUITION RENTAL",
-  "location": "Singapore ",
-  "salary_min": 4800,
-  "salary_max": 5800,
-  "salary_text": "$4,800 - $5,800 / month",
-  "employment_type": "Contract, Full Time",
-  "posted_date": "2026-11-18",
-  "closing_date": "",
-  "url": "https://www.mycareersfuture.gov.sg/job/education-training/full-time-tutor-primary-secondary-maths-science-ituition-rental-377e418c7e1692e844bb0ad9ece234de",
-  "description": "",
-  "matched_keywords": [
-   "tutor"
-  ],
-  "first_seen": "2026-12-14",
-  "is_new": false,
-  "category": "teaching-no-qualification-needed"
- },
- {
-  "id": "mcf-83dfba564a66a242a451478c1e13a1e9",
-  "source": "MyCareersFuture",
-  "title": "Full Time English and/or Maths Tuition Private Tutor (Pri, Sec)",
-  "company": "ITUITION RENTAL",
-  "location": "Singapore ",
-  "salary_min": 4800,
-  "salary_max": 5800,
-  "salary_text": "$4,800 - $5,800 / month",
-  "employment_type": "Contract, Full Time",
-  "posted_date": "2026-11-18",
-  "closing_date": "",
-  "url": "https://www.mycareersfuture.gov.sg/job/education-training/full-time-english-andor-maths-tuition-tutor-ituition-rental-83dfba564a66a242a451478c1e13a1e9",
-  "description": "",
-  "matched_keywords": [
-   "tutor"
   ],
   "first_seen": "2026-12-14",
   "is_new": false,
