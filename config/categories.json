@@ -48,5 +48,11 @@
     "terms": [
       "literary agent"
     ]
+  },
+  "theatre": {
+    "name": "Theatre",
+    "terms": [
+      "theatre"
+    ]
   }
 }
