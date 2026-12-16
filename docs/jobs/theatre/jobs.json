@@ -1,5 +1,26 @@
 [
  {
+  "id": "mcf-d5392bb95e73dc8691b9161df7b0735b",
+  "source": "MyCareersFuture",
+  "title": "Operating Theatre Staff Nurse - WCAN",
+  "company": "WECRUIT PTE. LTD.",
+  "location": "Singapore ",
+  "salary_min": 3000,
+  "salary_max": 6000,
+  "salary_text": "$3,000 - $6,000 / month",
+  "employment_type": "Permanent, Full Time",
+  "posted_date": "2026-12-16",
+  "closing_date": "",
+  "url": "https://www.mycareersfuture.gov.sg/job/healthcare/operating-theatre-staff-nurse-wcan-wecruit-d5392bb95e73dc8691b9161df7b0735b",
+  "description": "",
+  "matched_keywords": [
+   "theatre"
+  ],
+  "first_seen": "2026-12-16",
+  "is_new": true,
+  "category": "theatre"
+ },
+ {
   "id": "mcf-dc811191e354e1f53124ff5c4a685409",
   "source": "MyCareersFuture",
   "title": "Technical Specialist (Orthopedics, Operating Theatre)",
@@ -12,27 +33,6 @@
   "posted_date": "2026-12-16",
   "closing_date": "",
   "url": "https://www.mycareersfuture.gov.sg/job/healthcare/technical-specialist-randstad-dc811191e354e1f53124ff5c4a685409",
-  "description": "",
-  "matched_keywords": [
-   "theatre"
-  ],
-  "first_seen": "2026-12-16",
-  "is_new": true,
-  "category": "theatre"
- },
- {
-  "id": "mcf-3361c27bacf6c601f236e93bcfc7396e",
-  "source": "MyCareersFuture",
-  "title": "Operating Theatre Staff Nurse - WCAN",
-  "company": "WECRUIT PTE. LTD.",
-  "location": "Singapore ",
-  "salary_min": 3000,
-  "salary_max": 6000,
-  "salary_text": "$3,000 - $6,000 / month",
-  "employment_type": "Permanent, Full Time",
-  "posted_date": "2026-12-15",
-  "closing_date": "",
-  "url": "https://www.mycareersfuture.gov.sg/job/healthcare/operating-theatre-staff-nurse-wcan-wecruit-3361c27bacf6c601f236e93bcfc7396e",
   "description": "",
   "matched_keywords": [
    "theatre"
