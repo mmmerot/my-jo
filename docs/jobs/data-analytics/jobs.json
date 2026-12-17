@@ -1,5 +1,26 @@
 [
  {
+  "id": "mcf-a63a2d200c209407e18ed7dc27cf8e3e",
+  "source": "MyCareersFuture",
+  "title": "Data Analysis",
+  "company": "JDA WMS PTE. LTD.",
+  "location": "Singapore 7500B BEACH ROAD PAN PACIFIC SERVICED SUITES BEACH ROAD 199592",
+  "salary_min": 4500,
+  "salary_max": 6500,
+  "salary_text": "$4,500 - $6,500 / month",
+  "employment_type": "Permanent",
+  "posted_date": "2026-12-16",
+  "closing_date": "",
+  "url": "https://www.mycareersfuture.gov.sg/job/others/data-analysis-jda-wms-a63a2d200c209407e18ed7dc27cf8e3e",
+  "description": "",
+  "matched_keywords": [
+   "data analyst"
+  ],
+  "first_seen": "2026-12-17",
+  "is_new": true,
+  "category": "data-analytics"
+ },
+ {
   "id": "mcf-a55b3ed8da5bd24bbe1548d04ac88de4",
   "source": "MyCareersFuture",
   "title": "BD/Data Analyst",
@@ -609,27 +630,6 @@
   "category": "data-analytics"
  },
  {
-  "id": "mcf-0a4665e9b288bc93de1f91f255bdabe3",
-  "source": "MyCareersFuture",
-  "title": "Data Analyst (LPM), Asia",
-  "company": "HERBERT SMITH FREEHILLS KRAMER LLP",
-  "location": "Singapore 50 RAFFLES PLACE SINGAPORE LAND TOWER 048623",
-  "salary_min": 6125,
-  "salary_max": 9960,
-  "salary_text": "$6,125 - $9,960 / month",
-  "employment_type": "Full Time",
-  "posted_date": "2026-12-03",
-  "closing_date": "",
-  "url": "https://www.mycareersfuture.gov.sg/job/others/data-analyst-asia-herbert-smith-freehills-kramer-0a4665e9b288bc93de1f91f255bdabe3",
-  "description": "",
-  "matched_keywords": [
-   "data analyst"
-  ],
-  "first_seen": "2026-12-14",
-  "is_new": false,
-  "category": "data-analytics"
- },
- {
   "id": "mcf-c11fb3a7eab64b26f524e7d922996265",
   "source": "MyCareersFuture",
   "title": "Data Analyst (Power BI)",
@@ -999,27 +999,6 @@
   "posted_date": "2026-11-25",
   "closing_date": "",
   "url": "https://www.mycareersfuture.gov.sg/job/engineering/data-analyst-%E2%80%93-freight-marketplace-risk-dadaconsultants-12e7b42a120d0c521f78adfd13056302",
-  "description": "",
-  "matched_keywords": [
-   "data analyst"
-  ],
-  "first_seen": "2026-12-14",
-  "is_new": false,
-  "category": "data-analytics"
- },
- {
-  "id": "mcf-e363075d194e889812ed9716a4dd3a35",
-  "source": "MyCareersFuture",
-  "title": "Data Analyst - AI solutions/ Manufacturing (1 Year Contract) - VTAL",
-  "company": "RECRUITPEDIA PTE. LTD.",
-  "location": "Singapore ",
-  "salary_min": 4000,
-  "salary_max": 6000,
-  "salary_text": "$4,000 - $6,000 / month",
-  "employment_type": "Contract",
-  "posted_date": "2026-11-25",
-  "closing_date": "",
-  "url": "https://www.mycareersfuture.gov.sg/job/manufacturing/data-analyst-ai-solutions-manufacturing-vtal-recruitpedia-e363075d194e889812ed9716a4dd3a35",
   "description": "",
   "matched_keywords": [
    "data analyst"

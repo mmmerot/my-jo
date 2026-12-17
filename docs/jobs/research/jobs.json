@@ -1,5 +1,47 @@
 [
  {
+  "id": "mcf-0ee9bf2924933c268ef783279e6e0cba",
+  "source": "MyCareersFuture",
+  "title": "Research Assistant, School of Computing",
+  "company": "NATIONAL UNIVERSITY OF SINGAPORE",
+  "location": "Singapore 21 LOWER KENT RIDGE ROAD  119077",
+  "salary_min": 5000,
+  "salary_max": 7000,
+  "salary_text": "$5,000 - $7,000 / month",
+  "employment_type": "Full Time",
+  "posted_date": "2026-12-17",
+  "closing_date": "",
+  "url": "https://www.mycareersfuture.gov.sg/job/sciences/research-assistant-school-computing-national-university-singapore-0ee9bf2924933c268ef783279e6e0cba",
+  "description": "",
+  "matched_keywords": [
+   "research assistant"
+  ],
+  "first_seen": "2026-12-17",
+  "is_new": true,
+  "category": "research"
+ },
+ {
+  "id": "mcf-0ed80abc5b2f5ef9d69d51317bbe7682",
+  "source": "MyCareersFuture",
+  "title": "Credit Research Analyst",
+  "company": "PARETO SECURITIES PTE. LTD.",
+  "location": "Singapore ",
+  "salary_min": 7000,
+  "salary_max": 8000,
+  "salary_text": "$7,000 - $8,000 / month",
+  "employment_type": "Full Time",
+  "posted_date": "2026-12-17",
+  "closing_date": "",
+  "url": "https://www.mycareersfuture.gov.sg/job/banking-finance/credit-research-analyst-pareto-securities-0ed80abc5b2f5ef9d69d51317bbe7682",
+  "description": "",
+  "matched_keywords": [
+   "research analyst"
+  ],
+  "first_seen": "2026-12-17",
+  "is_new": true,
+  "category": "research"
+ },
+ {
   "id": "mcf-5d225e23d167ce298c3b8229b7389a29",
   "source": "MyCareersFuture",
   "title": "Research Assistant/Researcher (DEN)",
@@ -17,7 +59,7 @@
    "research assistant"
   ],
   "first_seen": "2026-12-16",
-  "is_new": true,
+  "is_new": false,
   "category": "research"
  },
  {
@@ -38,7 +80,7 @@
    "research assistant"
   ],
   "first_seen": "2026-12-16",
-  "is_new": true,
+  "is_new": false,
   "category": "research"
  },
  {
@@ -59,7 +101,7 @@
    "research assistant"
   ],
   "first_seen": "2026-12-16",
-  "is_new": true,
+  "is_new": false,
   "category": "research"
  },
  {
@@ -80,7 +122,7 @@
    "research assistant"
   ],
   "first_seen": "2026-12-16",
-  "is_new": true,
+  "is_new": false,
   "category": "research"
  },
  {
@@ -101,7 +143,7 @@
    "research assistant"
   ],
   "first_seen": "2026-12-16",
-  "is_new": true,
+  "is_new": false,
   "category": "research"
  },
  {
@@ -777,27 +819,6 @@
   "category": "research"
  },
  {
-  "id": "mcf-ff8afd0e80eb5336998b4708476e5bbe",
-  "source": "MyCareersFuture",
-  "title": "Research Assistant, School of Computing",
-  "company": "NATIONAL UNIVERSITY OF SINGAPORE",
-  "location": "Singapore 21 LOWER KENT RIDGE ROAD  119077",
-  "salary_min": 6000,
-  "salary_max": 9000,
-  "salary_text": "$6,000 - $9,000 / month",
-  "employment_type": "Contract",
-  "posted_date": "2026-12-08",
-  "closing_date": "",
-  "url": "https://www.mycareersfuture.gov.sg/job/sciences/research-assistant-school-computing-national-university-singapore-ff8afd0e80eb5336998b4708476e5bbe",
-  "description": "",
-  "matched_keywords": [
-   "research assistant"
-  ],
-  "first_seen": "2026-12-14",
-  "is_new": false,
-  "category": "research"
- },
- {
   "id": "mcf-4bfe66fdd53c4c4b32207dcfd53eee64",
   "source": "MyCareersFuture",
   "title": "Research Assistant (Pharmacy and Pharmaceutical Sciences)",
@@ -1044,111 +1065,6 @@
   "description": "",
   "matched_keywords": [
    "research assistant"
-  ],
-  "first_seen": "2026-12-14",
-  "is_new": false,
-  "category": "research"
- },
- {
-  "id": "mcf-63179070c1f72055a6dd8c1781f6a618",
-  "source": "MyCareersFuture",
-  "title": "Research Assistant (Natural Sciences & Science Education Department) [NIE]",
-  "company": "NANYANG TECHNOLOGICAL UNIVERSITY",
-  "location": "Singapore 50 NANYANG AVENUE NANYANG TECHNOLOGICAL UNIVERSITY 639798",
-  "salary_min": 2900,
-  "salary_max": 5300,
-  "salary_text": "$2,900 - $5,300 / month",
-  "employment_type": "Contract",
-  "posted_date": "2026-12-02",
-  "closing_date": "",
-  "url": "https://www.mycareersfuture.gov.sg/job/education-training/research-assistant-nie-nanyang-technological-university-63179070c1f72055a6dd8c1781f6a618",
-  "description": "",
-  "matched_keywords": [
-   "research assistant"
-  ],
-  "first_seen": "2026-12-14",
-  "is_new": false,
-  "category": "research"
- },
- {
-  "id": "mcf-8b9ebf255bb6cc2ca1429f7e226626ba",
-  "source": "MyCareersFuture",
-  "title": "Research Assistant (Polymer Membranes for Redox Flow Batteries)",
-  "company": "NANYANG TECHNOLOGICAL UNIVERSITY",
-  "location": "Singapore 50 NANYANG AVENUE NANYANG TECHNOLOGICAL UNIVERSITY 639798",
-  "salary_min": 3300,
-  "salary_max": 6600,
-  "salary_text": "$3,300 - $6,600 / month",
-  "employment_type": "Full Time",
-  "posted_date": "2026-12-02",
-  "closing_date": "",
-  "url": "https://www.mycareersfuture.gov.sg/job/engineering/research-assistant-nanyang-technological-university-8b9ebf255bb6cc2ca1429f7e226626ba",
-  "description": "",
-  "matched_keywords": [
-   "research assistant"
-  ],
-  "first_seen": "2026-12-14",
-  "is_new": false,
-  "category": "research"
- },
- {
-  "id": "mcf-45cf1c61fd955ba6e8613a0ff8472920",
-  "source": "MyCareersFuture",
-  "title": "Research Assistant/Associate [LKCMedicine]",
-  "company": "NANYANG TECHNOLOGICAL UNIVERSITY",
-  "location": "Singapore 50 NANYANG AVENUE NANYANG TECHNOLOGICAL UNIVERSITY 639798",
-  "salary_min": 5121,
-  "salary_max": 9217,
-  "salary_text": "$5,121 - $9,217 / month",
-  "employment_type": "Contract, Full Time",
-  "posted_date": "2026-12-02",
-  "closing_date": "",
-  "url": "https://www.mycareersfuture.gov.sg/job/sciences/research-assistantassociate-lkcmedicine-nanyang-technological-university-45cf1c61fd955ba6e8613a0ff8472920",
-  "description": "",
-  "matched_keywords": [
-   "research assistant"
-  ],
-  "first_seen": "2026-12-14",
-  "is_new": false,
-  "category": "research"
- },
- {
-  "id": "mcf-ed8ce95f404619cce304227a6d406fc2",
-  "source": "MyCareersFuture",
-  "title": "Research Assistant (Simulation & BioMEMS)",
-  "company": "NANYANG TECHNOLOGICAL UNIVERSITY",
-  "location": "Singapore 50 NANYANG AVENUE NANYANG TECHNOLOGICAL UNIVERSITY 639798",
-  "salary_min": 3300,
-  "salary_max": 6600,
-  "salary_text": "$3,300 - $6,600 / month",
-  "employment_type": "Contract, Full Time",
-  "posted_date": "2026-12-02",
-  "closing_date": "",
-  "url": "https://www.mycareersfuture.gov.sg/job/sciences/research-assistant-nanyang-technological-university-ed8ce95f404619cce304227a6d406fc2",
-  "description": "",
-  "matched_keywords": [
-   "research assistant"
-  ],
-  "first_seen": "2026-12-14",
-  "is_new": false,
-  "category": "research"
- },
- {
-  "id": "mcf-5af7d08741c97722c67544f789dde57e",
-  "source": "MyCareersFuture",
-  "title": "Research Analyst, Japan Equities",
-  "company": "DYMON ASIA CAPITAL (SINGAPORE) PTE. LTD.",
-  "location": "Singapore 1 TEMASEK AVENUE MILLENIA TOWER 039192",
-  "salary_min": 6000,
-  "salary_max": 11000,
-  "salary_text": "$6,000 - $11,000 / month",
-  "employment_type": "Permanent",
-  "posted_date": "2026-12-02",
-  "closing_date": "",
-  "url": "https://www.mycareersfuture.gov.sg/job/banking-finance/research-analyst-japan-equities-dymon-asia-capital-5af7d08741c97722c67544f789dde57e",
-  "description": "",
-  "matched_keywords": [
-   "research analyst"
   ],
   "first_seen": "2026-12-14",
   "is_new": false,
@@ -1694,48 +1610,6 @@
   "posted_date": "2026-11-18",
   "closing_date": "",
   "url": "https://www.mycareersfuture.gov.sg/job/sciences/lead-research-officer-ii-facilities-cspo-astar-research-entities-b4670a81c88d436b8ada2b7347cc7d36",
-  "description": "",
-  "matched_keywords": [
-   "research analyst"
-  ],
-  "first_seen": "2026-12-14",
-  "is_new": false,
-  "category": "research"
- },
- {
-  "id": "mcf-0687c4bb1601d6f2cc923ef1831d8839",
-  "source": "MyCareersFuture",
-  "title": "Research Assistant (Multi-modal AI, SLM), Smart Systems Institute",
-  "company": "NATIONAL UNIVERSITY OF SINGAPORE",
-  "location": "Singapore 21 LOWER KENT RIDGE ROAD  119077",
-  "salary_min": 5000,
-  "salary_max": 7500,
-  "salary_text": "$5,000 - $7,500 / month",
-  "employment_type": "Full Time",
-  "posted_date": "2026-11-16",
-  "closing_date": "",
-  "url": "https://www.mycareersfuture.gov.sg/job/sciences/research-assistant-smart-systems-institute-national-university-singapore-0687c4bb1601d6f2cc923ef1831d8839",
-  "description": "",
-  "matched_keywords": [
-   "research assistant"
-  ],
-  "first_seen": "2026-12-14",
-  "is_new": false,
-  "category": "research"
- },
- {
-  "id": "mcf-691883097190e5fd499ed1849e116d41",
-  "source": "MyCareersFuture",
-  "title": "Dr Yu Fengwei Group: Assistant Research Officer/Research Officer",
-  "company": "TEMASEK LIFE SCIENCES LABORATORY LIMITED",
-  "location": "Singapore 1 RESEARCH LINK NATIONAL UNIVERSITY OF SINGAPORE (TEMASEK LIFE SCIENCES LAB) 117604",
-  "salary_min": 3500,
-  "salary_max": 6000,
-  "salary_text": "$3,500 - $6,000 / month",
-  "employment_type": "Contract, Full Time",
-  "posted_date": "2026-11-16",
-  "closing_date": "",
-  "url": "https://www.mycareersfuture.gov.sg/job/sciences/dr-yu-fengwei-group-assistant-research-officerresearch-officer-temasek-life-sciences-laboratory-691883097190e5fd499ed1849e116d41",
   "description": "",
   "matched_keywords": [
    "research analyst"

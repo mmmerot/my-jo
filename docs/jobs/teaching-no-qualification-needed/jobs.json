@@ -1,5 +1,47 @@
 [
  {
+  "id": "mcf-2ace72b4c7814664c6639d63e073eb41",
+  "source": "MyCareersFuture",
+  "title": "Part Time Tutor",
+  "company": "EASYACADEMY LEARNING CENTRE",
+  "location": "Singapore ",
+  "salary_min": 2800,
+  "salary_max": 5000,
+  "salary_text": "$2,800 - $5,000 / month",
+  "employment_type": "Full Time",
+  "posted_date": "2026-12-17",
+  "closing_date": "",
+  "url": "https://www.mycareersfuture.gov.sg/job/education-training/part-time-tutor-easyacademy-learning-centre-2ace72b4c7814664c6639d63e073eb41",
+  "description": "",
+  "matched_keywords": [
+   "tutor"
+  ],
+  "first_seen": "2026-12-17",
+  "is_new": true,
+  "category": "teaching-no-qualification-needed"
+ },
+ {
+  "id": "mcf-1ca05d0eeb729e4bfbf3a106a85af178",
+  "source": "MyCareersFuture",
+  "title": "Graduate Tutor Programme",
+  "company": "EASYACADEMY LEARNING CENTRE",
+  "location": "Singapore ",
+  "salary_min": 3000,
+  "salary_max": 5000,
+  "salary_text": "$3,000 - $5,000 / month",
+  "employment_type": "Full Time",
+  "posted_date": "2026-12-17",
+  "closing_date": "",
+  "url": "https://www.mycareersfuture.gov.sg/job/education-training/graduate-tutor-programme-easyacademy-learning-centre-1ca05d0eeb729e4bfbf3a106a85af178",
+  "description": "",
+  "matched_keywords": [
+   "tutor"
+  ],
+  "first_seen": "2026-12-17",
+  "is_new": true,
+  "category": "teaching-no-qualification-needed"
+ },
+ {
   "id": "mcf-46c3a2b8d5fa59510e67134a36a84b79",
   "source": "MyCareersFuture",
   "title": "Learning Support Trainer",
@@ -17,7 +59,7 @@
    "tutor"
   ],
   "first_seen": "2026-12-16",
-  "is_new": true,
+  "is_new": false,
   "category": "teaching-no-qualification-needed"
  },
  {
@@ -38,7 +80,7 @@
    "tutor"
   ],
   "first_seen": "2026-12-16",
-  "is_new": true,
+  "is_new": false,
   "category": "teaching-no-qualification-needed"
  },
  {
@@ -59,7 +101,7 @@
    "tutor"
   ],
   "first_seen": "2026-12-16",
-  "is_new": true,
+  "is_new": false,
   "category": "teaching-no-qualification-needed"
  },
  {
@@ -80,7 +122,7 @@
    "tutor"
   ],
   "first_seen": "2026-12-16",
-  "is_new": true,
+  "is_new": false,
   "category": "teaching-no-qualification-needed"
  },
  {
@@ -101,7 +143,7 @@
    "tutor"
   ],
   "first_seen": "2026-12-16",
-  "is_new": true,
+  "is_new": false,
   "category": "teaching-no-qualification-needed"
  },
  {
@@ -651,69 +693,6 @@
   "category": "teaching-no-qualification-needed"
  },
  {
-  "id": "mcf-d79ab2a57606223be68cc23db8bacbb8",
-  "source": "MyCareersFuture",
-  "title": "English Tutor (Part Time)",
-  "company": "HAN HAN LAO SHI PTE. LTD.",
-  "location": "Singapore ",
-  "salary_min": 500,
-  "salary_max": 5000,
-  "salary_text": "$500 - $5,000 / month",
-  "employment_type": "Contract",
-  "posted_date": "2026-11-20",
-  "closing_date": "",
-  "url": "https://www.mycareersfuture.gov.sg/job/education-training/english-tutor-han-han-lao-shi-d79ab2a57606223be68cc23db8bacbb8",
-  "description": "",
-  "matched_keywords": [
-   "tutor"
-  ],
-  "first_seen": "2026-12-14",
-  "is_new": false,
-  "category": "teaching-no-qualification-needed"
- },
- {
-  "id": "mcf-635d4930c78f3fab46964ff2bb6c83ae",
-  "source": "MyCareersFuture",
-  "title": "Science Tutor (Part Time)",
-  "company": "HAN HAN LAO SHI PTE. LTD.",
-  "location": "Singapore ",
-  "salary_min": 500,
-  "salary_max": 5000,
-  "salary_text": "$500 - $5,000 / month",
-  "employment_type": "Contract",
-  "posted_date": "2026-11-20",
-  "closing_date": "",
-  "url": "https://www.mycareersfuture.gov.sg/job/education-training/science-tutor-han-han-lao-shi-635d4930c78f3fab46964ff2bb6c83ae",
-  "description": "",
-  "matched_keywords": [
-   "tutor"
-  ],
-  "first_seen": "2026-12-14",
-  "is_new": false,
-  "category": "teaching-no-qualification-needed"
- },
- {
-  "id": "mcf-1fbc6d678b496c102e1af4f96e87824e",
-  "source": "MyCareersFuture",
-  "title": "Math Tutor (Part Time)",
-  "company": "HAN HAN LAO SHI PTE. LTD.",
-  "location": "Singapore ",
-  "salary_min": 500,
-  "salary_max": 5000,
-  "salary_text": "$500 - $5,000 / month",
-  "employment_type": "Contract",
-  "posted_date": "2026-11-20",
-  "closing_date": "",
-  "url": "https://www.mycareersfuture.gov.sg/job/education-training/math-tutor-han-han-lao-shi-1fbc6d678b496c102e1af4f96e87824e",
-  "description": "",
-  "matched_keywords": [
-   "tutor"
-  ],
-  "first_seen": "2026-12-14",
-  "is_new": false,
-  "category": "teaching-no-qualification-needed"
- },
- {
   "id": "mcf-259002b4850289fb5d186d29fa049a50",
   "source": "MyCareersFuture",
   "title": "Corporate Trainer (Soft Skills)",
@@ -729,27 +708,6 @@
   "description": "",
   "matched_keywords": [
    "corporate trainer"
-  ],
-  "first_seen": "2026-12-14",
-  "is_new": false,
-  "category": "teaching-no-qualification-needed"
- },
- {
-  "id": "mcf-fcb21ee7298c7a725f31a9f2fb7063f2",
-  "source": "MyCareersFuture",
-  "title": "Teacher of Humanities (Geography & History)",
-  "company": "THE PERSE SCHOOL (SINGAPORE) PTE. LTD.",
-  "location": "Singapore 58 CHESTNUT DRIVE  679301",
-  "salary_min": 5500,
-  "salary_max": 8000,
-  "salary_text": "$5,500 - $8,000 / month",
-  "employment_type": "Permanent, Full Time",
-  "posted_date": "2026-11-16",
-  "closing_date": "",
-  "url": "https://www.mycareersfuture.gov.sg/job/education-training/teacher-humanities-perse-school-fcb21ee7298c7a725f31a9f2fb7063f2",
-  "description": "",
-  "matched_keywords": [
-   "humanities teacher"
   ],
   "first_seen": "2026-12-14",
   "is_new": false,
