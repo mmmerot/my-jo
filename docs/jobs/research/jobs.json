@@ -1,5 +1,89 @@
 [
  {
+  "id": "mcf-597431a7fce454868dc971c715afd07e",
+  "source": "MyCareersFuture",
+  "title": "Research Assistant (AI for Computational Electrocatalysis)",
+  "company": "NATIONAL UNIVERSITY OF SINGAPORE",
+  "location": "Singapore 21 LOWER KENT RIDGE ROAD  119077",
+  "salary_min": 4000,
+  "salary_max": 7000,
+  "salary_text": "$4,000 - $7,000 / month",
+  "employment_type": "Contract",
+  "posted_date": "2026-12-18",
+  "closing_date": "",
+  "url": "https://www.mycareersfuture.gov.sg/job/sciences/research-assistant-national-university-singapore-597431a7fce454868dc971c715afd07e",
+  "description": "",
+  "matched_keywords": [
+   "research assistant"
+  ],
+  "first_seen": "2026-12-18",
+  "is_new": true,
+  "category": "research"
+ },
+ {
+  "id": "mcf-9c2963f4a1c2e60d6ef9839cd2d312ec",
+  "source": "MyCareersFuture",
+  "title": "Research Assistant (Natural Sciences & Science Education Department) [NIE]",
+  "company": "NANYANG TECHNOLOGICAL UNIVERSITY",
+  "location": "Singapore 50 NANYANG AVENUE NANYANG TECHNOLOGICAL UNIVERSITY 639798",
+  "salary_min": 2900,
+  "salary_max": 5300,
+  "salary_text": "$2,900 - $5,300 / month",
+  "employment_type": "Contract",
+  "posted_date": "2026-12-17",
+  "closing_date": "",
+  "url": "https://www.mycareersfuture.gov.sg/job/education-training/research-assistant-nie-nanyang-technological-university-9c2963f4a1c2e60d6ef9839cd2d312ec",
+  "description": "",
+  "matched_keywords": [
+   "research assistant"
+  ],
+  "first_seen": "2026-12-18",
+  "is_new": true,
+  "category": "research"
+ },
+ {
+  "id": "mcf-6df4ecb46b08dfb8f45617a10097e18d",
+  "source": "MyCareersFuture",
+  "title": "Research Assistant (Paleoseismology & Neotectonics)",
+  "company": "NANYANG TECHNOLOGICAL UNIVERSITY",
+  "location": "Singapore 50 NANYANG AVENUE NANYANG TECHNOLOGICAL UNIVERSITY 639798",
+  "salary_min": 3300,
+  "salary_max": 6600,
+  "salary_text": "$3,300 - $6,600 / month",
+  "employment_type": "Contract, Full Time",
+  "posted_date": "2026-12-17",
+  "closing_date": "",
+  "url": "https://www.mycareersfuture.gov.sg/job/sciences/research-assistant-nanyang-technological-university-6df4ecb46b08dfb8f45617a10097e18d",
+  "description": "",
+  "matched_keywords": [
+   "research assistant"
+  ],
+  "first_seen": "2026-12-18",
+  "is_new": true,
+  "category": "research"
+ },
+ {
+  "id": "mcf-76e9cf5baf182ba982e5ef5de8252c22",
+  "source": "MyCareersFuture",
+  "title": "Research Assistant (NIE-CRPP)",
+  "company": "NANYANG TECHNOLOGICAL UNIVERSITY",
+  "location": "Singapore 50 NANYANG AVENUE NANYANG TECHNOLOGICAL UNIVERSITY 639798",
+  "salary_min": 3000,
+  "salary_max": 5300,
+  "salary_text": "$3,000 - $5,300 / month",
+  "employment_type": "Contract",
+  "posted_date": "2026-12-17",
+  "closing_date": "",
+  "url": "https://www.mycareersfuture.gov.sg/job/education-training/research-assistant-nanyang-technological-university-76e9cf5baf182ba982e5ef5de8252c22",
+  "description": "",
+  "matched_keywords": [
+   "research assistant"
+  ],
+  "first_seen": "2026-12-18",
+  "is_new": true,
+  "category": "research"
+ },
+ {
   "id": "mcf-0ee9bf2924933c268ef783279e6e0cba",
   "source": "MyCareersFuture",
   "title": "Research Assistant, School of Computing",
@@ -17,7 +101,7 @@
    "research assistant"
   ],
   "first_seen": "2026-12-17",
-  "is_new": true,
+  "is_new": false,
   "category": "research"
  },
  {
@@ -38,7 +122,7 @@
    "research analyst"
   ],
   "first_seen": "2026-12-17",
-  "is_new": true,
+  "is_new": false,
   "category": "research"
  },
  {
@@ -1023,48 +1107,6 @@
   "description": "",
   "matched_keywords": [
    "research analyst"
-  ],
-  "first_seen": "2026-12-14",
-  "is_new": false,
-  "category": "research"
- },
- {
-  "id": "mcf-464bab301683e8f46d2d4a92cc71e4cc",
-  "source": "MyCareersFuture",
-  "title": "Research Assistant (Single-molecule biophysics)",
-  "company": "NANYANG TECHNOLOGICAL UNIVERSITY",
-  "location": "Singapore 50 NANYANG AVENUE NANYANG TECHNOLOGICAL UNIVERSITY 639798",
-  "salary_min": 3300,
-  "salary_max": 6600,
-  "salary_text": "$3,300 - $6,600 / month",
-  "employment_type": "Contract, Full Time",
-  "posted_date": "2026-12-03",
-  "closing_date": "",
-  "url": "https://www.mycareersfuture.gov.sg/job/sciences/research-assistant-nanyang-technological-university-464bab301683e8f46d2d4a92cc71e4cc",
-  "description": "",
-  "matched_keywords": [
-   "research assistant"
-  ],
-  "first_seen": "2026-12-14",
-  "is_new": false,
-  "category": "research"
- },
- {
-  "id": "mcf-1e4f35b4a137b9cf945908f360895aeb",
-  "source": "MyCareersFuture",
-  "title": "Research Assistant (Wearable robotics and Biomechanics)",
-  "company": "NANYANG TECHNOLOGICAL UNIVERSITY",
-  "location": "Singapore 50 NANYANG AVENUE NANYANG TECHNOLOGICAL UNIVERSITY 639798",
-  "salary_min": 3300,
-  "salary_max": 6600,
-  "salary_text": "$3,300 - $6,600 / month",
-  "employment_type": "Contract, Full Time",
-  "posted_date": "2026-12-03",
-  "closing_date": "",
-  "url": "https://www.mycareersfuture.gov.sg/job/sciences/research-assistant-nanyang-technological-university-1e4f35b4a137b9cf945908f360895aeb",
-  "description": "",
-  "matched_keywords": [
-   "research assistant"
   ],
   "first_seen": "2026-12-14",
   "is_new": false,

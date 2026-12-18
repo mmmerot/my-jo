@@ -1,5 +1,47 @@
 [
  {
+  "id": "mcf-c13f10e6f4d36325f1caaff12138bad6",
+  "source": "MyCareersFuture",
+  "title": "Full Time Math Tutor (Secondary)",
+  "company": "MY MASTERCLASS EDUCATION PTE. LTD.",
+  "location": "Singapore 222A UPPER THOMSON ROAD THOMSON GARDEN ESTATE 574354",
+  "salary_min": 4000,
+  "salary_max": 6000,
+  "salary_text": "$4,000 - $6,000 / month",
+  "employment_type": "Full Time",
+  "posted_date": "2026-12-17",
+  "closing_date": "",
+  "url": "https://www.mycareersfuture.gov.sg/job/education-training/full-time-math-tutor-masterclass-education-c13f10e6f4d36325f1caaff12138bad6",
+  "description": "",
+  "matched_keywords": [
+   "tutor"
+  ],
+  "first_seen": "2026-12-18",
+  "is_new": true,
+  "category": "teaching-no-qualification-needed"
+ },
+ {
+  "id": "mcf-a398c940bc0356df63381fc4ddaf0ecb",
+  "source": "MyCareersFuture",
+  "title": "Full Time Chemistry Tutor (Secondary)",
+  "company": "MY MASTERCLASS EDUCATION PTE. LTD.",
+  "location": "Singapore 222A UPPER THOMSON ROAD THOMSON GARDEN ESTATE 574354",
+  "salary_min": 4000,
+  "salary_max": 6000,
+  "salary_text": "$4,000 - $6,000 / month",
+  "employment_type": "Full Time",
+  "posted_date": "2026-12-17",
+  "closing_date": "",
+  "url": "https://www.mycareersfuture.gov.sg/job/education-training/full-time-chemistry-tutor-masterclass-education-a398c940bc0356df63381fc4ddaf0ecb",
+  "description": "",
+  "matched_keywords": [
+   "tutor"
+  ],
+  "first_seen": "2026-12-18",
+  "is_new": true,
+  "category": "teaching-no-qualification-needed"
+ },
+ {
   "id": "mcf-2ace72b4c7814664c6639d63e073eb41",
   "source": "MyCareersFuture",
   "title": "Part Time Tutor",
@@ -17,7 +59,7 @@
    "tutor"
   ],
   "first_seen": "2026-12-17",
-  "is_new": true,
+  "is_new": false,
   "category": "teaching-no-qualification-needed"
  },
  {
@@ -38,7 +80,7 @@
    "tutor"
   ],
   "first_seen": "2026-12-17",
-  "is_new": true,
+  "is_new": false,
   "category": "teaching-no-qualification-needed"
  },
  {

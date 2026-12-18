@@ -17,7 +17,7 @@
    "data analyst"
   ],
   "first_seen": "2026-12-17",
-  "is_new": true,
+  "is_new": false,
   "category": "data-analytics"
  },
  {
@@ -600,27 +600,6 @@
   "posted_date": "2026-12-04",
   "closing_date": "",
   "url": "https://www.mycareersfuture.gov.sg/job/sciences/data-analyst-national-cancer-centre-singapore-7ac1807ef2de0609a840fca5b363a9b0",
-  "description": "",
-  "matched_keywords": [
-   "data analyst"
-  ],
-  "first_seen": "2026-12-14",
-  "is_new": false,
-  "category": "data-analytics"
- },
- {
-  "id": "mcf-2b81c991c4bc30247e7501333c691a22",
-  "source": "MyCareersFuture",
-  "title": "Data Analyst (Internal Audit)",
-  "company": "KRIS INFOTECH PTE. LTD.",
-  "location": "Singapore ",
-  "salary_min": 5000,
-  "salary_max": 9000,
-  "salary_text": "$5,000 - $9,000 / month",
-  "employment_type": "Contract, Full Time",
-  "posted_date": "2026-12-03",
-  "closing_date": "",
-  "url": "https://www.mycareersfuture.gov.sg/job/information-technology/data-analyst-kris-infotech-2b81c991c4bc30247e7501333c691a22",
   "description": "",
   "matched_keywords": [
    "data analyst"

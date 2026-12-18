@@ -1,5 +1,26 @@
 [
  {
+  "id": "mcf-a514937792ea657bcdc33e51500c389e",
+  "source": "MyCareersFuture",
+  "title": "Research Associate (Human Factors / Human-Computer Interaction / Psychology / Engineering /Computer Science)",
+  "company": "NANYANG TECHNOLOGICAL UNIVERSITY",
+  "location": "Singapore 50 NANYANG AVENUE NANYANG TECHNOLOGICAL UNIVERSITY 639798",
+  "salary_min": 4000,
+  "salary_max": 8000,
+  "salary_text": "$4,000 - $8,000 / month",
+  "employment_type": "Contract, Full Time",
+  "posted_date": "2026-12-17",
+  "closing_date": "",
+  "url": "https://www.mycareersfuture.gov.sg/job/sciences/research-associate-nanyang-technological-university-a514937792ea657bcdc33e51500c389e",
+  "description": "",
+  "matched_keywords": [
+   "humanities sciences"
+  ],
+  "first_seen": "2026-12-18",
+  "is_new": true,
+  "category": "sociology"
+ },
+ {
   "id": "mcf-eefbd5194dc401713cc763a667fcacd9",
   "source": "MyCareersFuture",
   "title": "Research Engineer/Senior Research Engineer (Computer Science / Data Science / Information Science / Digital Humanities)",
