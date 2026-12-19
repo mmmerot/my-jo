@@ -1,5 +1,26 @@
 [
  {
+  "id": "mcf-98b5ae34f20ec04e56b4492b293ed2a3",
+  "source": "MyCareersFuture",
+  "title": "Data Analyst (Tech MNC/ SQL / Python / AB Testing/ Product Analytics)",
+  "company": "ADECCO PERSONNEL PTE LTD",
+  "location": "Singapore ",
+  "salary_min": 5700,
+  "salary_max": 10700,
+  "salary_text": "$5,700 - $10,700 / month",
+  "employment_type": "Full Time",
+  "posted_date": "2026-12-19",
+  "closing_date": "",
+  "url": "https://www.mycareersfuture.gov.sg/job/information-technology/data-analyst-adecco-personnel-98b5ae34f20ec04e56b4492b293ed2a3",
+  "description": "",
+  "matched_keywords": [
+   "data analyst"
+  ],
+  "first_seen": "2026-12-19",
+  "is_new": true,
+  "category": "data-analytics"
+ },
+ {
   "id": "mcf-a63a2d200c209407e18ed7dc27cf8e3e",
   "source": "MyCareersFuture",
   "title": "Data Analysis",
@@ -411,27 +432,6 @@
   "posted_date": "2026-12-08",
   "closing_date": "",
   "url": "https://www.mycareersfuture.gov.sg/job/information-technology/6-months-data-analyst-ai-fmcg-powerbisql-6000-nka-recruit-express-20296cf4fe9c9b0fe8cfd8d17e268643",
-  "description": "",
-  "matched_keywords": [
-   "data analyst"
-  ],
-  "first_seen": "2026-12-14",
-  "is_new": false,
-  "category": "data-analytics"
- },
- {
-  "id": "mcf-cb725ca0e51eeb90d6892cc14f57e7b9",
-  "source": "MyCareersFuture",
-  "title": "CTRM System & Data Analyst",
-  "company": "REERACOEN SINGAPORE PTE. LTD.",
-  "location": "Singapore 3 ANSON ROAD SPRINGLEAF TOWER 079909",
-  "salary_min": 4000,
-  "salary_max": 8000,
-  "salary_text": "$4,000 - $8,000 / month",
-  "employment_type": "Full Time",
-  "posted_date": "2026-12-08",
-  "closing_date": "",
-  "url": "https://www.mycareersfuture.gov.sg/job/information-technology/ctrm-system-data-analyst-reeracoen-singapore-cb725ca0e51eeb90d6892cc14f57e7b9",
   "description": "",
   "matched_keywords": [
    "data analyst"
@@ -1125,69 +1125,6 @@
   "posted_date": "2026-11-20",
   "closing_date": "",
   "url": "https://www.mycareersfuture.gov.sg/job/information-technology/senior-data-analyst-scientec-consulting-c50b963372220078b17b9cf61ccad56d",
-  "description": "",
-  "matched_keywords": [
-   "data analyst"
-  ],
-  "first_seen": "2026-12-14",
-  "is_new": false,
-  "category": "data-analytics"
- },
- {
-  "id": "mcf-13e68561b2e3259e3eb2ad36ca77ec83",
-  "source": "MyCareersFuture",
-  "title": "Business Data Analyst",
-  "company": "ASTEK SINGAPORE INNOVATION TECHNOLOGY PTE. LTD.",
-  "location": "Singapore 9 RAFFLES PLACE REPUBLIC PLAZA 048619",
-  "salary_min": 7500,
-  "salary_max": 8500,
-  "salary_text": "$7,500 - $8,500 / month",
-  "employment_type": "Full Time",
-  "posted_date": "2026-11-18",
-  "closing_date": "",
-  "url": "https://www.mycareersfuture.gov.sg/job/information-technology/business-data-analyst-astek-singapore-innovation-technology-13e68561b2e3259e3eb2ad36ca77ec83",
-  "description": "",
-  "matched_keywords": [
-   "data analyst"
-  ],
-  "first_seen": "2026-12-14",
-  "is_new": false,
-  "category": "data-analytics"
- },
- {
-  "id": "mcf-48cc95af831dd6630c5d6f6fb5de819f",
-  "source": "MyCareersFuture",
-  "title": "Investment Data Analyst (9 month / data science)",
-  "company": "PERSOL SINGAPORE PTE. LTD.",
-  "location": "Singapore 50 RAFFLES PLACE SINGAPORE LAND TOWER 048623",
-  "salary_min": 6000,
-  "salary_max": 8500,
-  "salary_text": "$6,000 - $8,500 / month",
-  "employment_type": "Contract, Full Time",
-  "posted_date": "2026-11-18",
-  "closing_date": "",
-  "url": "https://www.mycareersfuture.gov.sg/job/banking-finance/investment-data-analyst-persol-singapore-48cc95af831dd6630c5d6f6fb5de819f",
-  "description": "",
-  "matched_keywords": [
-   "data analyst"
-  ],
-  "first_seen": "2026-12-14",
-  "is_new": false,
-  "category": "data-analytics"
- },
- {
-  "id": "mcf-df3d50ac43d130151f0c451e4f66dd12",
-  "source": "MyCareersFuture",
-  "title": "6 Months Bank Data Analyst (Up to $5,000) #BTS",
-  "company": "RECRUIT EXPRESS PTE LTD",
-  "location": "Singapore 391A ORCHARD ROAD NGEE ANN CITY 238873",
-  "salary_min": 3500,
-  "salary_max": 5000,
-  "salary_text": "$3,500 - $5,000 / month",
-  "employment_type": "Contract",
-  "posted_date": "2026-11-18",
-  "closing_date": "",
-  "url": "https://www.mycareersfuture.gov.sg/job/banking-finance/6-months-bank-data-analyst-bts-recruit-express-df3d50ac43d130151f0c451e4f66dd12",
   "description": "",
   "matched_keywords": [
    "data analyst"

@@ -1,5 +1,68 @@
 [
  {
+  "id": "mcf-dade683da22193a33d007f2d8a363ff9",
+  "source": "MyCareersFuture",
+  "title": "Research Assistant (Surgery)",
+  "company": "NATIONAL UNIVERSITY OF SINGAPORE",
+  "location": "Singapore 21 LOWER KENT RIDGE ROAD  119077",
+  "salary_min": 4000,
+  "salary_max": 6750,
+  "salary_text": "$4,000 - $6,750 / month",
+  "employment_type": "Full Time",
+  "posted_date": "2026-12-18",
+  "closing_date": "",
+  "url": "https://www.mycareersfuture.gov.sg/job/professional-services/research-assistant-national-university-singapore-dade683da22193a33d007f2d8a363ff9",
+  "description": "",
+  "matched_keywords": [
+   "research assistant"
+  ],
+  "first_seen": "2026-12-19",
+  "is_new": true,
+  "category": "research"
+ },
+ {
+  "id": "mcf-38f28633ba0ff0cc64a89dfb3091c187",
+  "source": "MyCareersFuture",
+  "title": "Researcher / Analyst | Up to $5,000",
+  "company": "RMA CONTRACTS PTE. LTD.",
+  "location": "Singapore ",
+  "salary_min": 3500,
+  "salary_max": 5000,
+  "salary_text": "$3,500 - $5,000 / month",
+  "employment_type": "Contract, Full Time",
+  "posted_date": "2026-12-18",
+  "closing_date": "",
+  "url": "https://www.mycareersfuture.gov.sg/job/medical/researcher-analyst-5000-rma-contracts-38f28633ba0ff0cc64a89dfb3091c187",
+  "description": "",
+  "matched_keywords": [
+   "research analyst"
+  ],
+  "first_seen": "2026-12-19",
+  "is_new": true,
+  "category": "research"
+ },
+ {
+  "id": "mcf-55292f43dd8d06cfaf5c17dc782d590a",
+  "source": "MyCareersFuture",
+  "title": "Research Assistant (Heat Resilience and Performance Centre)",
+  "company": "NATIONAL UNIVERSITY OF SINGAPORE",
+  "location": "Singapore 21 LOWER KENT RIDGE ROAD  119077",
+  "salary_min": 4000,
+  "salary_max": 5500,
+  "salary_text": "$4,000 - $5,500 / month",
+  "employment_type": "Contract",
+  "posted_date": "2026-12-18",
+  "closing_date": "",
+  "url": "https://www.mycareersfuture.gov.sg/job/sciences/research-assistant-national-university-singapore-55292f43dd8d06cfaf5c17dc782d590a",
+  "description": "",
+  "matched_keywords": [
+   "research assistant"
+  ],
+  "first_seen": "2026-12-14",
+  "is_new": false,
+  "category": "research"
+ },
+ {
   "id": "mcf-597431a7fce454868dc971c715afd07e",
   "source": "MyCareersFuture",
   "title": "Research Assistant (AI for Computational Electrocatalysis)",
@@ -17,7 +80,7 @@
    "research assistant"
   ],
   "first_seen": "2026-12-18",
-  "is_new": true,
+  "is_new": false,
   "category": "research"
  },
  {
@@ -38,7 +101,7 @@
    "research assistant"
   ],
   "first_seen": "2026-12-18",
-  "is_new": true,
+  "is_new": false,
   "category": "research"
  },
  {
@@ -59,7 +122,7 @@
    "research assistant"
   ],
   "first_seen": "2026-12-18",
-  "is_new": true,
+  "is_new": false,
   "category": "research"
  },
  {
@@ -80,7 +143,7 @@
    "research assistant"
   ],
   "first_seen": "2026-12-18",
-  "is_new": true,
+  "is_new": false,
   "category": "research"
  },
  {
@@ -1092,27 +1155,6 @@
   "category": "research"
  },
  {
-  "id": "mcf-b3173c9ce0a43ef07764d013e71dfafa",
-  "source": "MyCareersFuture",
-  "title": "Entry-Level Real Estate Research Analyst",
-  "company": "OAKSFO PTE. LTD.",
-  "location": "Singapore 541 ORCHARD ROAD LIAT TOWERS 238881",
-  "salary_min": 5000,
-  "salary_max": 5500,
-  "salary_text": "$5,000 - $5,500 / month",
-  "employment_type": "Full Time",
-  "posted_date": "2026-12-04",
-  "closing_date": "",
-  "url": "https://www.mycareersfuture.gov.sg/job/accounting/entry-level-real-estate-research-analyst-oaksfo-b3173c9ce0a43ef07764d013e71dfafa",
-  "description": "",
-  "matched_keywords": [
-   "research analyst"
-  ],
-  "first_seen": "2026-12-14",
-  "is_new": false,
-  "category": "research"
- },
- {
   "id": "mcf-ab11cd2abac67cc78769fc83ae23aa5d",
   "source": "MyCareersFuture",
   "title": "Research Assistant/Associate in Human Motion Tracking – Embodied AI",
@@ -1386,27 +1428,6 @@
   "category": "research"
  },
  {
-  "id": "mcf-55292f43dd8d06cfaf5c17dc782d590a",
-  "source": "MyCareersFuture",
-  "title": "Research Assistant (Heat Resilience and Performance Centre)",
-  "company": "NATIONAL UNIVERSITY OF SINGAPORE",
-  "location": "Singapore 21 LOWER KENT RIDGE ROAD  119077",
-  "salary_min": 4000,
-  "salary_max": 5500,
-  "salary_text": "$4,000 - $5,500 / month",
-  "employment_type": "Contract",
-  "posted_date": "2026-11-25",
-  "closing_date": "",
-  "url": "https://www.mycareersfuture.gov.sg/job/sciences/research-assistant-national-university-singapore-55292f43dd8d06cfaf5c17dc782d590a",
-  "description": "",
-  "matched_keywords": [
-   "research assistant"
-  ],
-  "first_seen": "2026-12-14",
-  "is_new": false,
-  "category": "research"
- },
- {
   "id": "mcf-98e9049910e20de406f850a19a085056",
   "source": "MyCareersFuture",
   "title": "Research Officer (Dept of Skin Bank Unit) (Contract)",
@@ -1592,69 +1613,6 @@
   "matched_keywords": [
    "research analyst",
    "senior research executive"
-  ],
-  "first_seen": "2026-12-14",
-  "is_new": false,
-  "category": "research"
- },
- {
-  "id": "mcf-105748285d20a7c07f322345ca6f7110",
-  "source": "MyCareersFuture",
-  "title": "Research Assistant/Associate (Centre for Sleep & Cognition)",
-  "company": "NATIONAL UNIVERSITY OF SINGAPORE",
-  "location": "Singapore 21 LOWER KENT RIDGE ROAD  119077",
-  "salary_min": 4000,
-  "salary_max": 5000,
-  "salary_text": "$4,000 - $5,000 / month",
-  "employment_type": "Contract",
-  "posted_date": "2026-11-18",
-  "closing_date": "",
-  "url": "https://www.mycareersfuture.gov.sg/job/sciences/research-assistantassociate-national-university-singapore-105748285d20a7c07f322345ca6f7110",
-  "description": "",
-  "matched_keywords": [
-   "research assistant"
-  ],
-  "first_seen": "2026-12-14",
-  "is_new": false,
-  "category": "research"
- },
- {
-  "id": "mcf-23d761e7f77375b9ab84cc0a641021c6",
-  "source": "MyCareersFuture",
-  "title": "Research Assistant / Research Engineer (AI and robotics)",
-  "company": "NATIONAL UNIVERSITY OF SINGAPORE",
-  "location": "Singapore 21 LOWER KENT RIDGE ROAD  119077",
-  "salary_min": 5000,
-  "salary_max": 6000,
-  "salary_text": "$5,000 - $6,000 / month",
-  "employment_type": "Full Time",
-  "posted_date": "2026-11-18",
-  "closing_date": "",
-  "url": "https://www.mycareersfuture.gov.sg/job/engineering/research-assistant-research-engineer-national-university-singapore-23d761e7f77375b9ab84cc0a641021c6",
-  "description": "",
-  "matched_keywords": [
-   "research assistant"
-  ],
-  "first_seen": "2026-12-14",
-  "is_new": false,
-  "category": "research"
- },
- {
-  "id": "mcf-b4670a81c88d436b8ada2b7347cc7d36",
-  "source": "MyCareersFuture",
-  "title": "Lead Research Officer II, Facilities (Engineering, Process Water), CSPO",
-  "company": "A*STAR RESEARCH ENTITIES",
-  "location": "Singapore ",
-  "salary_min": 7900,
-  "salary_max": 15800,
-  "salary_text": "$7,900 - $15,800 / month",
-  "employment_type": "Contract, Full Time",
-  "posted_date": "2026-11-18",
-  "closing_date": "",
-  "url": "https://www.mycareersfuture.gov.sg/job/sciences/lead-research-officer-ii-facilities-cspo-astar-research-entities-b4670a81c88d436b8ada2b7347cc7d36",
-  "description": "",
-  "matched_keywords": [
-   "research analyst"
   ],
   "first_seen": "2026-12-14",
   "is_new": false,

@@ -1,5 +1,26 @@
 [
  {
+  "id": "mcf-5c0dfc207619fad4254be3aa79b01163",
+  "source": "MyCareersFuture",
+  "title": "Operating Theatre Staff Nurse - WCAN",
+  "company": "WECRUIT PTE. LTD.",
+  "location": "Singapore ",
+  "salary_min": 3000,
+  "salary_max": 6000,
+  "salary_text": "$3,000 - $6,000 / month",
+  "employment_type": "Permanent, Full Time",
+  "posted_date": "2026-12-18",
+  "closing_date": "",
+  "url": "https://www.mycareersfuture.gov.sg/job/healthcare/operating-theatre-staff-nurse-wcan-wecruit-5c0dfc207619fad4254be3aa79b01163",
+  "description": "",
+  "matched_keywords": [
+   "theatre"
+  ],
+  "first_seen": "2026-12-19",
+  "is_new": true,
+  "category": "theatre"
+ },
+ {
   "id": "mcf-b5ddccd2fdae2e9b7939959411fa5c7e",
   "source": "MyCareersFuture",
   "title": "Operating Theatre Staff Nurse (SN)-Private Hospital #HAC",
@@ -17,27 +38,6 @@
    "theatre"
   ],
   "first_seen": "2026-12-17",
-  "is_new": false,
-  "category": "theatre"
- },
- {
-  "id": "mcf-d5392bb95e73dc8691b9161df7b0735b",
-  "source": "MyCareersFuture",
-  "title": "Operating Theatre Staff Nurse - WCAN",
-  "company": "WECRUIT PTE. LTD.",
-  "location": "Singapore ",
-  "salary_min": 3000,
-  "salary_max": 6000,
-  "salary_text": "$3,000 - $6,000 / month",
-  "employment_type": "Permanent, Full Time",
-  "posted_date": "2026-12-16",
-  "closing_date": "",
-  "url": "https://www.mycareersfuture.gov.sg/job/healthcare/operating-theatre-staff-nurse-wcan-wecruit-d5392bb95e73dc8691b9161df7b0735b",
-  "description": "",
-  "matched_keywords": [
-   "theatre"
-  ],
-  "first_seen": "2026-12-16",
   "is_new": false,
   "category": "theatre"
  },
@@ -474,27 +474,6 @@
   "posted_date": "2026-11-23",
   "closing_date": "",
   "url": "https://www.mycareersfuture.gov.sg/job/healthcare/perm-ot-scrub-nurse-operating-theatre-staff-nurse-plastic-surgery-day-surgery-5-days-office-hours-orchard-healthcare-hyt-recruit-express-c1177437d74469395de58784dc1b83e4",
-  "description": "",
-  "matched_keywords": [
-   "theatre"
-  ],
-  "first_seen": "2026-12-14",
-  "is_new": false,
-  "category": "theatre"
- },
- {
-  "id": "mcf-4d63cb6213252ad954c29a8e9c6ed458",
-  "source": "MyCareersFuture",
-  "title": "Senior/ Staff Nurse (Operating Theatre)",
-  "company": "PARKWAY HOSPITALS SINGAPORE PTE. LTD.",
-  "location": "Singapore ",
-  "salary_min": 4000,
-  "salary_max": 7000,
-  "salary_text": "$4,000 - $7,000 / month",
-  "employment_type": "Permanent, Full Time",
-  "posted_date": "2026-11-18",
-  "closing_date": "",
-  "url": "https://www.mycareersfuture.gov.sg/job/healthcare/senior-staff-nurse-parkway-hospitals-singapore-4d63cb6213252ad954c29a8e9c6ed458",
   "description": "",
   "matched_keywords": [
    "theatre"
