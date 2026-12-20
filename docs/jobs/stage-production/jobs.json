@@ -1,1 +1,23 @@
-[]
+[
+ {
+  "id": "mcf-7b151a4728866f36a00c501fe5d31c16",
+  "source": "MyCareersFuture",
+  "title": "Performing Artist",
+  "company": "POWERH0USE PRODUCTIONS PTE. LTD.",
+  "location": "Singapore 49 TANNERY LANE NOBLE LOGISTICS 347796",
+  "salary_min": 3800,
+  "salary_max": 6000,
+  "salary_text": "$3,800 - $6,000 / month",
+  "employment_type": "Full Time",
+  "posted_date": "2026-12-19",
+  "closing_date": "",
+  "url": "https://www.mycareersfuture.gov.sg/job/entertainment/performing-artist-powerh0use-productions-7b151a4728866f36a00c501fe5d31c16",
+  "description": "",
+  "matched_keywords": [
+   "stage production"
+  ],
+  "first_seen": "2026-12-20",
+  "is_new": true,
+  "category": "stage-production"
+ }
+]

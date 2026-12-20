@@ -1,26 +1,5 @@
 [
  {
-  "id": "mcf-8deda5392a66147cfacd18b2a4f84661",
-  "source": "MyCareersFuture",
-  "title": "English Enrichment Tutor",
-  "company": "WORDS OF WISDOM PTE. LTD.",
-  "location": "Singapore 2 VENTURE DRIVE VISION EXCHANGE 608526",
-  "salary_min": 4200,
-  "salary_max": 5000,
-  "salary_text": "$4,200 - $5,000 / month",
-  "employment_type": "Permanent",
-  "posted_date": "2026-12-18",
-  "closing_date": "",
-  "url": "https://www.mycareersfuture.gov.sg/job/education-training/english-enrichment-tutor-words-wisdom-8deda5392a66147cfacd18b2a4f84661",
-  "description": "",
-  "matched_keywords": [
-   "tutor"
-  ],
-  "first_seen": "2026-12-19",
-  "is_new": true,
-  "category": "teaching-no-qualification-needed"
- },
- {
   "id": "mcf-83dfba564a66a242a451478c1e13a1e9",
   "source": "MyCareersFuture",
   "title": "Full Time English and/or Maths Tuition Private Tutor (Pri, Sec)",
@@ -59,6 +38,27 @@
    "tutor"
   ],
   "first_seen": "2026-12-14",
+  "is_new": false,
+  "category": "teaching-no-qualification-needed"
+ },
+ {
+  "id": "mcf-8deda5392a66147cfacd18b2a4f84661",
+  "source": "MyCareersFuture",
+  "title": "English Enrichment Tutor",
+  "company": "WORDS OF WISDOM PTE. LTD.",
+  "location": "Singapore 2 VENTURE DRIVE VISION EXCHANGE 608526",
+  "salary_min": 4200,
+  "salary_max": 5000,
+  "salary_text": "$4,200 - $5,000 / month",
+  "employment_type": "Permanent",
+  "posted_date": "2026-12-18",
+  "closing_date": "",
+  "url": "https://www.mycareersfuture.gov.sg/job/education-training/english-enrichment-tutor-words-wisdom-8deda5392a66147cfacd18b2a4f84661",
+  "description": "",
+  "matched_keywords": [
+   "tutor"
+  ],
+  "first_seen": "2026-12-19",
   "is_new": false,
   "category": "teaching-no-qualification-needed"
  },
@@ -792,27 +792,6 @@
   "description": "",
   "matched_keywords": [
    "tutor"
-  ],
-  "first_seen": "2026-12-14",
-  "is_new": false,
-  "category": "teaching-no-qualification-needed"
- },
- {
-  "id": "mcf-259002b4850289fb5d186d29fa049a50",
-  "source": "MyCareersFuture",
-  "title": "Corporate Trainer (Soft Skills)",
-  "company": "BEACON CONSULTING PTE LTD",
-  "location": "Singapore 171 CHIN SWEE ROAD CES CENTRE 169877",
-  "salary_min": 3500,
-  "salary_max": 5000,
-  "salary_text": "$3,500 - $5,000 / month",
-  "employment_type": "Permanent",
-  "posted_date": "2026-11-19",
-  "closing_date": "",
-  "url": "https://www.mycareersfuture.gov.sg/job/consulting/corporate-trainer-beacon-consulting-259002b4850289fb5d186d29fa049a50",
-  "description": "",
-  "matched_keywords": [
-   "corporate trainer"
   ],
   "first_seen": "2026-12-14",
   "is_new": false,
