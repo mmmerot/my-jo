@@ -1,5 +1,26 @@
 [
  {
+  "id": "mcf-755332049acf90d2472f151cfbc716f0",
+  "source": "MyCareersFuture",
+  "title": "Senior Data Analyst",
+  "company": "SEATRIUM (SG) PTE. LTD.",
+  "location": "Singapore 50 GUL ROAD 629351",
+  "salary_min": 4000,
+  "salary_max": 6000,
+  "salary_text": "$4,000 - $6,000 / month",
+  "employment_type": "Permanent, Full Time",
+  "posted_date": "2026-12-21",
+  "closing_date": "",
+  "url": "https://www.mycareersfuture.gov.sg/job/engineering/senior-data-analyst-seatrium-755332049acf90d2472f151cfbc716f0",
+  "description": "",
+  "matched_keywords": [
+   "data analyst"
+  ],
+  "first_seen": "2026-12-21",
+  "is_new": true,
+  "category": "data-analytics"
+ },
+ {
   "id": "mcf-98b5ae34f20ec04e56b4492b293ed2a3",
   "source": "MyCareersFuture",
   "title": "Data Analyst (Tech MNC/ SQL / Python / AB Testing/ Product Analytics)",
@@ -525,27 +546,6 @@
   "category": "data-analytics"
  },
  {
-  "id": "mcf-d807c82a56ac6535a0a95c8ae14a8a5d",
-  "source": "MyCareersFuture",
-  "title": "Senior Data analyst",
-  "company": "NITYO INFOTECH SERVICES PTE. LTD.",
-  "location": "Singapore ",
-  "salary_min": 6500,
-  "salary_max": 10000,
-  "salary_text": "$6,500 - $10,000 / month",
-  "employment_type": "Contract",
-  "posted_date": "2026-12-06",
-  "closing_date": "",
-  "url": "https://www.mycareersfuture.gov.sg/job/information-technology/senior-data-analyst-nityo-infotech-services-d807c82a56ac6535a0a95c8ae14a8a5d",
-  "description": "",
-  "matched_keywords": [
-   "data analyst"
-  ],
-  "first_seen": "2026-12-14",
-  "is_new": false,
-  "category": "data-analytics"
- },
- {
   "id": "mcf-5959826725c820c7128d06d94ff3510a",
   "source": "MyCareersFuture",
   "title": "Operations Data Analyst (Business Analyst)",
@@ -1041,90 +1041,6 @@
   "posted_date": "2026-11-23",
   "closing_date": "",
   "url": "https://www.mycareersfuture.gov.sg/job/information-technology/business-data-analyst-geco-asia-714311dcee634138953fa9d6b949c37e",
-  "description": "",
-  "matched_keywords": [
-   "data analyst"
-  ],
-  "first_seen": "2026-12-14",
-  "is_new": false,
-  "category": "data-analytics"
- },
- {
-  "id": "mcf-6784aaa717deaa335e1e6c0f6fa4f63d",
-  "source": "MyCareersFuture",
-  "title": "Data Analyst***",
-  "company": "ETHOS SEARCH ASSOCIATES PTE. LTD.",
-  "location": "Singapore ",
-  "salary_min": 4000,
-  "salary_max": 8000,
-  "salary_text": "$4,000 - $8,000 / month",
-  "employment_type": "Contract, Full Time",
-  "posted_date": "2026-11-20",
-  "closing_date": "",
-  "url": "https://www.mycareersfuture.gov.sg/job/information-technology/data-analyst-ethos-search-associates-6784aaa717deaa335e1e6c0f6fa4f63d",
-  "description": "",
-  "matched_keywords": [
-   "data analyst"
-  ],
-  "first_seen": "2026-12-14",
-  "is_new": false,
-  "category": "data-analytics"
- },
- {
-  "id": "mcf-43e758573e68c1f90bd043021afc0028",
-  "source": "MyCareersFuture",
-  "title": "Data Analyst (Power BI / SQL)",
-  "company": "SCIENTEC CONSULTING PTE. LTD.",
-  "location": "Singapore ",
-  "salary_min": 5000,
-  "salary_max": 8000,
-  "salary_text": "$5,000 - $8,000 / month",
-  "employment_type": "Contract, Full Time",
-  "posted_date": "2026-11-20",
-  "closing_date": "",
-  "url": "https://www.mycareersfuture.gov.sg/job/information-technology/data-analyst-scientec-consulting-43e758573e68c1f90bd043021afc0028",
-  "description": "",
-  "matched_keywords": [
-   "data analyst"
-  ],
-  "first_seen": "2026-12-14",
-  "is_new": false,
-  "category": "data-analytics"
- },
- {
-  "id": "mcf-37087d143e26d8b7563296b7421d345b",
-  "source": "MyCareersFuture",
-  "title": "Data Analyst (Banking/Investment)",
-  "company": "PERSOL SINGAPORE PTE. LTD.",
-  "location": "Singapore 50 RAFFLES PLACE SINGAPORE LAND TOWER 048623",
-  "salary_min": 6000,
-  "salary_max": 8500,
-  "salary_text": "$6,000 - $8,500 / month",
-  "employment_type": "Contract, Full Time",
-  "posted_date": "2026-11-20",
-  "closing_date": "",
-  "url": "https://www.mycareersfuture.gov.sg/job/banking-finance/data-analyst-persol-singapore-37087d143e26d8b7563296b7421d345b",
-  "description": "",
-  "matched_keywords": [
-   "data analyst"
-  ],
-  "first_seen": "2026-12-14",
-  "is_new": false,
-  "category": "data-analytics"
- },
- {
-  "id": "mcf-c50b963372220078b17b9cf61ccad56d",
-  "source": "MyCareersFuture",
-  "title": "Senior Data Analyst",
-  "company": "SCIENTEC CONSULTING PTE. LTD.",
-  "location": "Singapore ",
-  "salary_min": 5000,
-  "salary_max": 8500,
-  "salary_text": "$5,000 - $8,500 / month",
-  "employment_type": "Contract, Full Time",
-  "posted_date": "2026-11-20",
-  "closing_date": "",
-  "url": "https://www.mycareersfuture.gov.sg/job/information-technology/senior-data-analyst-scientec-consulting-c50b963372220078b17b9cf61ccad56d",
   "description": "",
   "matched_keywords": [
    "data analyst"

@@ -1,5 +1,47 @@
 [
  {
+  "id": "mcf-5f3af46cd25a6e224e86f63272e6f739",
+  "source": "MyCareersFuture",
+  "title": "Research Assistant / Research Associate / Research Fellow",
+  "company": "SINGAPORE UNIVERSITY OF TECHNOLOGY AND DESIGN",
+  "location": "Singapore 8 SOMAPAH ROAD  487372",
+  "salary_min": 4500,
+  "salary_max": 9000,
+  "salary_text": "$4,500 - $9,000 / month",
+  "employment_type": "Contract, Full Time",
+  "posted_date": "2026-12-21",
+  "closing_date": "",
+  "url": "https://www.mycareersfuture.gov.sg/job/sciences/research-assistant-research-associate-research-fellow-singapore-university-technology-design-5f3af46cd25a6e224e86f63272e6f739",
+  "description": "",
+  "matched_keywords": [
+   "research assistant"
+  ],
+  "first_seen": "2026-12-21",
+  "is_new": true,
+  "category": "research"
+ },
+ {
+  "id": "mcf-36bc5d003650a1bd417bc794c9482bae",
+  "source": "MyCareersFuture",
+  "title": "Dr Yu Fengwei Group: Assistant Research Officer/Research Officer",
+  "company": "TEMASEK LIFE SCIENCES LABORATORY LIMITED",
+  "location": "Singapore 1 RESEARCH LINK NATIONAL UNIVERSITY OF SINGAPORE (TEMASEK LIFE SCIENCES LAB) 117604",
+  "salary_min": 3500,
+  "salary_max": 6000,
+  "salary_text": "$3,500 - $6,000 / month",
+  "employment_type": "Contract, Full Time",
+  "posted_date": "2026-12-21",
+  "closing_date": "",
+  "url": "https://www.mycareersfuture.gov.sg/job/sciences/dr-yu-fengwei-group-assistant-research-officerresearch-officer-temasek-life-sciences-laboratory-36bc5d003650a1bd417bc794c9482bae",
+  "description": "",
+  "matched_keywords": [
+   "research analyst"
+  ],
+  "first_seen": "2026-12-21",
+  "is_new": true,
+  "category": "research"
+ },
+ {
   "id": "mcf-55292f43dd8d06cfaf5c17dc782d590a",
   "source": "MyCareersFuture",
   "title": "Research Assistant (Heat Resilience and Performance Centre)",
@@ -1486,27 +1528,6 @@
   "matched_keywords": [
    "research assistant",
    "research analyst"
-  ],
-  "first_seen": "2026-12-14",
-  "is_new": false,
-  "category": "research"
- },
- {
-  "id": "mcf-dafaceaa110dffde05be72cac66503bc",
-  "source": "MyCareersFuture",
-  "title": "Research Assistant (Dept of Biochemistry)",
-  "company": "NATIONAL UNIVERSITY OF SINGAPORE",
-  "location": "Singapore 21 LOWER KENT RIDGE ROAD  119077",
-  "salary_min": 4000,
-  "salary_max": 6000,
-  "salary_text": "$4,000 - $6,000 / month",
-  "employment_type": "Contract",
-  "posted_date": "2026-11-20",
-  "closing_date": "",
-  "url": "https://www.mycareersfuture.gov.sg/job/sciences/research-assistant-national-university-singapore-dafaceaa110dffde05be72cac66503bc",
-  "description": "",
-  "matched_keywords": [
-   "research assistant"
   ],
   "first_seen": "2026-12-14",
   "is_new": false,
