@@ -1,5 +1,132 @@
 [
  {
+  "id": "mcf-fd555c05a625d0745d0653812eabda7d",
+  "source": "MyCareersFuture",
+  "title": "Research Assistant (LKYSPP)",
+  "company": "NATIONAL UNIVERSITY OF SINGAPORE",
+  "location": "Singapore 21 LOWER KENT RIDGE ROAD  119077",
+  "salary_min": 4000,
+  "salary_max": 8000,
+  "salary_text": "$4,000 - $8,000 / month",
+  "employment_type": "Full Time",
+  "posted_date": "2026-12-22",
+  "closing_date": "",
+  "url": "https://www.mycareersfuture.gov.sg/job/others/research-assistant-national-university-singapore-fd555c05a625d0745d0653812eabda7d",
+  "description": "",
+  "matched_keywords": [
+   "research assistant"
+  ],
+  "first_seen": "2026-12-22",
+  "is_new": true,
+  "category": "research"
+ },
+ {
+  "id": "mcf-107c5e7adf1ef4b1636b77edf6f59c30",
+  "source": "MyCareersFuture",
+  "title": "Research Assistant (Paleoseismology & Neotectonics)",
+  "company": "NANYANG TECHNOLOGICAL UNIVERSITY",
+  "location": "Singapore 50 NANYANG AVENUE NANYANG TECHNOLOGICAL UNIVERSITY 639798",
+  "salary_min": 3300,
+  "salary_max": 6600,
+  "salary_text": "$3,300 - $6,600 / month",
+  "employment_type": "Contract, Full Time",
+  "posted_date": "2026-12-22",
+  "closing_date": "",
+  "url": "https://www.mycareersfuture.gov.sg/job/sciences/research-assistant-nanyang-technological-university-107c5e7adf1ef4b1636b77edf6f59c30",
+  "description": "",
+  "matched_keywords": [
+   "research assistant"
+  ],
+  "first_seen": "2026-12-22",
+  "is_new": true,
+  "category": "research"
+ },
+ {
+  "id": "mcf-2ee03a5f6e53084ad9d1312e4be97edd",
+  "source": "MyCareersFuture",
+  "title": "Research Assistant (Organic Semiconductors)",
+  "company": "NANYANG TECHNOLOGICAL UNIVERSITY",
+  "location": "Singapore 50 NANYANG AVENUE NANYANG TECHNOLOGICAL UNIVERSITY 639798",
+  "salary_min": 3300,
+  "salary_max": 6600,
+  "salary_text": "$3,300 - $6,600 / month",
+  "employment_type": "Contract, Full Time",
+  "posted_date": "2026-12-22",
+  "closing_date": "",
+  "url": "https://www.mycareersfuture.gov.sg/job/sciences/research-assistant-nanyang-technological-university-2ee03a5f6e53084ad9d1312e4be97edd",
+  "description": "",
+  "matched_keywords": [
+   "research assistant"
+  ],
+  "first_seen": "2026-12-22",
+  "is_new": true,
+  "category": "research"
+ },
+ {
+  "id": "mcf-e1a26c80c0f33cd8f953508f99229695",
+  "source": "MyCareersFuture",
+  "title": "Research Assistant (Electrical and Electronic Engineering/Physics/Optics)",
+  "company": "NANYANG TECHNOLOGICAL UNIVERSITY",
+  "location": "Singapore 50 NANYANG AVENUE NANYANG TECHNOLOGICAL UNIVERSITY 639798",
+  "salary_min": 3300,
+  "salary_max": 6600,
+  "salary_text": "$3,300 - $6,600 / month",
+  "employment_type": "Contract, Full Time",
+  "posted_date": "2026-12-21",
+  "closing_date": "",
+  "url": "https://www.mycareersfuture.gov.sg/job/sciences/research-assistant-nanyang-technological-university-e1a26c80c0f33cd8f953508f99229695",
+  "description": "",
+  "matched_keywords": [
+   "research assistant"
+  ],
+  "first_seen": "2026-12-22",
+  "is_new": true,
+  "category": "research"
+ },
+ {
+  "id": "mcf-040c7b473c80c9147efb9f4c9525c88a",
+  "source": "MyCareersFuture",
+  "title": "Research Assistant (Statistical Analysis and Longitudinal Cohort Research)",
+  "company": "NATIONAL UNIVERSITY OF SINGAPORE",
+  "location": "Singapore 21 LOWER KENT RIDGE ROAD  119077",
+  "salary_min": 4000,
+  "salary_max": 6000,
+  "salary_text": "$4,000 - $6,000 / month",
+  "employment_type": "Contract",
+  "posted_date": "2026-12-21",
+  "closing_date": "",
+  "url": "https://www.mycareersfuture.gov.sg/job/sciences/research-assistant-national-university-singapore-040c7b473c80c9147efb9f4c9525c88a",
+  "description": "",
+  "matched_keywords": [
+   "research assistant"
+  ],
+  "first_seen": "2026-12-22",
+  "is_new": true,
+  "category": "research"
+ },
+ {
+  "id": "mcf-ed1a98258b2cbe662751879c101ea6d7",
+  "source": "MyCareersFuture",
+  "title": "Executive/ Senior Executive (Research and Repository Management)",
+  "company": "NATIONAL INSTITUTE OF EARLY CHILDHOOD DEVELOPMENT",
+  "location": "Singapore 535 CLEMENTI ROAD NGEE ANN POLYTECHNIC 599489",
+  "salary_min": 3400,
+  "salary_max": 5000,
+  "salary_text": "$3,400 - $5,000 / month",
+  "employment_type": "Full Time",
+  "posted_date": "2026-12-21",
+  "closing_date": "",
+  "url": "https://www.mycareersfuture.gov.sg/job/education-training/executive-senior-executive-national-institute-early-childhood-development-ed1a98258b2cbe662751879c101ea6d7",
+  "description": "",
+  "matched_keywords": [
+   "research analyst",
+   "senior research executive"
+  ],
+  "first_seen": "2026-12-22",
+  "is_new": true,
+  "category": "research"
+ },
+ {
   "id": "mcf-5f3af46cd25a6e224e86f63272e6f739",
   "source": "MyCareersFuture",
   "title": "Research Assistant / Research Associate / Research Fellow",
@@ -17,7 +144,29 @@
    "research assistant"
   ],
   "first_seen": "2026-12-21",
-  "is_new": true,
+  "is_new": false,
+  "category": "research"
+ },
+ {
+  "id": "mcf-fec0f017b46c3620f7882c423ef31534",
+  "source": "MyCareersFuture",
+  "title": "SENIOR EXECUTIVE (RESEARCH)",
+  "company": "SG HER EMPOWERMENT LIMITED",
+  "location": "Singapore 6 BATTERY ROAD SIX BATTERY ROAD 049909",
+  "salary_min": 4500,
+  "salary_max": 6000,
+  "salary_text": "$4,500 - $6,000 / month",
+  "employment_type": "Full Time",
+  "posted_date": "2026-12-21",
+  "closing_date": "",
+  "url": "https://www.mycareersfuture.gov.sg/job/social-services/senior-executive-sg-empowerment-fec0f017b46c3620f7882c423ef31534",
+  "description": "",
+  "matched_keywords": [
+   "research analyst",
+   "senior research executive"
+  ],
+  "first_seen": "2026-12-14",
+  "is_new": false,
   "category": "research"
  },
  {
@@ -38,7 +187,7 @@
    "research analyst"
   ],
   "first_seen": "2026-12-21",
-  "is_new": true,
+  "is_new": false,
   "category": "research"
  },
  {
@@ -138,27 +287,6 @@
   "posted_date": "2026-12-17",
   "closing_date": "",
   "url": "https://www.mycareersfuture.gov.sg/job/education-training/research-assistant-nie-nanyang-technological-university-9c2963f4a1c2e60d6ef9839cd2d312ec",
-  "description": "",
-  "matched_keywords": [
-   "research assistant"
-  ],
-  "first_seen": "2026-12-18",
-  "is_new": false,
-  "category": "research"
- },
- {
-  "id": "mcf-6df4ecb46b08dfb8f45617a10097e18d",
-  "source": "MyCareersFuture",
-  "title": "Research Assistant (Paleoseismology & Neotectonics)",
-  "company": "NANYANG TECHNOLOGICAL UNIVERSITY",
-  "location": "Singapore 50 NANYANG AVENUE NANYANG TECHNOLOGICAL UNIVERSITY 639798",
-  "salary_min": 3300,
-  "salary_max": 6600,
-  "salary_text": "$3,300 - $6,600 / month",
-  "employment_type": "Contract, Full Time",
-  "posted_date": "2026-12-17",
-  "closing_date": "",
-  "url": "https://www.mycareersfuture.gov.sg/job/sciences/research-assistant-nanyang-technological-university-6df4ecb46b08dfb8f45617a10097e18d",
   "description": "",
   "matched_keywords": [
    "research assistant"
@@ -1113,48 +1241,6 @@
   "category": "research"
  },
  {
-  "id": "mcf-d7d9dd831bbbcb713f6a27c741f55217",
-  "source": "MyCareersFuture",
-  "title": "Research Assistant (Bioinformatics and AI)",
-  "company": "NANYANG TECHNOLOGICAL UNIVERSITY",
-  "location": "Singapore 50 NANYANG AVENUE NANYANG TECHNOLOGICAL UNIVERSITY 639798",
-  "salary_min": 3300,
-  "salary_max": 6600,
-  "salary_text": "$3,300 - $6,600 / month",
-  "employment_type": "Contract, Full Time",
-  "posted_date": "2026-12-07",
-  "closing_date": "",
-  "url": "https://www.mycareersfuture.gov.sg/job/sciences/research-assistant-nanyang-technological-university-d7d9dd831bbbcb713f6a27c741f55217",
-  "description": "",
-  "matched_keywords": [
-   "research assistant"
-  ],
-  "first_seen": "2026-12-14",
-  "is_new": false,
-  "category": "research"
- },
- {
-  "id": "mcf-800e4a89a23c5a327841b97e37e57efc",
-  "source": "MyCareersFuture",
-  "title": "Research Programme Officer (CSI)",
-  "company": "NATIONAL UNIVERSITY OF SINGAPORE",
-  "location": "Singapore 21 LOWER KENT RIDGE ROAD  119077",
-  "salary_min": 3000,
-  "salary_max": 6000,
-  "salary_text": "$3,000 - $6,000 / month",
-  "employment_type": "Full Time",
-  "posted_date": "2026-12-07",
-  "closing_date": "",
-  "url": "https://www.mycareersfuture.gov.sg/job/professional-services/research-programme-officer-national-university-singapore-800e4a89a23c5a327841b97e37e57efc",
-  "description": "",
-  "matched_keywords": [
-   "research analyst"
-  ],
-  "first_seen": "2026-12-14",
-  "is_new": false,
-  "category": "research"
- },
- {
   "id": "mcf-ebf098079772110a70f20028f90e5b3d",
   "source": "MyCareersFuture",
   "title": "Research Officer (BD-MED)",
@@ -1359,27 +1445,6 @@
   "description": "",
   "matched_keywords": [
    "research assistant"
-  ],
-  "first_seen": "2026-12-14",
-  "is_new": false,
-  "category": "research"
- },
- {
-  "id": "mcf-59f89caa162d55676aab7872fda51a1b",
-  "source": "MyCareersFuture",
-  "title": "Investment Research Analyst  (13U Family Office)",
-  "company": "SMTP CONSULT PTE. LTD.",
-  "location": "Singapore ",
-  "salary_min": 5000,
-  "salary_max": 9000,
-  "salary_text": "$5,000 - $9,000 / month",
-  "employment_type": "Permanent",
-  "posted_date": "2026-11-27",
-  "closing_date": "",
-  "url": "https://www.mycareersfuture.gov.sg/job/banking-finance/investment-research-analyst-smtp-consult-59f89caa162d55676aab7872fda51a1b",
-  "description": "",
-  "matched_keywords": [
-   "research analyst"
   ],
   "first_seen": "2026-12-14",
   "is_new": false,

@@ -1,5 +1,26 @@
 [
  {
+  "id": "mcf-a6b2747ada1d3ba5c8272da51785263c",
+  "source": "MyCareersFuture",
+  "title": "Operating Theatre Staff Nurse - WCAN",
+  "company": "WECRUIT PTE. LTD.",
+  "location": "Singapore ",
+  "salary_min": 3000,
+  "salary_max": 6000,
+  "salary_text": "$3,000 - $6,000 / month",
+  "employment_type": "Permanent, Full Time",
+  "posted_date": "2026-12-21",
+  "closing_date": "",
+  "url": "https://www.mycareersfuture.gov.sg/job/healthcare/operating-theatre-staff-nurse-wcan-wecruit-a6b2747ada1d3ba5c8272da51785263c",
+  "description": "",
+  "matched_keywords": [
+   "theatre"
+  ],
+  "first_seen": "2026-12-22",
+  "is_new": true,
+  "category": "theatre"
+ },
+ {
   "id": "mcf-18fdf6a9c81524d8547a78b1f55f9978",
   "source": "MyCareersFuture",
   "title": "Senior/ Staff Nurse (Operating Theatre)",
@@ -17,27 +38,6 @@
    "theatre"
   ],
   "first_seen": "2026-12-21",
-  "is_new": true,
-  "category": "theatre"
- },
- {
-  "id": "mcf-5c0dfc207619fad4254be3aa79b01163",
-  "source": "MyCareersFuture",
-  "title": "Operating Theatre Staff Nurse - WCAN",
-  "company": "WECRUIT PTE. LTD.",
-  "location": "Singapore ",
-  "salary_min": 3000,
-  "salary_max": 6000,
-  "salary_text": "$3,000 - $6,000 / month",
-  "employment_type": "Permanent, Full Time",
-  "posted_date": "2026-12-18",
-  "closing_date": "",
-  "url": "https://www.mycareersfuture.gov.sg/job/healthcare/operating-theatre-staff-nurse-wcan-wecruit-5c0dfc207619fad4254be3aa79b01163",
-  "description": "",
-  "matched_keywords": [
-   "theatre"
-  ],
-  "first_seen": "2026-12-19",
   "is_new": false,
   "category": "theatre"
  },
