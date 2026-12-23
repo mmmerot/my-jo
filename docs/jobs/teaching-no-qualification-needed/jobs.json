@@ -1,5 +1,26 @@
 [
  {
+  "id": "mcf-fca8f6c359517564d79b55036c3b5786",
+  "source": "MyCareersFuture",
+  "title": "Tutor",
+  "company": "STALFORD HOLDINGS PTE. LTD.",
+  "location": "Singapore ",
+  "salary_min": 2800,
+  "salary_max": 5000,
+  "salary_text": "$2,800 - $5,000 / month",
+  "employment_type": "Part Time, Full Time",
+  "posted_date": "2026-12-23",
+  "closing_date": "",
+  "url": "https://www.mycareersfuture.gov.sg/job/education-training/tutor-stalford-holdings-fca8f6c359517564d79b55036c3b5786",
+  "description": "",
+  "matched_keywords": [
+   "tutor"
+  ],
+  "first_seen": "2026-12-23",
+  "is_new": true,
+  "category": "teaching-no-qualification-needed"
+ },
+ {
   "id": "mcf-38070a83a08c40f7aaf1593a8427a3b9",
   "source": "MyCareersFuture",
   "title": "Learning Support Educator",
@@ -600,27 +621,6 @@
   "posted_date": "2026-12-04",
   "closing_date": "",
   "url": "https://www.mycareersfuture.gov.sg/job/education-training/chemistry-tutor-achievers-dream-learning-centre-86a4f67796b8ebcbc3769a0fbe86b323",
-  "description": "",
-  "matched_keywords": [
-   "tutor"
-  ],
-  "first_seen": "2026-12-14",
-  "is_new": false,
-  "category": "teaching-no-qualification-needed"
- },
- {
-  "id": "mcf-ded4f9bc49899428703f4df68a82768f",
-  "source": "MyCareersFuture",
-  "title": "Senior Educator",
-  "company": "MY WORLD PRESCHOOL LTD.",
-  "location": "Singapore ",
-  "salary_min": 4000,
-  "salary_max": 7500,
-  "salary_text": "$4,000 - $7,500 / month",
-  "employment_type": "Full Time",
-  "posted_date": "2026-12-04",
-  "closing_date": "",
-  "url": "https://www.mycareersfuture.gov.sg/job/education-training/senior-educator-world-preschool-ded4f9bc49899428703f4df68a82768f",
   "description": "",
   "matched_keywords": [
    "tutor"

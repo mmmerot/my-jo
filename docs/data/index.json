@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-23 11:17 SGT",
+ "generated_at": "2026-12-23 14:44 SGT",
  "categories": [
   {
    "slug": "teaching-no-qualification-needed",
    "name": "Teaching - No Qualification Needed",
    "count": 32,
-   "new": 2
+   "new": 3
   },
   {
    "slug": "books",
@@ -71,7 +71,7 @@
   "jobstreet failed for 'corporate trainer': HTTPError: 403 Client Error: Forbidden for url: https://sg.jobstreet.com/api/jobsearch/v5/search?siteKey=SG-Main&keywords=corporate+trainer&where=Singapore&page=",
   "careers_gov 'corporate trainer': 0 found, 0 kept",
   "indeed failed for 'corporate trainer': HTTPError: 403 Client Error: Forbidden for url: https://sg.indeed.com/jobs?q=corporate+trainer&l=Singapore&start=0",
-  "mycareersfuture 'data analyst': 77 found, 55 kept",
+  "mycareersfuture 'data analyst': 78 found, 55 kept",
   "jobstreet failed for 'data analyst': HTTPError: 403 Client Error: Forbidden for url: https://sg.jobstreet.com/api/jobsearch/v5/search?siteKey=SG-Main&keywords=data+analyst&where=Singapore&page=1&pag",
   "careers_gov 'data analyst': 0 found, 0 kept",
   "indeed failed for 'data analyst': HTTPError: 403 Client Error: Forbidden for url: https://sg.indeed.com/jobs?q=data+analyst&l=Singapore&start=0",
@@ -115,7 +115,7 @@
   "jobstreet failed for 'stage production': HTTPError: 403 Client Error: Forbidden for url: https://sg.jobstreet.com/api/jobsearch/v5/search?siteKey=SG-Main&keywords=stage+production&where=Singapore&page=1",
   "careers_gov 'stage production': 0 found, 0 kept",
   "indeed failed for 'stage production': HTTPError: 403 Client Error: Forbidden for url: https://sg.indeed.com/jobs?q=stage+production&l=Singapore&start=0",
-  "mycareersfuture 'pilates': 15 found, 6 kept",
+  "mycareersfuture 'pilates': 16 found, 6 kept",
   "jobstreet failed for 'pilates': HTTPError: 403 Client Error: Forbidden for url: https://sg.jobstreet.com/api/jobsearch/v5/search?siteKey=SG-Main&keywords=pilates&where=Singapore&page=1&pageSize",
   "careers_gov 'pilates': 0 found, 0 kept",
   "indeed failed for 'pilates': HTTPError: 403 Client Error: Forbidden for url: https://sg.indeed.com/jobs?q=pilates&l=Singapore&start=0"
