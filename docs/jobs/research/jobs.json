@@ -1,5 +1,26 @@
 [
  {
+  "id": "mcf-80248a5a190636fd0928c39eb6d1c588",
+  "source": "MyCareersFuture",
+  "title": "Research Assistant (Centre on Asia Globalisation) (33804)",
+  "company": "NATIONAL UNIVERSITY OF SINGAPORE",
+  "location": "Singapore 21 LOWER KENT RIDGE ROAD  119077",
+  "salary_min": 4000,
+  "salary_max": 8000,
+  "salary_text": "$4,000 - $8,000 / month",
+  "employment_type": "Full Time",
+  "posted_date": "2026-12-23",
+  "closing_date": "",
+  "url": "https://www.mycareersfuture.gov.sg/job/others/research-assistant-national-university-singapore-80248a5a190636fd0928c39eb6d1c588",
+  "description": "",
+  "matched_keywords": [
+   "research assistant"
+  ],
+  "first_seen": "2026-12-23",
+  "is_new": true,
+  "category": "research"
+ },
+ {
   "id": "mcf-a502b92395b5376387d60b9336bb3a01",
   "source": "MyCareersFuture",
   "title": "Research Assistant, School of Computing",

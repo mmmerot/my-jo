@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23 10:27 SGT",
+ "generated_at": "2026-12-23 11:04 SGT",
  "categories": [
   {
    "slug": "teaching-no-qualification-needed",
@@ -20,10 +20,16 @@
    "new": 3
   },
   {
+   "slug": "pilates-instructor",
+   "name": "Pilates Instructor",
+   "count": 6,
+   "new": 6
+  },
+  {
    "slug": "research",
    "name": "Research",
-   "count": 77,
-   "new": 6
+   "count": 78,
+   "new": 7
   },
   {
    "slug": "sociology",
@@ -73,7 +79,7 @@
   "jobstreet failed for 'survey data analyst': HTTPError: 403 Client Error: Forbidden for url: https://sg.jobstreet.com/api/jobsearch/v5/search?siteKey=SG-Main&keywords=survey+data+analyst&where=Singapore&pag",
   "careers_gov 'survey data analyst': 0 found, 0 kept",
   "indeed failed for 'survey data analyst': HTTPError: 403 Client Error: Forbidden for url: https://sg.indeed.com/jobs?q=survey+data+analyst&l=Singapore&start=0",
-  "mycareersfuture 'research assistant': 82 found, 57 kept",
+  "mycareersfuture 'research assistant': 83 found, 58 kept",
   "jobstreet failed for 'research assistant': HTTPError: 403 Client Error: Forbidden for url: https://sg.jobstreet.com/api/jobsearch/v5/search?siteKey=SG-Main&keywords=research+assistant&where=Singapore&page",
   "careers_gov 'research assistant': 0 found, 0 kept",
   "indeed failed for 'research assistant': HTTPError: 403 Client Error: Forbidden for url: https://sg.indeed.com/jobs?q=research+assistant&l=Singapore&start=0",
@@ -108,6 +114,10 @@
   "mycareersfuture 'stage production': 1 found, 1 kept",
   "jobstreet failed for 'stage production': HTTPError: 403 Client Error: Forbidden for url: https://sg.jobstreet.com/api/jobsearch/v5/search?siteKey=SG-Main&keywords=stage+production&where=Singapore&page=1",
   "careers_gov 'stage production': 0 found, 0 kept",
-  "indeed failed for 'stage production': HTTPError: 403 Client Error: Forbidden for url: https://sg.indeed.com/jobs?q=stage+production&l=Singapore&start=0"
+  "indeed failed for 'stage production': HTTPError: 403 Client Error: Forbidden for url: https://sg.indeed.com/jobs?q=stage+production&l=Singapore&start=0",
+  "mycareersfuture 'pilates': 15 found, 6 kept",
+  "jobstreet failed for 'pilates': HTTPError: 403 Client Error: Forbidden for url: https://sg.jobstreet.com/api/jobsearch/v5/search?siteKey=SG-Main&keywords=pilates&where=Singapore&page=1&pageSize",
+  "careers_gov 'pilates': 0 found, 0 kept",
+  "indeed failed for 'pilates': HTTPError: 403 Client Error: Forbidden for url: https://sg.indeed.com/jobs?q=pilates&l=Singapore&start=0"
  ]
 }

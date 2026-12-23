@@ -54,5 +54,11 @@
     "terms": [
       "stage production"
     ]
+  },
+  "pilates-instructor": {
+    "name": "Pilates Instructor",
+    "terms": [
+      "pilates"
+    ]
   }
 }
