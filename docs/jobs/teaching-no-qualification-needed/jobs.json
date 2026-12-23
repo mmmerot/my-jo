@@ -1,5 +1,47 @@
 [
  {
+  "id": "mcf-38070a83a08c40f7aaf1593a8427a3b9",
+  "source": "MyCareersFuture",
+  "title": "Learning Support Educator",
+  "company": "MY WORLD PRESCHOOL LTD.",
+  "location": "Singapore ",
+  "salary_min": 4000,
+  "salary_max": 6000,
+  "salary_text": "$4,000 - $6,000 / month",
+  "employment_type": "Full Time",
+  "posted_date": "2026-12-22",
+  "closing_date": "",
+  "url": "https://www.mycareersfuture.gov.sg/job/education-training/learning-support-educator-world-preschool-38070a83a08c40f7aaf1593a8427a3b9",
+  "description": "",
+  "matched_keywords": [
+   "tutor"
+  ],
+  "first_seen": "2026-12-23",
+  "is_new": true,
+  "category": "teaching-no-qualification-needed"
+ },
+ {
+  "id": "mcf-3a31aaae710e6c2219ba78a40d64fef8",
+  "source": "MyCareersFuture",
+  "title": "Full Time Tuition Teacher (Primary or Secondary) – English, Maths or Science",
+  "company": "FIRST KONNECTION PTE. LTD.",
+  "location": "Singapore ",
+  "salary_min": 3500,
+  "salary_max": 6000,
+  "salary_text": "$3,500 - $6,000 / month",
+  "employment_type": "Full Time",
+  "posted_date": "2026-12-22",
+  "closing_date": "",
+  "url": "https://www.mycareersfuture.gov.sg/job/education-training/full-time-tuition-teacher-%E2%80%93-english-maths-science-first-konnection-3a31aaae710e6c2219ba78a40d64fef8",
+  "description": "",
+  "matched_keywords": [
+   "tutor"
+  ],
+  "first_seen": "2026-12-23",
+  "is_new": true,
+  "category": "teaching-no-qualification-needed"
+ },
+ {
   "id": "mcf-83dfba564a66a242a451478c1e13a1e9",
   "source": "MyCareersFuture",
   "title": "Full Time English and/or Maths Tuition Private Tutor (Pri, Sec)",
@@ -222,27 +264,6 @@
   "posted_date": "2026-12-15",
   "closing_date": "",
   "url": "https://www.mycareersfuture.gov.sg/job/professional-services/full-time-igcseprimary-english-tutor-quintessential-education-centre-ccd9c94ed48fc1f9883017d68813e53f",
-  "description": "",
-  "matched_keywords": [
-   "tutor"
-  ],
-  "first_seen": "2026-12-16",
-  "is_new": false,
-  "category": "teaching-no-qualification-needed"
- },
- {
-  "id": "mcf-2fddcb81f5065710c6da10b91ad33a98",
-  "source": "MyCareersFuture",
-  "title": "Full Time Tuition Teacher (Primary or Secondary) – English, Maths or Science",
-  "company": "FIRST KONNECTION PTE. LTD.",
-  "location": "Singapore ",
-  "salary_min": 3500,
-  "salary_max": 6000,
-  "salary_text": "$3,500 - $6,000 / month",
-  "employment_type": "Full Time",
-  "posted_date": "2026-12-15",
-  "closing_date": "",
-  "url": "https://www.mycareersfuture.gov.sg/job/education-training/full-time-tuition-teacher-%E2%80%93-english-maths-science-first-konnection-2fddcb81f5065710c6da10b91ad33a98",
   "description": "",
   "matched_keywords": [
    "tutor"
@@ -645,111 +666,6 @@
   "description": "",
   "matched_keywords": [
    "corporate trainer"
-  ],
-  "first_seen": "2026-12-14",
-  "is_new": false,
-  "category": "teaching-no-qualification-needed"
- },
- {
-  "id": "mcf-530b322a5dae90da679443c21e2b965f",
-  "source": "MyCareersFuture",
-  "title": "Spanish language tutor",
-  "company": "FRENCH LANGUAGE STUDIO PTE. LTD.",
-  "location": "Singapore 81 EAST COAST ROAD  428785",
-  "salary_min": 3000,
-  "salary_max": 5000,
-  "salary_text": "$3,000 - $5,000 / month",
-  "employment_type": "Part Time",
-  "posted_date": "2026-11-30",
-  "closing_date": "",
-  "url": "https://www.mycareersfuture.gov.sg/job/education-training/spanish-language-tutor-french-language-studio-530b322a5dae90da679443c21e2b965f",
-  "description": "",
-  "matched_keywords": [
-   "tutor"
-  ],
-  "first_seen": "2026-12-14",
-  "is_new": false,
-  "category": "teaching-no-qualification-needed"
- },
- {
-  "id": "mcf-dfc673f1b4f7ce41ed126f7c83a702f8",
-  "source": "MyCareersFuture",
-  "title": "tutor",
-  "company": "FREDDA EDUCATION PTE. LTD.",
-  "location": "Singapore ",
-  "salary_min": 1000,
-  "salary_max": 5000,
-  "salary_text": "$1,000 - $5,000 / month",
-  "employment_type": "Part Time",
-  "posted_date": "2026-11-26",
-  "closing_date": "",
-  "url": "https://www.mycareersfuture.gov.sg/job/education-training/tutor-fredda-education-dfc673f1b4f7ce41ed126f7c83a702f8",
-  "description": "",
-  "matched_keywords": [
-   "tutor"
-  ],
-  "first_seen": "2026-12-14",
-  "is_new": false,
-  "category": "teaching-no-qualification-needed"
- },
- {
-  "id": "mcf-838e72c7bbe8d283bf7a94a15f2bc51c",
-  "source": "MyCareersFuture",
-  "title": "One to One/ Group Tutors (Part Time and Full Time)",
-  "company": "WE CARE TUITION AGENCY",
-  "location": "Singapore ",
-  "salary_min": 5000,
-  "salary_max": 10000,
-  "salary_text": "$5,000 - $10,000 / month",
-  "employment_type": "Part Time",
-  "posted_date": "2026-11-25",
-  "closing_date": "",
-  "url": "https://www.mycareersfuture.gov.sg/job/education-training/one-one-group-tutors-care-tuition-agency-838e72c7bbe8d283bf7a94a15f2bc51c",
-  "description": "",
-  "matched_keywords": [
-   "tutor"
-  ],
-  "first_seen": "2026-12-14",
-  "is_new": false,
-  "category": "teaching-no-qualification-needed"
- },
- {
-  "id": "mcf-c4320c6c5d1994b14d2552f40d52127d",
-  "source": "MyCareersFuture",
-  "title": "PRIVATE TUTORS For Homes and Centres All Over Singapore",
-  "company": "WE CARE TUITION AGENCY",
-  "location": "Singapore ",
-  "salary_min": 5000,
-  "salary_max": 10000,
-  "salary_text": "$5,000 - $10,000 / month",
-  "employment_type": "Part Time",
-  "posted_date": "2026-11-25",
-  "closing_date": "",
-  "url": "https://www.mycareersfuture.gov.sg/job/education-training/tutors-homes-centres-singapore-care-tuition-agency-c4320c6c5d1994b14d2552f40d52127d",
-  "description": "",
-  "matched_keywords": [
-   "tutor"
-  ],
-  "first_seen": "2026-12-14",
-  "is_new": false,
-  "category": "teaching-no-qualification-needed"
- },
- {
-  "id": "mcf-d6a1ecc962c3a37582cf8e8d5aa86d46",
-  "source": "MyCareersFuture",
-  "title": "Chemistry Olympiad Trainers Needed For Schools",
-  "company": "WE CARE TUITION AGENCY",
-  "location": "Singapore ",
-  "salary_min": 5000,
-  "salary_max": 8000,
-  "salary_text": "$5,000 - $8,000 / month",
-  "employment_type": "Part Time",
-  "posted_date": "2026-11-25",
-  "closing_date": "",
-  "url": "https://www.mycareersfuture.gov.sg/job/education-training/chemistry-olympiad-trainers-needed-schools-care-tuition-agency-d6a1ecc962c3a37582cf8e8d5aa86d46",
-  "description": "",
-  "matched_keywords": [
-   "tutor"
   ],
   "first_seen": "2026-12-14",
   "is_new": false,

@@ -1,5 +1,68 @@
 [
  {
+  "id": "mcf-1be8aa92f50f40c5ad6949f46aa092e5",
+  "source": "MyCareersFuture",
+  "title": "Data Analyst, Market Development",
+  "company": "MS FIRST CAPITAL INSURANCE LIMITED",
+  "location": "Singapore 6 RAFFLES QUAY  048580",
+  "salary_min": 4000,
+  "salary_max": 6500,
+  "salary_text": "$4,000 - $6,500 / month",
+  "employment_type": "Permanent, Full Time",
+  "posted_date": "2026-12-22",
+  "closing_date": "",
+  "url": "https://www.mycareersfuture.gov.sg/job/banking-finance/data-analyst-market-development-ms-first-capital-insurance-1be8aa92f50f40c5ad6949f46aa092e5",
+  "description": "",
+  "matched_keywords": [
+   "data analyst"
+  ],
+  "first_seen": "2026-12-23",
+  "is_new": true,
+  "category": "data-analytics"
+ },
+ {
+  "id": "mcf-62a91e58f46d53e365138f253a30089c",
+  "source": "MyCareersFuture",
+  "title": "Gen AI Analyst (Banking | Data Analyst | Up to 7.5k)",
+  "company": "ADECCO PERSONNEL PTE LTD",
+  "location": "Singapore 1 SCOTTS ROAD SHAW CENTRE 228208",
+  "salary_min": 4000,
+  "salary_max": 7500,
+  "salary_text": "$4,000 - $7,500 / month",
+  "employment_type": "Contract",
+  "posted_date": "2026-12-22",
+  "closing_date": "",
+  "url": "https://www.mycareersfuture.gov.sg/job/banking-finance/gen-ai-analyst-adecco-personnel-62a91e58f46d53e365138f253a30089c",
+  "description": "",
+  "matched_keywords": [
+   "data analyst"
+  ],
+  "first_seen": "2026-12-23",
+  "is_new": true,
+  "category": "data-analytics"
+ },
+ {
+  "id": "mcf-c4403fc5008d248f7d1196a12f8f779d",
+  "source": "MyCareersFuture",
+  "title": "Data Analyst (Contract)",
+  "company": "PERSOL SINGAPORE PTE. LTD.",
+  "location": "Singapore 50 RAFFLES PLACE SINGAPORE LAND TOWER 048623",
+  "salary_min": 5000,
+  "salary_max": 6000,
+  "salary_text": "$5,000 - $6,000 / month",
+  "employment_type": "Contract",
+  "posted_date": "2026-12-22",
+  "closing_date": "",
+  "url": "https://www.mycareersfuture.gov.sg/job/information-technology/data-analyst-persol-singapore-c4403fc5008d248f7d1196a12f8f779d",
+  "description": "",
+  "matched_keywords": [
+   "data analyst"
+  ],
+  "first_seen": "2026-12-23",
+  "is_new": true,
+  "category": "data-analytics"
+ },
+ {
   "id": "mcf-9f0db7bc33f3e370741a22547b68c51c",
   "source": "MyCareersFuture",
   "title": "Data Analyst (6 Months Fixed Term Contract)",
@@ -17,7 +80,7 @@
    "data analyst"
   ],
   "first_seen": "2026-12-22",
-  "is_new": true,
+  "is_new": false,
   "category": "data-analytics"
  },
  {
@@ -38,7 +101,7 @@
    "data analyst"
   ],
   "first_seen": "2026-12-22",
-  "is_new": true,
+  "is_new": false,
   "category": "data-analytics"
  },
  {
