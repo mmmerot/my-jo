@@ -1,5 +1,26 @@
 [
  {
+  "id": "mcf-28246d4e3ea6c19622dad053edcb026f",
+  "source": "MyCareersFuture",
+  "title": "Corporate Trainer (Soft Skills)",
+  "company": "BEACON CONSULTING PTE LTD",
+  "location": "Singapore 171 CHIN SWEE ROAD CES CENTRE 169877",
+  "salary_min": 3500,
+  "salary_max": 5000,
+  "salary_text": "$3,500 - $5,000 / month",
+  "employment_type": "Permanent",
+  "posted_date": "2026-12-23",
+  "closing_date": "",
+  "url": "https://www.mycareersfuture.gov.sg/job/consulting/corporate-trainer-beacon-consulting-28246d4e3ea6c19622dad053edcb026f",
+  "description": "",
+  "matched_keywords": [
+   "corporate trainer"
+  ],
+  "first_seen": "2026-12-24",
+  "is_new": true,
+  "category": "teaching-no-qualification-needed"
+ },
+ {
   "id": "mcf-fca8f6c359517564d79b55036c3b5786",
   "source": "MyCareersFuture",
   "title": "Tutor",
@@ -17,7 +38,7 @@
    "tutor"
   ],
   "first_seen": "2026-12-23",
-  "is_new": true,
+  "is_new": false,
   "category": "teaching-no-qualification-needed"
  },
  {
@@ -38,7 +59,7 @@
    "tutor"
   ],
   "first_seen": "2026-12-23",
-  "is_new": true,
+  "is_new": false,
   "category": "teaching-no-qualification-needed"
  },
  {
@@ -59,7 +80,7 @@
    "tutor"
   ],
   "first_seen": "2026-12-23",
-  "is_new": true,
+  "is_new": false,
   "category": "teaching-no-qualification-needed"
  },
  {
@@ -222,27 +243,6 @@
   "posted_date": "2026-12-16",
   "closing_date": "",
   "url": "https://www.mycareersfuture.gov.sg/job/social-services/learning-support-trainer-mindsg-46c3a2b8d5fa59510e67134a36a84b79",
-  "description": "",
-  "matched_keywords": [
-   "tutor"
-  ],
-  "first_seen": "2026-12-16",
-  "is_new": false,
-  "category": "teaching-no-qualification-needed"
- },
- {
-  "id": "mcf-2522ae8764bf29fb00b985ef4836ca13",
-  "source": "MyCareersFuture",
-  "title": "English Tutors (Enrichment centres)",
-  "company": "SEARCH AVENUE PRIVATE LIMITED",
-  "location": "Singapore ",
-  "salary_min": 3500,
-  "salary_max": 6000,
-  "salary_text": "$3,500 - $6,000 / month",
-  "employment_type": "Full Time",
-  "posted_date": "2026-12-16",
-  "closing_date": "",
-  "url": "https://www.mycareersfuture.gov.sg/job/education-training/english-tutors-search-avenue-2522ae8764bf29fb00b985ef4836ca13",
   "description": "",
   "matched_keywords": [
    "tutor"

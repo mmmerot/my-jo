@@ -17,7 +17,7 @@
    "data analyst"
   ],
   "first_seen": "2026-12-23",
-  "is_new": true,
+  "is_new": false,
   "category": "data-analytics"
  },
  {
@@ -38,7 +38,7 @@
    "data analyst"
   ],
   "first_seen": "2026-12-23",
-  "is_new": true,
+  "is_new": false,
   "category": "data-analytics"
  },
  {
@@ -59,7 +59,7 @@
    "data analyst"
   ],
   "first_seen": "2026-12-23",
-  "is_new": true,
+  "is_new": false,
   "category": "data-analytics"
  },
  {
@@ -453,27 +453,6 @@
   "posted_date": "2026-12-09",
   "closing_date": "",
   "url": "https://www.mycareersfuture.gov.sg/job/engineering/data-analyst-us-mnc-hr-factors-personnel-c5c43351d75d515b85a045f67367ed89",
-  "description": "",
-  "matched_keywords": [
-   "data analyst"
-  ],
-  "first_seen": "2026-12-14",
-  "is_new": false,
-  "category": "data-analytics"
- },
- {
-  "id": "mcf-3f0c20da0b26678119f5b1fe3f5d3484",
-  "source": "MyCareersFuture",
-  "title": "SMB Quality Telemetry and Product Data Analytics",
-  "company": "HP R&D SINGAPORE PTE. LTD.",
-  "location": "Singapore 1 DEPOT CLOSE  109841",
-  "salary_min": 10380,
-  "salary_max": 20760,
-  "salary_text": "$10,380 - $20,760 / month",
-  "employment_type": "Permanent, Full Time",
-  "posted_date": "2026-12-09",
-  "closing_date": "",
-  "url": "https://www.mycareersfuture.gov.sg/job/engineering/smb-quality-telemetry-product-data-analytics-hp-rd-singapore-3f0c20da0b26678119f5b1fe3f5d3484",
   "description": "",
   "matched_keywords": [
    "data analyst"
@@ -1125,27 +1104,6 @@
   "posted_date": "2026-11-24",
   "closing_date": "",
   "url": "https://www.mycareersfuture.gov.sg/job/others/global-trade-data-analyst-agilent-technologies-singapore-3805e6fd6b2ddfd7524d3af7c2dd7862",
-  "description": "",
-  "matched_keywords": [
-   "data analyst"
-  ],
-  "first_seen": "2026-12-14",
-  "is_new": false,
-  "category": "data-analytics"
- },
- {
-  "id": "mcf-714311dcee634138953fa9d6b949c37e",
-  "source": "MyCareersFuture",
-  "title": "Business Data Analyst",
-  "company": "GECO ASIA PTE. LTD.",
-  "location": "Singapore ",
-  "salary_min": 10000,
-  "salary_max": 15000,
-  "salary_text": "$10,000 - $15,000 / month",
-  "employment_type": "Contract, Permanent",
-  "posted_date": "2026-11-23",
-  "closing_date": "",
-  "url": "https://www.mycareersfuture.gov.sg/job/information-technology/business-data-analyst-geco-asia-714311dcee634138953fa9d6b949c37e",
   "description": "",
   "matched_keywords": [
    "data analyst"
