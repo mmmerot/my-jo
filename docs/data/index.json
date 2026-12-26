@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25 11:00 SGT",
+ "generated_at": "2026-12-26 10:55 SGT",
  "categories": [
   {
    "slug": "teaching-no-qualification-needed",
@@ -16,8 +16,8 @@
   {
    "slug": "data-analytics",
    "name": "Data Analytics",
-   "count": 55,
-   "new": 4
+   "count": 53,
+   "new": 0
   },
   {
    "slug": "pilates-instructor",
@@ -28,7 +28,7 @@
   {
    "slug": "research",
    "name": "Research",
-   "count": 75,
+   "count": 68,
    "new": 0
   },
   {
@@ -71,7 +71,7 @@
   "jobstreet failed for 'corporate trainer': HTTPError: 403 Client Error: Forbidden for url: https://sg.jobstreet.com/api/jobsearch/v5/search?siteKey=SG-Main&keywords=corporate+trainer&where=Singapore&page=",
   "careers_gov 'corporate trainer': 0 found, 0 kept",
   "indeed failed for 'corporate trainer': HTTPError: 403 Client Error: Forbidden for url: https://sg.indeed.com/jobs?q=corporate+trainer&l=Singapore&start=0",
-  "mycareersfuture 'data analyst': 78 found, 55 kept",
+  "mycareersfuture 'data analyst': 75 found, 53 kept",
   "jobstreet failed for 'data analyst': HTTPError: 403 Client Error: Forbidden for url: https://sg.jobstreet.com/api/jobsearch/v5/search?siteKey=SG-Main&keywords=data+analyst&where=Singapore&page=1&pag",
   "careers_gov 'data analyst': 0 found, 0 kept",
   "indeed failed for 'data analyst': HTTPError: 403 Client Error: Forbidden for url: https://sg.indeed.com/jobs?q=data+analyst&l=Singapore&start=0",
@@ -79,11 +79,11 @@
   "jobstreet failed for 'survey data analyst': HTTPError: 403 Client Error: Forbidden for url: https://sg.jobstreet.com/api/jobsearch/v5/search?siteKey=SG-Main&keywords=survey+data+analyst&where=Singapore&pag",
   "careers_gov 'survey data analyst': 0 found, 0 kept",
   "indeed failed for 'survey data analyst': HTTPError: 403 Client Error: Forbidden for url: https://sg.indeed.com/jobs?q=survey+data+analyst&l=Singapore&start=0",
-  "mycareersfuture 'research assistant': 79 found, 53 kept",
+  "mycareersfuture 'research assistant': 70 found, 47 kept",
   "jobstreet failed for 'research assistant': HTTPError: 403 Client Error: Forbidden for url: https://sg.jobstreet.com/api/jobsearch/v5/search?siteKey=SG-Main&keywords=research+assistant&where=Singapore&page",
   "careers_gov 'research assistant': 0 found, 0 kept",
   "indeed failed for 'research assistant': HTTPError: 403 Client Error: Forbidden for url: https://sg.indeed.com/jobs?q=research+assistant&l=Singapore&start=0",
-  "mycareersfuture 'research analyst': 30 found, 22 kept",
+  "mycareersfuture 'research analyst': 27 found, 21 kept",
   "jobstreet failed for 'research analyst': HTTPError: 403 Client Error: Forbidden for url: https://sg.jobstreet.com/api/jobsearch/v5/search?siteKey=SG-Main&keywords=research+analyst&where=Singapore&page=1",
   "careers_gov 'research analyst': 0 found, 0 kept",
   "indeed failed for 'research analyst': HTTPError: 403 Client Error: Forbidden for url: https://sg.indeed.com/jobs?q=research+analyst&l=Singapore&start=0",
@@ -115,7 +115,7 @@
   "jobstreet failed for 'stage production': HTTPError: 403 Client Error: Forbidden for url: https://sg.jobstreet.com/api/jobsearch/v5/search?siteKey=SG-Main&keywords=stage+production&where=Singapore&page=1",
   "careers_gov 'stage production': 0 found, 0 kept",
   "indeed failed for 'stage production': HTTPError: 403 Client Error: Forbidden for url: https://sg.indeed.com/jobs?q=stage+production&l=Singapore&start=0",
-  "mycareersfuture 'pilates': 16 found, 6 kept",
+  "mycareersfuture 'pilates': 17 found, 6 kept",
   "jobstreet failed for 'pilates': HTTPError: 403 Client Error: Forbidden for url: https://sg.jobstreet.com/api/jobsearch/v5/search?siteKey=SG-Main&keywords=pilates&where=Singapore&page=1&pageSize",
   "careers_gov 'pilates': 0 found, 0 kept",
   "indeed failed for 'pilates': HTTPError: 403 Client Error: Forbidden for url: https://sg.indeed.com/jobs?q=pilates&l=Singapore&start=0"

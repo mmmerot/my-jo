@@ -17,7 +17,7 @@
    "data analyst"
   ],
   "first_seen": "2026-12-25",
-  "is_new": true,
+  "is_new": false,
   "category": "data-analytics"
  },
  {
@@ -38,7 +38,7 @@
    "data analyst"
   ],
   "first_seen": "2026-12-25",
-  "is_new": true,
+  "is_new": false,
   "category": "data-analytics"
  },
  {
@@ -59,7 +59,7 @@
    "data analyst"
   ],
   "first_seen": "2026-12-25",
-  "is_new": true,
+  "is_new": false,
   "category": "data-analytics"
  },
  {
@@ -80,7 +80,7 @@
    "data analyst"
   ],
   "first_seen": "2026-12-25",
-  "is_new": true,
+  "is_new": false,
   "category": "data-analytics"
  },
  {
@@ -348,27 +348,6 @@
   "posted_date": "2026-12-12",
   "closing_date": "",
   "url": "https://www.mycareersfuture.gov.sg/job/manufacturing/data-analyst-production-linemanufacturing-vtal-recruitpedia-dff13db1b76e3ea8b90f06b78a8039fd",
-  "description": "",
-  "matched_keywords": [
-   "data analyst"
-  ],
-  "first_seen": "2026-12-14",
-  "is_new": false,
-  "category": "data-analytics"
- },
- {
-  "id": "mcf-9273cd1f0f3d13613d0d7f801be127c3",
-  "source": "MyCareersFuture",
-  "title": "APAC Data and Analytics Specialist – Digital Intelligence",
-  "company": "UPS ASIA GROUP PTE. LTD.",
-  "location": "Singapore 22 CHANGI SOUTH AVENUE 2 UPS HOUSE 486064",
-  "salary_min": 4000,
-  "salary_max": 6000,
-  "salary_text": "$4,000 - $6,000 / month",
-  "employment_type": "Permanent, Full Time",
-  "posted_date": "2026-12-11",
-  "closing_date": "",
-  "url": "https://www.mycareersfuture.gov.sg/job/logistics/apac-data-analytics-specialist-%E2%80%93-digital-intelligence-ups-asia-group-9273cd1f0f3d13613d0d7f801be127c3",
   "description": "",
   "matched_keywords": [
    "data analyst"
@@ -1125,27 +1104,6 @@
   "posted_date": "2026-11-26",
   "closing_date": "",
   "url": "https://www.mycareersfuture.gov.sg/job/information-technology/data-analyst-dadaconsultants-be145faef130c9c8fdd3086694f8f65f",
-  "description": "",
-  "matched_keywords": [
-   "data analyst"
-  ],
-  "first_seen": "2026-12-14",
-  "is_new": false,
-  "category": "data-analytics"
- },
- {
-  "id": "mcf-12e7b42a120d0c521f78adfd13056302",
-  "source": "MyCareersFuture",
-  "title": "Data Analyst – Freight Marketplace & Risk",
-  "company": "DADACONSULTANTS PTE. LTD.",
-  "location": "Singapore 3 PICKERING STREET NANKIN ROW 048660",
-  "salary_min": 6000,
-  "salary_max": 8000,
-  "salary_text": "$6,000 - $8,000 / month",
-  "employment_type": "Permanent, Full Time",
-  "posted_date": "2026-11-25",
-  "closing_date": "",
-  "url": "https://www.mycareersfuture.gov.sg/job/engineering/data-analyst-%E2%80%93-freight-marketplace-risk-dadaconsultants-12e7b42a120d0c521f78adfd13056302",
   "description": "",
   "matched_keywords": [
    "data analyst"
