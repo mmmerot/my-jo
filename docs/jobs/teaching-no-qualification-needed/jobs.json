@@ -1,5 +1,47 @@
 [
  {
+  "id": "mcf-42d3be05acf1f1a44fbd857edcee7581",
+  "source": "MyCareersFuture",
+  "title": "Math Tutor (Junior College)",
+  "company": "ACHIEVERS DREAM LEARNING CENTRE PTE. LTD.",
+  "location": "Singapore 6A CHEONG CHIN NAM ROAD 599731",
+  "salary_min": 3000,
+  "salary_max": 5000,
+  "salary_text": "$3,000 - $5,000 / month",
+  "employment_type": "Contract, Part Time, Permanent, Full Time",
+  "posted_date": "2026-12-26",
+  "closing_date": "",
+  "url": "https://www.mycareersfuture.gov.sg/job/education-training/math-tutor-achievers-dream-learning-centre-42d3be05acf1f1a44fbd857edcee7581",
+  "description": "",
+  "matched_keywords": [
+   "tutor"
+  ],
+  "first_seen": "2026-12-27",
+  "is_new": true,
+  "category": "teaching-no-qualification-needed"
+ },
+ {
+  "id": "mcf-be4aa07f37e5036f83ad979590a9cdf1",
+  "source": "MyCareersFuture",
+  "title": "Chemistry Tutor (Junior College)",
+  "company": "ACHIEVERS DREAM LEARNING CENTRE PTE. LTD.",
+  "location": "Singapore 9 JALAN BINGKA MAYFAIR PARK 588905",
+  "salary_min": 3800,
+  "salary_max": 6500,
+  "salary_text": "$3,800 - $6,500 / month",
+  "employment_type": "Contract, Part Time, Permanent, Full Time",
+  "posted_date": "2026-12-26",
+  "closing_date": "",
+  "url": "https://www.mycareersfuture.gov.sg/job/education-training/chemistry-tutor-achievers-dream-learning-centre-be4aa07f37e5036f83ad979590a9cdf1",
+  "description": "",
+  "matched_keywords": [
+   "tutor"
+  ],
+  "first_seen": "2026-12-27",
+  "is_new": true,
+  "category": "teaching-no-qualification-needed"
+ },
+ {
   "id": "mcf-2522ae8764bf29fb00b985ef4836ca13",
   "source": "MyCareersFuture",
   "title": "English Tutors (Enrichment centres)",
@@ -600,48 +642,6 @@
   "posted_date": "2026-12-04",
   "closing_date": "",
   "url": "https://www.mycareersfuture.gov.sg/job/education-training/mathematics-tutor-sirius-learning-centre-a3a7a4c3c1daf74e817111ab113e631e",
-  "description": "",
-  "matched_keywords": [
-   "tutor"
-  ],
-  "first_seen": "2026-12-14",
-  "is_new": false,
-  "category": "teaching-no-qualification-needed"
- },
- {
-  "id": "mcf-c4beec11f592edb801eef3a1fc2c4017",
-  "source": "MyCareersFuture",
-  "title": "Math Tutor (Junior College)",
-  "company": "ACHIEVERS DREAM LEARNING CENTRE PTE. LTD.",
-  "location": "Singapore 6A CHEONG CHIN NAM ROAD 599731",
-  "salary_min": 3000,
-  "salary_max": 5000,
-  "salary_text": "$3,000 - $5,000 / month",
-  "employment_type": "Contract, Part Time, Permanent, Full Time",
-  "posted_date": "2026-12-04",
-  "closing_date": "",
-  "url": "https://www.mycareersfuture.gov.sg/job/education-training/math-tutor-achievers-dream-learning-centre-c4beec11f592edb801eef3a1fc2c4017",
-  "description": "",
-  "matched_keywords": [
-   "tutor"
-  ],
-  "first_seen": "2026-12-14",
-  "is_new": false,
-  "category": "teaching-no-qualification-needed"
- },
- {
-  "id": "mcf-86a4f67796b8ebcbc3769a0fbe86b323",
-  "source": "MyCareersFuture",
-  "title": "Chemistry Tutor (Junior College)",
-  "company": "ACHIEVERS DREAM LEARNING CENTRE PTE. LTD.",
-  "location": "Singapore 9 JALAN BINGKA MAYFAIR PARK 588905",
-  "salary_min": 3800,
-  "salary_max": 6500,
-  "salary_text": "$3,800 - $6,500 / month",
-  "employment_type": "Contract, Part Time, Permanent, Full Time",
-  "posted_date": "2026-12-04",
-  "closing_date": "",
-  "url": "https://www.mycareersfuture.gov.sg/job/education-training/chemistry-tutor-achievers-dream-learning-centre-86a4f67796b8ebcbc3769a0fbe86b323",
   "description": "",
   "matched_keywords": [
    "tutor"
