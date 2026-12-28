@@ -964,47 +964,5 @@
   "first_seen": "2026-12-14",
   "is_new": false,
   "category": "data-analytics"
- },
- {
-  "id": "mcf-59b3c4181b9b9aca639a8884390ac378",
-  "source": "MyCareersFuture",
-  "title": "Data Analyst",
-  "company": "CONSTRUCTOR TECHNOLOGY PTE. LTD.",
-  "location": "Singapore 8 TEMASEK BOULEVARD SUNTEC TOWER THREE 038988",
-  "salary_min": 5000,
-  "salary_max": 8000,
-  "salary_text": "$5,000 - $8,000 / month",
-  "employment_type": "Permanent, Full Time",
-  "posted_date": "2026-11-27",
-  "closing_date": "",
-  "url": "https://www.mycareersfuture.gov.sg/job/information-technology/data-analyst-constructor-technology-59b3c4181b9b9aca639a8884390ac378",
-  "description": "",
-  "matched_keywords": [
-   "data analyst"
-  ],
-  "first_seen": "2026-12-14",
-  "is_new": false,
-  "category": "data-analytics"
- },
- {
-  "id": "mcf-dfff9a157e495797c4aa5e72d304e38d",
-  "source": "MyCareersFuture",
-  "title": "Data Analyst (Manufacturing) - VTAL",
-  "company": "RECRUITPEDIA PTE. LTD.",
-  "location": "Singapore ",
-  "salary_min": 6000,
-  "salary_max": 8000,
-  "salary_text": "$6,000 - $8,000 / month",
-  "employment_type": "Permanent, Full Time",
-  "posted_date": "2026-11-27",
-  "closing_date": "",
-  "url": "https://www.mycareersfuture.gov.sg/job/manufacturing/data-analyst-vtal-recruitpedia-dfff9a157e495797c4aa5e72d304e38d",
-  "description": "",
-  "matched_keywords": [
-   "data analyst"
-  ],
-  "first_seen": "2026-12-14",
-  "is_new": false,
-  "category": "data-analytics"
  }
 ]
