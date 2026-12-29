@@ -1,5 +1,47 @@
 [
  {
+  "id": "mcf-ddbd56dd2c3e52d19dde7daa47469c10",
+  "source": "MyCareersFuture",
+  "title": "Lower Secondary Humanities Teacher",
+  "company": "ONE WORLD INTERNATIONAL SCHOOL PTE. LTD.",
+  "location": "Singapore 21 JURONG WEST STREET 81  649075",
+  "salary_min": 5000,
+  "salary_max": 5500,
+  "salary_text": "$5,000 - $5,500 / month",
+  "employment_type": "Contract, Full Time",
+  "posted_date": "2026-12-28",
+  "closing_date": "",
+  "url": "https://www.mycareersfuture.gov.sg/job/education-training/lower-secondary-humanities-teacher-one-world-international-school-ddbd56dd2c3e52d19dde7daa47469c10",
+  "description": "",
+  "matched_keywords": [
+   "humanities teacher"
+  ],
+  "first_seen": "2026-12-29",
+  "is_new": true,
+  "category": "teaching-no-qualification-needed"
+ },
+ {
+  "id": "mcf-4011158eed17132f67d3601d38c835e7",
+  "source": "MyCareersFuture",
+  "title": "IGCSE and IB Humanities (Econ and Business Studies)",
+  "company": "ONE WORLD INTERNATIONAL SCHOOL PTE. LTD.",
+  "location": "Singapore 21 JURONG WEST STREET 81  649075",
+  "salary_min": 4800,
+  "salary_max": 5500,
+  "salary_text": "$4,800 - $5,500 / month",
+  "employment_type": "Full Time",
+  "posted_date": "2026-12-28",
+  "closing_date": "",
+  "url": "https://www.mycareersfuture.gov.sg/job/education-training/igcse-ib-humanities-one-world-international-school-4011158eed17132f67d3601d38c835e7",
+  "description": "",
+  "matched_keywords": [
+   "humanities teacher"
+  ],
+  "first_seen": "2026-12-29",
+  "is_new": true,
+  "category": "teaching-no-qualification-needed"
+ },
+ {
   "id": "mcf-a83713b719c31cb67cba075e877ded1f",
   "source": "MyCareersFuture",
   "title": "PRIVATE TUTOR ( FULL TIME)",
@@ -17,7 +59,7 @@
    "tutor"
   ],
   "first_seen": "2026-12-28",
-  "is_new": true,
+  "is_new": false,
   "category": "teaching-no-qualification-needed"
  },
  {
@@ -558,48 +600,6 @@
   "posted_date": "2026-12-09",
   "closing_date": "",
   "url": "https://www.mycareersfuture.gov.sg/job/education-training/english-tuition-tutors-edusphere-c010b9b57fbdc4e68f1f825651cc8eef",
-  "description": "",
-  "matched_keywords": [
-   "tutor"
-  ],
-  "first_seen": "2026-12-14",
-  "is_new": false,
-  "category": "teaching-no-qualification-needed"
- },
- {
-  "id": "mcf-7305d8c3a71bf2919a0c1227f8652bc5",
-  "source": "MyCareersFuture",
-  "title": "Chinese Language Tutor 小学高级华文老师",
-  "company": "MINDACE ACADEMY PTE. LTD.",
-  "location": "Singapore ",
-  "salary_min": 3500,
-  "salary_max": 6000,
-  "salary_text": "$3,500 - $6,000 / month",
-  "employment_type": "Permanent, Full Time",
-  "posted_date": "2026-12-08",
-  "closing_date": "",
-  "url": "https://www.mycareersfuture.gov.sg/job/education-training/chinese-language-tutor-%E5%B0%8F%E5%AD%A6%E9%AB%98%E7%BA%A7%E5%8D%8E%E6%96%87%E8%80%81%E5%B8%88-mindace-academy-7305d8c3a71bf2919a0c1227f8652bc5",
-  "description": "",
-  "matched_keywords": [
-   "tutor"
-  ],
-  "first_seen": "2026-12-14",
-  "is_new": false,
-  "category": "teaching-no-qualification-needed"
- },
- {
-  "id": "mcf-5b738fdf4027f241241fe968af828548",
-  "source": "MyCareersFuture",
-  "title": "Private Family Tutor/Family assistant",
-  "company": "FIVE STAR RECRUITMENT",
-  "location": "Singapore ",
-  "salary_min": 6000,
-  "salary_max": 10000,
-  "salary_text": "$6,000 - $10,000 / month",
-  "employment_type": "Full Time",
-  "posted_date": "2026-12-08",
-  "closing_date": "",
-  "url": "https://www.mycareersfuture.gov.sg/job/education-training/family-tutorfamily-assistant-five-star-recruitment-5b738fdf4027f241241fe968af828548",
   "description": "",
   "matched_keywords": [
    "tutor"

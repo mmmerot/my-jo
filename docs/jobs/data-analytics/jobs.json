@@ -1,5 +1,47 @@
 [
  {
+  "id": "mcf-d6fee3e09d36dcc0918befa8bf22da25",
+  "source": "MyCareersFuture",
+  "title": "Data Analyst",
+  "company": "INFOCEPTS PTE. LTD.",
+  "location": "Singapore ",
+  "salary_min": 5000,
+  "salary_max": 5500,
+  "salary_text": "$5,000 - $5,500 / month",
+  "employment_type": "Full Time",
+  "posted_date": "2026-12-29",
+  "closing_date": "",
+  "url": "https://www.mycareersfuture.gov.sg/job/information-technology/data-analyst-infocepts-d6fee3e09d36dcc0918befa8bf22da25",
+  "description": "",
+  "matched_keywords": [
+   "data analyst"
+  ],
+  "first_seen": "2026-12-29",
+  "is_new": true,
+  "category": "data-analytics"
+ },
+ {
+  "id": "mcf-736b8e1d852aa38eb3e685839473d867",
+  "source": "MyCareersFuture",
+  "title": "Marketing Data Analyst",
+  "company": "ALLEGIS GROUP SINGAPORE PRIVATE LIMITED",
+  "location": "Singapore ",
+  "salary_min": 8000,
+  "salary_max": 14000,
+  "salary_text": "$8,000 - $14,000 / month",
+  "employment_type": "Contract",
+  "posted_date": "2026-12-29",
+  "closing_date": "",
+  "url": "https://www.mycareersfuture.gov.sg/job/engineering/marketing-data-analyst-allegis-group-singapore-736b8e1d852aa38eb3e685839473d867",
+  "description": "",
+  "matched_keywords": [
+   "data analyst"
+  ],
+  "first_seen": "2026-12-14",
+  "is_new": false,
+  "category": "data-analytics"
+ },
+ {
   "id": "mcf-0030fc9c013bd057f99312e57e515c18",
   "source": "MyCareersFuture",
   "title": "Junior Business Analyst (Data) - Banking, 1-year renewable contract",
@@ -663,27 +705,6 @@
   "posted_date": "2026-12-07",
   "closing_date": "",
   "url": "https://www.mycareersfuture.gov.sg/job/banking-finance/data-analyst-six-financial-information-singapore-98acdbbe1d927ecfa0058c36c20c7004",
-  "description": "",
-  "matched_keywords": [
-   "data analyst"
-  ],
-  "first_seen": "2026-12-14",
-  "is_new": false,
-  "category": "data-analytics"
- },
- {
-  "id": "mcf-e17325ad602a4464055795e04803180a",
-  "source": "MyCareersFuture",
-  "title": "Data Analyst - Banking - Python / SQL (JD#11499)",
-  "company": "SCIENTE INTERNATIONAL PTE. LTD.",
-  "location": "Singapore ",
-  "salary_min": 4500,
-  "salary_max": 5500,
-  "salary_text": "$4,500 - $5,500 / month",
-  "employment_type": "Contract",
-  "posted_date": "2026-12-07",
-  "closing_date": "",
-  "url": "https://www.mycareersfuture.gov.sg/job/information-technology/data-analyst-banking-python-sql-sciente-international-e17325ad602a4464055795e04803180a",
   "description": "",
   "matched_keywords": [
    "data analyst"
