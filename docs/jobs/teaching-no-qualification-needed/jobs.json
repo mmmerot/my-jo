@@ -1,5 +1,26 @@
 [
  {
+  "id": "mcf-aee868ca351288aa2286d1470e78ebff",
+  "source": "MyCareersFuture",
+  "title": "Full Time Tutor",
+  "company": "NANYANG TEACHING CONSULTANTS PRIVATE LIMITED",
+  "location": "Singapore ",
+  "salary_min": 4000,
+  "salary_max": 5000,
+  "salary_text": "$4,000 - $5,000 / month",
+  "employment_type": "Full Time",
+  "posted_date": "2026-12-29",
+  "closing_date": "",
+  "url": "https://www.mycareersfuture.gov.sg/job/education-training/full-time-tutor-nanyang-teaching-consultants-aee868ca351288aa2286d1470e78ebff",
+  "description": "",
+  "matched_keywords": [
+   "tutor"
+  ],
+  "first_seen": "2026-12-30",
+  "is_new": true,
+  "category": "teaching-no-qualification-needed"
+ },
+ {
   "id": "mcf-ddbd56dd2c3e52d19dde7daa47469c10",
   "source": "MyCareersFuture",
   "title": "Lower Secondary Humanities Teacher",
@@ -17,7 +38,7 @@
    "humanities teacher"
   ],
   "first_seen": "2026-12-29",
-  "is_new": true,
+  "is_new": false,
   "category": "teaching-no-qualification-needed"
  },
  {
@@ -38,7 +59,7 @@
    "humanities teacher"
   ],
   "first_seen": "2026-12-29",
-  "is_new": true,
+  "is_new": false,
   "category": "teaching-no-qualification-needed"
  },
  {

@@ -1,1 +1,86 @@
-[]
+[
+ {
+  "id": "mcf-8abee483086133e3a51fce5b9fb8acfb",
+  "source": "MyCareersFuture",
+  "title": "[UT27A] Education Officer (without teaching qualifications) - PGDE Junior College",
+  "company": "Ministry of Education",
+  "location": "Singapore 1 North Buona Vista Drive  138675",
+  "salary_min": 3800,
+  "salary_max": 6950,
+  "salary_text": "$3,800 - $6,950 / month",
+  "employment_type": "Contract, Permanent, Full Time",
+  "posted_date": "2026-12-29",
+  "closing_date": "",
+  "url": "https://www.mycareersfuture.gov.sg/job/education-training/ut27a-education-officer-pgde-junior-college-ministry-education-8abee483086133e3a51fce5b9fb8acfb",
+  "description": "",
+  "matched_keywords": [
+   "no teaching qualifications"
+  ],
+  "first_seen": "2026-12-30",
+  "is_new": true,
+  "category": "teaching-qualification-required"
+ },
+ {
+  "id": "mcf-aa7cf534c429c906db9c96e72e4bf41c",
+  "source": "MyCareersFuture",
+  "title": "[UT27A] Education Officer (without teaching qualifications) - PGDE Secondary",
+  "company": "Ministry of Education",
+  "location": "Singapore 1 North Buona Vista Drive  138675",
+  "salary_min": 3800,
+  "salary_max": 6950,
+  "salary_text": "$3,800 - $6,950 / month",
+  "employment_type": "Contract, Permanent, Full Time",
+  "posted_date": "2026-12-29",
+  "closing_date": "",
+  "url": "https://www.mycareersfuture.gov.sg/job/education-training/ut27a-education-officer-pgde-secondary-ministry-education-aa7cf534c429c906db9c96e72e4bf41c",
+  "description": "",
+  "matched_keywords": [
+   "no teaching qualifications"
+  ],
+  "first_seen": "2026-12-30",
+  "is_new": true,
+  "category": "teaching-qualification-required"
+ },
+ {
+  "id": "mcf-7c16b1b47f9d568830730b65e187a112",
+  "source": "MyCareersFuture",
+  "title": "[UT27A] Education Officer (without teaching qualifications) - PGDE Primary",
+  "company": "Ministry of Education",
+  "location": "Singapore 1 North Buona Vista Drive  138675",
+  "salary_min": 3800,
+  "salary_max": 6950,
+  "salary_text": "$3,800 - $6,950 / month",
+  "employment_type": "Contract, Permanent, Full Time",
+  "posted_date": "2026-12-29",
+  "closing_date": "",
+  "url": "https://www.mycareersfuture.gov.sg/job/education-training/ut27a-education-officer-pgde-primary-ministry-education-7c16b1b47f9d568830730b65e187a112",
+  "description": "",
+  "matched_keywords": [
+   "no teaching qualifications"
+  ],
+  "first_seen": "2026-12-30",
+  "is_new": true,
+  "category": "teaching-qualification-required"
+ },
+ {
+  "id": "mcf-dd7194fb54e3c5a0f722728606b2e9fc",
+  "source": "MyCareersFuture",
+  "title": "[UT27A] Education Officer (without teaching qualifications) – Dip Ed",
+  "company": "Ministry of Education",
+  "location": "Singapore 1 North Buona Vista Drive  138675",
+  "salary_min": 2850,
+  "salary_max": 5700,
+  "salary_text": "$2,850 - $5,700 / month",
+  "employment_type": "Contract, Permanent, Full Time",
+  "posted_date": "2026-12-29",
+  "closing_date": "",
+  "url": "https://www.mycareersfuture.gov.sg/job/education-training/ut27a-education-officer-%E2%80%93-dip-ed-ministry-education-dd7194fb54e3c5a0f722728606b2e9fc",
+  "description": "",
+  "matched_keywords": [
+   "no teaching qualifications"
+  ],
+  "first_seen": "2026-12-30",
+  "is_new": true,
+  "category": "teaching-qualification-required"
+ }
+]
