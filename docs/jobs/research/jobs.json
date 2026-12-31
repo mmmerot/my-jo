@@ -17,7 +17,7 @@
    "research assistant"
   ],
   "first_seen": "2026-12-30",
-  "is_new": true,
+  "is_new": false,
   "category": "research"
  },
  {
@@ -38,7 +38,7 @@
    "research assistant"
   ],
   "first_seen": "2026-12-30",
-  "is_new": true,
+  "is_new": false,
   "category": "research"
  },
  {
@@ -59,7 +59,7 @@
    "research assistant"
   ],
   "first_seen": "2026-12-30",
-  "is_new": true,
+  "is_new": false,
   "category": "research"
  },
  {
@@ -80,7 +80,7 @@
    "research assistant"
   ],
   "first_seen": "2026-12-30",
-  "is_new": true,
+  "is_new": false,
   "category": "research"
  },
  {
@@ -101,7 +101,7 @@
    "research assistant"
   ],
   "first_seen": "2026-12-30",
-  "is_new": true,
+  "is_new": false,
   "category": "research"
  },
  {
@@ -1031,48 +1031,6 @@
   "category": "research"
  },
  {
-  "id": "mcf-6a80cf9c3feb1f41a55f1be294db1231",
-  "source": "MyCareersFuture",
-  "title": "Research Assistant (Heavy Duty Robot Hand R&D)",
-  "company": "NATIONAL UNIVERSITY OF SINGAPORE",
-  "location": "Singapore 21 LOWER KENT RIDGE ROAD  119077",
-  "salary_min": 4200,
-  "salary_max": 5500,
-  "salary_text": "$4,200 - $5,500 / month",
-  "employment_type": "Full Time",
-  "posted_date": "2026-12-16",
-  "closing_date": "",
-  "url": "https://www.mycareersfuture.gov.sg/job/engineering/research-assistant-national-university-singapore-6a80cf9c3feb1f41a55f1be294db1231",
-  "description": "",
-  "matched_keywords": [
-   "research assistant"
-  ],
-  "first_seen": "2026-12-16",
-  "is_new": false,
-  "category": "research"
- },
- {
-  "id": "mcf-c79885358440b2b566c5cbb5ea0db2d7",
-  "source": "MyCareersFuture",
-  "title": "Research Assistant (NIE-Dir Off)",
-  "company": "NANYANG TECHNOLOGICAL UNIVERSITY",
-  "location": "Singapore 50 NANYANG AVENUE NANYANG TECHNOLOGICAL UNIVERSITY 639798",
-  "salary_min": 3000,
-  "salary_max": 5300,
-  "salary_text": "$3,000 - $5,300 / month",
-  "employment_type": "Contract",
-  "posted_date": "2026-12-16",
-  "closing_date": "",
-  "url": "https://www.mycareersfuture.gov.sg/job/education-training/research-assistant-nanyang-technological-university-c79885358440b2b566c5cbb5ea0db2d7",
-  "description": "",
-  "matched_keywords": [
-   "research assistant"
-  ],
-  "first_seen": "2026-12-16",
-  "is_new": false,
-  "category": "research"
- },
- {
   "id": "mcf-6c314552c8ff499a08e5c1e2e69a81a3",
   "source": "MyCareersFuture",
   "title": "Research Assistant (Senior)",
@@ -1505,90 +1463,6 @@
   "posted_date": "2026-12-01",
   "closing_date": "",
   "url": "https://www.mycareersfuture.gov.sg/job/banking-finance/investment-research-analyst-immediate-hiring-smtp-consult-f02f3846c84311688d99da262358171c",
-  "description": "",
-  "matched_keywords": [
-   "research analyst"
-  ],
-  "first_seen": "2026-12-14",
-  "is_new": false,
-  "category": "research"
- },
- {
-  "id": "mcf-0f1f3bec40a326c07696d91347d480ef",
-  "source": "MyCareersFuture",
-  "title": "Research Officer/ Research Associate/ Research Fellow (Ref: NHCS/RO/RA/RF/AK)",
-  "company": "NATIONAL HEART CENTRE OF SINGAPORE PTE LTD",
-  "location": "Singapore 10 HOSPITAL BOULEVARD OUTRAM COMMUNITY HOSPITAL 168582",
-  "salary_min": 4000,
-  "salary_max": 8000,
-  "salary_text": "$4,000 - $8,000 / month",
-  "employment_type": "Contract",
-  "posted_date": "2026-11-30",
-  "closing_date": "",
-  "url": "https://www.mycareersfuture.gov.sg/job/sciences/research-officer-research-associate-research-fellow-national-heart-centre-singapore-0f1f3bec40a326c07696d91347d480ef",
-  "description": "",
-  "matched_keywords": [
-   "research analyst"
-  ],
-  "first_seen": "2026-12-14",
-  "is_new": false,
-  "category": "research"
- },
- {
-  "id": "mcf-7b13730c27041e86d639b9386c31aa07",
-  "source": "MyCareersFuture",
-  "title": "Dr Yue Gen Hua Group: Assistant Research Officer",
-  "company": "TEMASEK LIFE SCIENCES LABORATORY LIMITED",
-  "location": "Singapore 1 RESEARCH LINK NATIONAL UNIVERSITY OF SINGAPORE (TEMASEK LIFE SCIENCES LAB) 117604",
-  "salary_min": 3500,
-  "salary_max": 6000,
-  "salary_text": "$3,500 - $6,000 / month",
-  "employment_type": "Contract, Full Time",
-  "posted_date": "2026-11-30",
-  "closing_date": "",
-  "url": "https://www.mycareersfuture.gov.sg/job/sciences/dr-yue-gen-hua-group-assistant-research-officer-temasek-life-sciences-laboratory-7b13730c27041e86d639b9386c31aa07",
-  "description": "",
-  "matched_keywords": [
-   "research analyst"
-  ],
-  "first_seen": "2026-12-14",
-  "is_new": false,
-  "category": "research"
- },
- {
-  "id": "mcf-65a0fd3ff42935c06079e0f6cc511dfb",
-  "source": "MyCareersFuture",
-  "title": "Dr Yue Gen Hua Group: Assistant Research Officer / Research Officer",
-  "company": "TEMASEK LIFE SCIENCES LABORATORY LIMITED",
-  "location": "Singapore 1 RESEARCH LINK NATIONAL UNIVERSITY OF SINGAPORE (TEMASEK LIFE SCIENCES LAB) 117604",
-  "salary_min": 3500,
-  "salary_max": 6000,
-  "salary_text": "$3,500 - $6,000 / month",
-  "employment_type": "Contract, Full Time",
-  "posted_date": "2026-11-30",
-  "closing_date": "",
-  "url": "https://www.mycareersfuture.gov.sg/job/sciences/dr-yue-gen-hua-group-assistant-research-officer-research-officer-temasek-life-sciences-laboratory-65a0fd3ff42935c06079e0f6cc511dfb",
-  "description": "",
-  "matched_keywords": [
-   "research analyst"
-  ],
-  "first_seen": "2026-12-14",
-  "is_new": false,
-  "category": "research"
- },
- {
-  "id": "mcf-e265addec8af36a753e1d4103edb5a13",
-  "source": "MyCareersFuture",
-  "title": "Research Analyst - Quantitative Strategies",
-  "company": "EXODUSPOINT CAPITAL MANAGEMENT SINGAPORE, PTE. LTD.",
-  "location": "Singapore 77 ROBINSON ROAD ROBINSON 77 068896",
-  "salary_min": 10666,
-  "salary_max": 21331,
-  "salary_text": "$10,666 - $21,331 / month",
-  "employment_type": "Permanent",
-  "posted_date": "2026-11-30",
-  "closing_date": "",
-  "url": "https://www.mycareersfuture.gov.sg/job/banking-finance/research-analyst-quantitative-strategies-exoduspoint-capital-management-singapore-e265addec8af36a753e1d4103edb5a13",
   "description": "",
   "matched_keywords": [
    "research analyst"

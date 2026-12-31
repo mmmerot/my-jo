@@ -1,5 +1,26 @@
 [
  {
+  "id": "mcf-6fa9d2716f6dee4882737a711930e7ef",
+  "source": "MyCareersFuture",
+  "title": "Primary and Secondary English Tutor (Full Time)",
+  "company": "KEYNOTE LEARNING HUB PTE. LTD.",
+  "location": "Singapore ",
+  "salary_min": 4700,
+  "salary_max": 5000,
+  "salary_text": "$4,700 - $5,000 / month",
+  "employment_type": "Full Time",
+  "posted_date": "2026-12-30",
+  "closing_date": "",
+  "url": "https://www.mycareersfuture.gov.sg/job/education-training/primary-secondary-english-tutor-keynote-learning-hub-6fa9d2716f6dee4882737a711930e7ef",
+  "description": "",
+  "matched_keywords": [
+   "tutor"
+  ],
+  "first_seen": "2026-12-14",
+  "is_new": false,
+  "category": "teaching-no-qualification-needed"
+ },
+ {
   "id": "mcf-aee868ca351288aa2286d1470e78ebff",
   "source": "MyCareersFuture",
   "title": "Full Time Tutor",
@@ -17,7 +38,7 @@
    "tutor"
   ],
   "first_seen": "2026-12-30",
-  "is_new": true,
+  "is_new": false,
   "category": "teaching-no-qualification-needed"
  },
  {

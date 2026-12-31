@@ -1,5 +1,47 @@
 [
  {
+  "id": "mcf-6cc1ad611a15b0906cd663a794c1eeb4",
+  "source": "MyCareersFuture",
+  "title": "Data Analyst (Junior/Senior)",
+  "company": "SCIENTEC CONSULTING PTE. LTD.",
+  "location": "Singapore ",
+  "salary_min": 5000,
+  "salary_max": 8500,
+  "salary_text": "$5,000 - $8,500 / month",
+  "employment_type": "Contract, Full Time",
+  "posted_date": "2026-12-30",
+  "closing_date": "",
+  "url": "https://www.mycareersfuture.gov.sg/job/information-technology/data-analyst-scientec-consulting-6cc1ad611a15b0906cd663a794c1eeb4",
+  "description": "",
+  "matched_keywords": [
+   "data analyst"
+  ],
+  "first_seen": "2026-12-31",
+  "is_new": true,
+  "category": "data-analytics"
+ },
+ {
+  "id": "mcf-e363075d194e889812ed9716a4dd3a35",
+  "source": "MyCareersFuture",
+  "title": "Data Analyst - AI solutions/ Manufacturing (1 Year Contract) - VTAL",
+  "company": "RECRUITPEDIA PTE. LTD.",
+  "location": "Singapore ",
+  "salary_min": 4000,
+  "salary_max": 6000,
+  "salary_text": "$4,000 - $6,000 / month",
+  "employment_type": "Contract",
+  "posted_date": "2026-12-31",
+  "closing_date": "",
+  "url": "https://www.mycareersfuture.gov.sg/job/manufacturing/data-analyst-ai-solutions-manufacturing-vtal-recruitpedia-e363075d194e889812ed9716a4dd3a35",
+  "description": "",
+  "matched_keywords": [
+   "data analyst"
+  ],
+  "first_seen": "2026-12-14",
+  "is_new": false,
+  "category": "data-analytics"
+ },
+ {
   "id": "mcf-d16dfb9fbe79429fb22a5289518678f9",
   "source": "MyCareersFuture",
   "title": "SAP Ariba Data Business Analyst",
@@ -17,7 +59,7 @@
    "data analyst"
   ],
   "first_seen": "2026-12-30",
-  "is_new": true,
+  "is_new": false,
   "category": "data-analytics"
  },
  {
@@ -38,28 +80,7 @@
    "data analyst"
   ],
   "first_seen": "2026-12-30",
-  "is_new": true,
-  "category": "data-analytics"
- },
- {
-  "id": "mcf-ff0180ec651d045d5635adb944e872de",
-  "source": "MyCareersFuture",
-  "title": "Research Associate/Fellow (Data Analytics Specialist)",
-  "company": "NATIONAL UNIVERSITY OF SINGAPORE",
-  "location": "Singapore 21 LOWER KENT RIDGE ROAD  119077",
-  "salary_min": 4500,
-  "salary_max": 7000,
-  "salary_text": "$4,500 - $7,000 / month",
-  "employment_type": "Contract",
-  "posted_date": "2026-12-29",
-  "closing_date": "",
-  "url": "https://www.mycareersfuture.gov.sg/job/sciences/research-associatefellow-national-university-singapore-ff0180ec651d045d5635adb944e872de",
-  "description": "",
-  "matched_keywords": [
-   "data analyst"
-  ],
-  "first_seen": "2026-12-30",
-  "is_new": true,
+  "is_new": false,
   "category": "data-analytics"
  },
  {
@@ -80,6 +101,27 @@
    "data analyst"
   ],
   "first_seen": "2026-12-29",
+  "is_new": false,
+  "category": "data-analytics"
+ },
+ {
+  "id": "mcf-ff0180ec651d045d5635adb944e872de",
+  "source": "MyCareersFuture",
+  "title": "Research Associate/Fellow (Data Analytics Specialist)",
+  "company": "NATIONAL UNIVERSITY OF SINGAPORE",
+  "location": "Singapore 21 LOWER KENT RIDGE ROAD  119077",
+  "salary_min": 4500,
+  "salary_max": 7000,
+  "salary_text": "$4,500 - $7,000 / month",
+  "employment_type": "Contract",
+  "posted_date": "2026-12-29",
+  "closing_date": "",
+  "url": "https://www.mycareersfuture.gov.sg/job/sciences/research-associatefellow-national-university-singapore-ff0180ec651d045d5635adb944e872de",
+  "description": "",
+  "matched_keywords": [
+   "data analyst"
+  ],
+  "first_seen": "2026-12-30",
   "is_new": false,
   "category": "data-analytics"
  },

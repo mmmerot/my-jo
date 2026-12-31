@@ -17,7 +17,7 @@
    "no teaching qualifications"
   ],
   "first_seen": "2026-12-30",
-  "is_new": true,
+  "is_new": false,
   "category": "teaching-qualification-required"
  },
  {
@@ -38,7 +38,7 @@
    "no teaching qualifications"
   ],
   "first_seen": "2026-12-30",
-  "is_new": true,
+  "is_new": false,
   "category": "teaching-qualification-required"
  },
  {
@@ -59,7 +59,7 @@
    "no teaching qualifications"
   ],
   "first_seen": "2026-12-30",
-  "is_new": true,
+  "is_new": false,
   "category": "teaching-qualification-required"
  },
  {
@@ -80,7 +80,7 @@
    "no teaching qualifications"
   ],
   "first_seen": "2026-12-30",
-  "is_new": true,
+  "is_new": false,
   "category": "teaching-qualification-required"
  }
 ]
