@@ -1,22 +1,22 @@
 [
  {
-  "id": "mcf-6cc1ad611a15b0906cd663a794c1eeb4",
+  "id": "mcf-7fe8e798f7d73be482abd7024218fcae",
   "source": "MyCareersFuture",
-  "title": "Data Analyst (Junior/Senior)",
-  "company": "SCIENTEC CONSULTING PTE. LTD.",
-  "location": "Singapore ",
-  "salary_min": 5000,
-  "salary_max": 8500,
-  "salary_text": "$5,000 - $8,500 / month",
-  "employment_type": "Contract, Full Time",
-  "posted_date": "2026-12-30",
+  "title": "Data Analyst- Permanent Role",
+  "company": "LINKTRIX CONSULTANTS PTE. LTD.",
+  "location": "Singapore 1 NORTH BRIDGE ROAD HIGH STREET CENTRE 179094",
+  "salary_min": 6000,
+  "salary_max": 9000,
+  "salary_text": "$6,000 - $9,000 / month",
+  "employment_type": "Permanent",
+  "posted_date": "2026-12-31",
   "closing_date": "",
-  "url": "https://www.mycareersfuture.gov.sg/job/information-technology/data-analyst-scientec-consulting-6cc1ad611a15b0906cd663a794c1eeb4",
+  "url": "https://www.mycareersfuture.gov.sg/job/information-technology/data-analyst-permanent-role-linktrix-consultants-7fe8e798f7d73be482abd7024218fcae",
   "description": "",
   "matched_keywords": [
    "data analyst"
   ],
-  "first_seen": "2026-12-31",
+  "first_seen": "2027-01-01",
   "is_new": true,
   "category": "data-analytics"
  },
@@ -38,6 +38,27 @@
    "data analyst"
   ],
   "first_seen": "2026-12-14",
+  "is_new": false,
+  "category": "data-analytics"
+ },
+ {
+  "id": "mcf-6cc1ad611a15b0906cd663a794c1eeb4",
+  "source": "MyCareersFuture",
+  "title": "Data Analyst (Junior/Senior)",
+  "company": "SCIENTEC CONSULTING PTE. LTD.",
+  "location": "Singapore ",
+  "salary_min": 5000,
+  "salary_max": 8500,
+  "salary_text": "$5,000 - $8,500 / month",
+  "employment_type": "Contract, Full Time",
+  "posted_date": "2026-12-30",
+  "closing_date": "",
+  "url": "https://www.mycareersfuture.gov.sg/job/information-technology/data-analyst-scientec-consulting-6cc1ad611a15b0906cd663a794c1eeb4",
+  "description": "",
+  "matched_keywords": [
+   "data analyst"
+  ],
+  "first_seen": "2026-12-31",
   "is_new": false,
   "category": "data-analytics"
  },
@@ -936,132 +957,6 @@
   "posted_date": "2026-12-02",
   "closing_date": "",
   "url": "https://www.mycareersfuture.gov.sg/job/engineering/principal-analyst-data-products-mediacorp-af2b8a34726968b7644e01ef5f5b8efe",
-  "description": "",
-  "matched_keywords": [
-   "data analyst"
-  ],
-  "first_seen": "2026-12-14",
-  "is_new": false,
-  "category": "data-analytics"
- },
- {
-  "id": "mcf-a96f0b9bc3764ba6441870f1e1171bf4",
-  "source": "MyCareersFuture",
-  "title": "Business Analyst (Data Governance & Compliance)",
-  "company": "CMC-APAC PRIVATE LIMITED",
-  "location": "Singapore 1 FINLAYSON GREEN ONE FINLAYSON GREEN 049246",
-  "salary_min": 5000,
-  "salary_max": 7500,
-  "salary_text": "$5,000 - $7,500 / month",
-  "employment_type": "Full Time",
-  "posted_date": "2026-12-01",
-  "closing_date": "",
-  "url": "https://www.mycareersfuture.gov.sg/job/information-technology/business-analyst-cmc-apac-a96f0b9bc3764ba6441870f1e1171bf4",
-  "description": "",
-  "matched_keywords": [
-   "data analyst"
-  ],
-  "first_seen": "2026-12-14",
-  "is_new": false,
-  "category": "data-analytics"
- },
- {
-  "id": "mcf-3fabe0d02163f17d23a172aa0d546e9b",
-  "source": "MyCareersFuture",
-  "title": "Data Analyst (Manufacturing/Supply Chain) - VTAL",
-  "company": "RECRUITPEDIA PTE. LTD.",
-  "location": "Singapore ",
-  "salary_min": 6000,
-  "salary_max": 8500,
-  "salary_text": "$6,000 - $8,500 / month",
-  "employment_type": "Permanent, Full Time",
-  "posted_date": "2026-12-01",
-  "closing_date": "",
-  "url": "https://www.mycareersfuture.gov.sg/job/manufacturing/data-analyst-vtal-recruitpedia-3fabe0d02163f17d23a172aa0d546e9b",
-  "description": "",
-  "matched_keywords": [
-   "data analyst"
-  ],
-  "first_seen": "2026-12-14",
-  "is_new": false,
-  "category": "data-analytics"
- },
- {
-  "id": "mcf-f4db46ea650d9b99fd7bb7c43b9f3d5f",
-  "source": "MyCareersFuture",
-  "title": "Media & Data Analyst (FMCG, 12 Month Contract) UID:2269",
-  "company": "PERSOL SINGAPORE PTE. LTD.",
-  "location": "Singapore ",
-  "salary_min": 4500,
-  "salary_max": 6500,
-  "salary_text": "$4,500 - $6,500 / month",
-  "employment_type": "Contract",
-  "posted_date": "2026-12-01",
-  "closing_date": "",
-  "url": "https://www.mycareersfuture.gov.sg/job/marketing/media-data-analyst-uid2269-persol-singapore-f4db46ea650d9b99fd7bb7c43b9f3d5f",
-  "description": "",
-  "matched_keywords": [
-   "data analyst"
-  ],
-  "first_seen": "2026-12-14",
-  "is_new": false,
-  "category": "data-analytics"
- },
- {
-  "id": "mcf-55d22676b7606168f09b5580d6002ecb",
-  "source": "MyCareersFuture",
-  "title": "BI Data Analyst",
-  "company": "CENTALION SINGAPORE PTE. LTD.",
-  "location": "Singapore 128 BEACH ROAD GUOCO MIDTOWN OFFICE 189773",
-  "salary_min": 7000,
-  "salary_max": 14000,
-  "salary_text": "$7,000 - $14,000 / month",
-  "employment_type": "Permanent, Full Time",
-  "posted_date": "2026-12-01",
-  "closing_date": "",
-  "url": "https://www.mycareersfuture.gov.sg/job/information-technology/bi-data-analyst-centalion-singapore-55d22676b7606168f09b5580d6002ecb",
-  "description": "",
-  "matched_keywords": [
-   "data analyst"
-  ],
-  "first_seen": "2026-12-14",
-  "is_new": false,
-  "category": "data-analytics"
- },
- {
-  "id": "mcf-d144120d36e056327965f6af134347dd",
-  "source": "MyCareersFuture",
-  "title": "Data Analyst",
-  "company": "NOVUS TECHNOLOGIES PTE. LTD.",
-  "location": "Singapore 152 BEACH ROAD GATEWAY EAST 189721",
-  "salary_min": 9000,
-  "salary_max": 12000,
-  "salary_text": "$9,000 - $12,000 / month",
-  "employment_type": "Contract",
-  "posted_date": "2026-12-01",
-  "closing_date": "",
-  "url": "https://www.mycareersfuture.gov.sg/job/banking-finance/data-analyst-novus-technologies-d144120d36e056327965f6af134347dd",
-  "description": "",
-  "matched_keywords": [
-   "data analyst"
-  ],
-  "first_seen": "2026-12-14",
-  "is_new": false,
-  "category": "data-analytics"
- },
- {
-  "id": "mcf-903c3308579f012494c3a6fc4ba01f0b",
-  "source": "MyCareersFuture",
-  "title": "Data Analyst (Banking / Contract)",
-  "company": "PERSOL SINGAPORE PTE. LTD.",
-  "location": "Singapore 50 RAFFLES PLACE SINGAPORE LAND TOWER 048623",
-  "salary_min": 6000,
-  "salary_max": 7800,
-  "salary_text": "$6,000 - $7,800 / month",
-  "employment_type": "Contract, Full Time",
-  "posted_date": "2026-12-01",
-  "closing_date": "",
-  "url": "https://www.mycareersfuture.gov.sg/job/banking-finance/data-analyst-persol-singapore-903c3308579f012494c3a6fc4ba01f0b",
   "description": "",
   "matched_keywords": [
    "data analyst"

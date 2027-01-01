@@ -1,5 +1,47 @@
 [
  {
+  "id": "mcf-81f3d765885a71941fe971b1b20159ee",
+  "source": "MyCareersFuture",
+  "title": "Teacher of Middle School Humanities (1-Year Contract)",
+  "company": "UNITED WORLD COLLEGE OF SOUTH EAST ASIA - EAST",
+  "location": "Singapore 1 TAMPINES STREET 73 UNITED WORLD COLLEGE OF SOUTH EAST ASIA (EAST CAMPUS) 528704",
+  "salary_min": 9000,
+  "salary_max": 11000,
+  "salary_text": "$9,000 - $11,000 / month",
+  "employment_type": "Contract, Full Time",
+  "posted_date": "2027-01-01",
+  "closing_date": "",
+  "url": "https://www.mycareersfuture.gov.sg/job/education-training/teacher-middle-school-humanities-united-world-college-south-east-asia-east-81f3d765885a71941fe971b1b20159ee",
+  "description": "",
+  "matched_keywords": [
+   "humanities teacher"
+  ],
+  "first_seen": "2027-01-01",
+  "is_new": true,
+  "category": "teaching-no-qualification-needed"
+ },
+ {
+  "id": "mcf-006179fcadfd3c4d08c003edf199dbd0",
+  "source": "MyCareersFuture",
+  "title": "Teacher of Middle School Humanities",
+  "company": "UNITED WORLD COLLEGE OF SOUTH EAST ASIA",
+  "location": "Singapore 1207 DOVER ROAD UNITED WORLD COLLEGE OF SOUTHEAST ASIA 139654",
+  "salary_min": 9000,
+  "salary_max": 15000,
+  "salary_text": "$9,000 - $15,000 / month",
+  "employment_type": "Contract, Full Time",
+  "posted_date": "2026-12-31",
+  "closing_date": "",
+  "url": "https://www.mycareersfuture.gov.sg/job/education-training/teacher-middle-school-humanities-united-world-college-south-east-asia-006179fcadfd3c4d08c003edf199dbd0",
+  "description": "",
+  "matched_keywords": [
+   "humanities teacher"
+  ],
+  "first_seen": "2027-01-01",
+  "is_new": true,
+  "category": "teaching-no-qualification-needed"
+ },
+ {
   "id": "mcf-6fa9d2716f6dee4882737a711930e7ef",
   "source": "MyCareersFuture",
   "title": "Primary and Secondary English Tutor (Full Time)",
@@ -143,27 +185,6 @@
    "tutor"
   ],
   "first_seen": "2026-12-27",
-  "is_new": false,
-  "category": "teaching-no-qualification-needed"
- },
- {
-  "id": "mcf-2522ae8764bf29fb00b985ef4836ca13",
-  "source": "MyCareersFuture",
-  "title": "English Tutors (Enrichment centres)",
-  "company": "SEARCH AVENUE PRIVATE LIMITED",
-  "location": "Singapore ",
-  "salary_min": 3500,
-  "salary_max": 6000,
-  "salary_text": "$3,500 - $6,000 / month",
-  "employment_type": "Full Time",
-  "posted_date": "2026-12-24",
-  "closing_date": "",
-  "url": "https://www.mycareersfuture.gov.sg/job/education-training/english-tutors-search-avenue-2522ae8764bf29fb00b985ef4836ca13",
-  "description": "",
-  "matched_keywords": [
-   "tutor"
-  ],
-  "first_seen": "2026-12-16",
   "is_new": false,
   "category": "teaching-no-qualification-needed"
  },
@@ -666,27 +687,6 @@
   "description": "",
   "matched_keywords": [
    "humanities teacher"
-  ],
-  "first_seen": "2026-12-14",
-  "is_new": false,
-  "category": "teaching-no-qualification-needed"
- },
- {
-  "id": "mcf-77254e04b421c02b6bfeb06c4fced00e",
-  "source": "MyCareersFuture",
-  "title": "Corporate Trainer - Data Science and AI",
-  "company": "XALTIUS PTE. LTD.",
-  "location": "Singapore 33 UBI AVENUE 3 VERTEX 408868",
-  "salary_min": 4500,
-  "salary_max": 8000,
-  "salary_text": "$4,500 - $8,000 / month",
-  "employment_type": "Full Time",
-  "posted_date": "2026-12-01",
-  "closing_date": "",
-  "url": "https://www.mycareersfuture.gov.sg/job/education-training/corporate-trainer-data-science-ai-xaltius-77254e04b421c02b6bfeb06c4fced00e",
-  "description": "",
-  "matched_keywords": [
-   "corporate trainer"
   ],
   "first_seen": "2026-12-14",
   "is_new": false,

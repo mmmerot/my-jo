@@ -1,5 +1,26 @@
 [
  {
+  "id": "mcf-558054c4f076823fe4aff1bdd93872af",
+  "source": "MyCareersFuture",
+  "title": "Pilates Instructor",
+  "company": "ABSOLUTE YOU KTG PTE. LTD.",
+  "location": "Singapore ",
+  "salary_min": 5000,
+  "salary_max": 10000,
+  "salary_text": "$5,000 - $10,000 / month",
+  "employment_type": "Full Time",
+  "posted_date": "2026-12-31",
+  "closing_date": "",
+  "url": "https://www.mycareersfuture.gov.sg/job/education-training/pilates-instructor-absolute-ktg-558054c4f076823fe4aff1bdd93872af",
+  "description": "",
+  "matched_keywords": [
+   "pilates"
+  ],
+  "first_seen": "2027-01-01",
+  "is_new": true,
+  "category": "pilates-instructor"
+ },
+ {
   "id": "mcf-ee1defe113773fa25779869d693df84e",
   "source": "MyCareersFuture",
   "title": "Full-Time Pilates Instructor",
@@ -17,7 +38,7 @@
    "pilates"
   ],
   "first_seen": "2026-12-31",
-  "is_new": true,
+  "is_new": false,
   "category": "pilates-instructor"
  },
  {
@@ -38,7 +59,7 @@
    "pilates"
   ],
   "first_seen": "2026-12-31",
-  "is_new": true,
+  "is_new": false,
   "category": "pilates-instructor"
  },
  {
@@ -59,7 +80,7 @@
    "pilates"
   ],
   "first_seen": "2026-12-31",
-  "is_new": true,
+  "is_new": false,
   "category": "pilates-instructor"
  },
  {
@@ -80,7 +101,7 @@
    "pilates"
   ],
   "first_seen": "2026-12-31",
-  "is_new": true,
+  "is_new": false,
   "category": "pilates-instructor"
  },
  {
