@@ -17,7 +17,7 @@
    "data analyst"
   ],
   "first_seen": "2027-01-01",
-  "is_new": true,
+  "is_new": false,
   "category": "data-analytics"
  },
  {
@@ -894,69 +894,6 @@
   "posted_date": "2026-12-04",
   "closing_date": "",
   "url": "https://www.mycareersfuture.gov.sg/job/sciences/data-analyst-national-cancer-centre-singapore-7ac1807ef2de0609a840fca5b363a9b0",
-  "description": "",
-  "matched_keywords": [
-   "data analyst"
-  ],
-  "first_seen": "2026-12-14",
-  "is_new": false,
-  "category": "data-analytics"
- },
- {
-  "id": "mcf-c11fb3a7eab64b26f524e7d922996265",
-  "source": "MyCareersFuture",
-  "title": "Data Analyst (Power BI)",
-  "company": "AKKODIS SINGAPORE PTE. LTD.",
-  "location": "Singapore ",
-  "salary_min": 5000,
-  "salary_max": 6000,
-  "salary_text": "$5,000 - $6,000 / month",
-  "employment_type": "Contract, Full Time",
-  "posted_date": "2026-12-02",
-  "closing_date": "",
-  "url": "https://www.mycareersfuture.gov.sg/job/consulting/data-analyst-akkodis-singapore-c11fb3a7eab64b26f524e7d922996265",
-  "description": "",
-  "matched_keywords": [
-   "data analyst"
-  ],
-  "first_seen": "2026-12-14",
-  "is_new": false,
-  "category": "data-analytics"
- },
- {
-  "id": "mcf-119f2a1f33ed826a2bc7cc3e4250fb45",
-  "source": "MyCareersFuture",
-  "title": "Business Analyst (Data Policy)",
-  "company": "NEUTRON PTE. LTD.",
-  "location": "Singapore 3 SECOND HOSPITAL AVENUE HEALTH PROMOTION BOARD (HPB) 168937",
-  "salary_min": 7000,
-  "salary_max": 8000,
-  "salary_text": "$7,000 - $8,000 / month",
-  "employment_type": "Contract",
-  "posted_date": "2026-12-02",
-  "closing_date": "",
-  "url": "https://www.mycareersfuture.gov.sg/job/information-technology/business-analyst-neutron-119f2a1f33ed826a2bc7cc3e4250fb45",
-  "description": "",
-  "matched_keywords": [
-   "data analyst"
-  ],
-  "first_seen": "2026-12-14",
-  "is_new": false,
-  "category": "data-analytics"
- },
- {
-  "id": "mcf-af2b8a34726968b7644e01ef5f5b8efe",
-  "source": "MyCareersFuture",
-  "title": "Principal Analyst, Data Products",
-  "company": "HYPERSCAL SOLUTIONS PTE. LTD.",
-  "location": "Singapore 1 STARS AVENUE 138507",
-  "salary_min": 7000,
-  "salary_max": 11000,
-  "salary_text": "$7,000 - $11,000 / month",
-  "employment_type": "Full Time",
-  "posted_date": "2026-12-02",
-  "closing_date": "",
-  "url": "https://www.mycareersfuture.gov.sg/job/engineering/principal-analyst-data-products-mediacorp-af2b8a34726968b7644e01ef5f5b8efe",
   "description": "",
   "matched_keywords": [
    "data analyst"
